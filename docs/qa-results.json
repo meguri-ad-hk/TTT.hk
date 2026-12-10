@@ -1,113 +1,49 @@
 {
-  "direct_browser_navigation": "Blocked by environment administrator; no live GitHub deployment tested.",
-  "checks": {
-    "http_files_verified": 93,
-    "boot": {
-      "player": 100,
-      "enemy": 0,
-      "boss": false,
-      "armed": false
-    },
-    "audio_loaded": 8,
-    "mobile_layout": {
-      "width": 390,
-      "height": 844,
-      "scrollWidth": 390,
-      "scrollHeight": 844,
-      "cards": 4
-    },
-    "normal_smash": 91,
-    "buff_smash": 146,
-    "consumption": {
-      "player": 0,
-      "enemy": 0,
-      "boss": false,
-      "armed": false
-    },
-    "cutin_visible": true,
-    "skip_closed": true,
-    "us_fixtures": [
+  "version": "0.53",
+  "method": "Chromium content injection with local media substituted as data URIs; direct HTTP navigation blocked by administrator.",
+  "observed": {
+    "boot_player_us": 100,
+    "armed_smash_name": "雷霆一閃",
+    "armed_smash_power": 146,
+    "armed_backhand_name": "疾風快擊",
+    "armed_backhand_power": 101,
+    "us_completed": true,
+    "us_frames": [
       {
-        "style": "fast",
-        "state": {
-          "player": 100,
-          "enemy": 0,
-          "boss": false,
-          "armed": false
-        },
-        "cards": [
-          0,
-          1,
-          2,
-          3
-        ]
+        "index": 0,
+        "target_ms": 1800,
+        "observed_ms": 1817
       },
       {
-        "style": "loop",
-        "state": {
-          "player": 100,
-          "enemy": 0,
-          "boss": false,
-          "armed": false
-        },
-        "cards": [
-          0,
-          1,
-          2,
-          3
-        ]
+        "index": 1,
+        "target_ms": 2000,
+        "observed_ms": 2017
       },
       {
-        "style": "chop",
-        "state": {
-          "player": 100,
-          "enemy": 0,
-          "boss": false,
-          "armed": false
-        },
-        "cards": [
-          9,
-          10
-        ]
+        "index": 2,
+        "target_ms": 1700,
+        "observed_ms": 1717
       },
       {
-        "style": "all",
-        "state": {
-          "player": 100,
-          "enemy": 0,
-          "boss": false,
-          "armed": false
-        },
-        "cards": [
-          0,
-          1,
-          2,
-          3
-        ]
+        "index": 3,
+        "target_ms": 2300,
+        "observed_ms": 2317
       },
       {
-        "style": "all",
-        "state": {
-          "player": 100,
-          "enemy": 100,
-          "boss": true,
-          "armed": false
-        },
-        "cards": [
-          0,
-          1,
-          2,
-          3
-        ]
+        "index": 4,
+        "target_ms": 2200,
+        "observed_ms": 2217
       }
     ],
-    "desktop_layout": {
-      "width": 1440,
-      "height": 900,
-      "scrollWidth": 1440,
-      "scrollHeight": 900
-    }
+    "hit": true,
+    "runtime_errors_in_completed_test": []
   },
-  "runtime_errors": [],
-  "test_scope": "Static local HTTP verification and Chromium content-injection test using exact extracted JS/CSS, with media paths resolved to data URIs and WAV fetch simulated from the same files."
+  "not_certified": [
+    "pause/skip/reset extended regression run timed out",
+    "all showcase events",
+    "actual GitHub Pages navigation",
+    "iPhone physical device",
+    "complete Boss combat",
+    "audio perceptual quality"
+  ]
 }

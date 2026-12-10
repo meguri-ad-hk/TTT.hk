@@ -1,8 +1,8 @@
-# Runtime architecture — v0.52 deployment
+# Runtime architecture — v0.53 deployment
 
 ## Startup order
 
-`index.html` loads `css/game.css`, then `css/refinements.css`. The original HTML game shell is retained. Classic scripts load in sequence: `assets.js` → `audio-bank.js` → `bootstrap.js` → `game.js`. The bootstrap waits for all WAV fetches to settle; if an audio file cannot be loaded, the original game can still start with the remaining samples. No absolute site-root paths are used.
+`index.html` loads `css/game.css`, then `css/refinements.css`. The original HTML game shell is retained. Classic scripts load in sequence: `assets.js` → `audio-bank.js` → `cinematic.js` → `bootstrap.js` → `game.js`. The bootstrap waits for all WAV fetches to settle; if an audio file cannot be loaded, the original game can still start with the remaining samples. No absolute site-root paths are used.
 
 ## Existing subsystem map
 
@@ -14,7 +14,7 @@ The production-shaped package separates assets, styles and audio loading, but do
 | Character presentation | `battleCharacters`, `TTTCharacterPresentation`, `nearStroke`, `readyPlayer` |
 | Play styles and tactical computation | `actualStyle`, `tacAttrs`, `tacticalProfiles` |
 | Stage presentation | `TTTStageEnvironment`, `stageRegistry`, `setScene` |
-| Cinematic plans and execution | `cutPlan48`, `plan50`, `illustrated43`, `showFrame43`, `alternate50` |
+| Cinematic plans and execution | `cutPlan48`, `plan50`, `illustrated43`, `run53`, `frame53`, `playPlan53`, `alternate50` |
 | Narrative and referee | `narrative40`, `narrativeCut46`, `referee40`, `showNagi39` |
 | Audio playback | `playSfx51`, `impact40`, `context40`, `TTTAssets51` |
 | Ultimate skill | `US52`, `eligible52`, `buff52`, `update52`, `TTTUS52` |
