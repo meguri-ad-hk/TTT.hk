@@ -2,8 +2,8 @@
   "version": "0.62",
   "source": "TTT_GitHub_Deployment_v061.zip",
   "source_sha256": "d4821643d1f3310b20fba57e299e38d06b69d51ac9d9333f05b453fca083d368",
-  "media_references": 51,
-  "unique_media_files": 51,
+  "media_references": 72,
+  "unique_media_files": 72,
   "audio_files": [
     {
       "id": "celebration",
@@ -596,6 +596,210 @@
       "width": 1672,
       "height": 941,
       "lifecycle": "active"
+    },
+    {
+      "source_role": "campaign/bald-attack",
+      "path": "assets/campaign/bald-attack.webp",
+      "mime": "image/webp",
+      "bytes": 39402,
+      "sha256": "21677bdf7b36470ab1ae09ffe1bca9f675fecfbcca545f8b9d747eaccf391d28",
+      "lifecycle": "active",
+      "width": 398,
+      "height": 400
+    },
+    {
+      "source_role": "campaign/bald-defence",
+      "path": "assets/campaign/bald-defence.webp",
+      "mime": "image/webp",
+      "bytes": 33882,
+      "sha256": "bc4f5f1344cad8fde1b657122dd9a17c0b0a623ec465c20799ce17120be3836d",
+      "lifecycle": "active",
+      "width": 388,
+      "height": 400
+    },
+    {
+      "source_role": "campaign/bald-head",
+      "path": "assets/campaign/bald-head.webp",
+      "mime": "image/webp",
+      "bytes": 14380,
+      "sha256": "e72f298724f635a6500e091fec8360d751167b12835e4916a1128cf0996fd2ff",
+      "lifecycle": "active",
+      "width": 400,
+      "height": 206
+    },
+    {
+      "source_role": "campaign/bald-idle",
+      "path": "assets/campaign/bald-idle.webp",
+      "mime": "image/webp",
+      "bytes": 33164,
+      "sha256": "4bf6e488bda712782b3e8b4f4fb1d96ba7019e74decb8674af430b27b01d60f2",
+      "lifecycle": "active",
+      "width": 400,
+      "height": 398
+    },
+    {
+      "source_role": "campaign/bald-ready",
+      "path": "assets/campaign/bald-ready.webp",
+      "mime": "image/webp",
+      "bytes": 32762,
+      "sha256": "3fb9b305c43cd89dec598575e50e1833ec2aa9dd50d5054dea5e26e5114beea6",
+      "lifecycle": "active",
+      "width": 400,
+      "height": 394
+    },
+    {
+      "source_role": "campaign/buzz-attack",
+      "path": "assets/campaign/buzz-attack.webp",
+      "mime": "image/webp",
+      "bytes": 37502,
+      "sha256": "20cc4ae85a6609a50a6ae44462c46472e220474be6d42d0f87bb82b362051985",
+      "lifecycle": "active",
+      "width": 390,
+      "height": 400
+    },
+    {
+      "source_role": "campaign/buzz-defence",
+      "path": "assets/campaign/buzz-defence.webp",
+      "mime": "image/webp",
+      "bytes": 34298,
+      "sha256": "980fb3f47672126cf43919dd3c81a65e2b9dfa9dd595d9ea9bfb0fdd49b57b98",
+      "lifecycle": "active",
+      "width": 309,
+      "height": 400
+    },
+    {
+      "source_role": "campaign/buzz-head",
+      "path": "assets/campaign/buzz-head.webp",
+      "mime": "image/webp",
+      "bytes": 16408,
+      "sha256": "a9eadedd9e46d4491724afe805375826246faa1f4979949a53815d9911451433",
+      "lifecycle": "active",
+      "width": 259,
+      "height": 254
+    },
+    {
+      "source_role": "campaign/buzz-idle",
+      "path": "assets/campaign/buzz-idle.webp",
+      "mime": "image/webp",
+      "bytes": 30238,
+      "sha256": "2b17f1740ad7bdc12782ab2de9bac81a066e99ec5895f29592bc6a87115e92b3",
+      "lifecycle": "active",
+      "width": 212,
+      "height": 400
+    },
+    {
+      "source_role": "campaign/buzz-ready",
+      "path": "assets/campaign/buzz-ready.webp",
+      "mime": "image/webp",
+      "bytes": 32636,
+      "sha256": "c97daf3804a993c357b9c1cce8922d7e4e93484e5142e24c733ee1aa8637f4f4",
+      "lifecycle": "active",
+      "width": 318,
+      "height": 400
+    },
+    {
+      "source_role": "campaign/haru-idle",
+      "path": "assets/campaign/haru-idle.webp",
+      "mime": "image/webp",
+      "bytes": 37770,
+      "sha256": "fc0f8aef9fd89f71a007746df799e62fec17ff6cf5bfaaeabc2ab7e60a3f8e5b",
+      "lifecycle": "active",
+      "width": 200,
+      "height": 400
+    },
+    {
+      "source_role": "campaign/mika-idle",
+      "path": "assets/campaign/mika-idle.webp",
+      "mime": "image/webp",
+      "bytes": 41402,
+      "sha256": "a6a0833c25271b7c41bc228d0fa707bc69c9ab6be4080fbbb7a3159bbe817fea",
+      "lifecycle": "active",
+      "width": 235,
+      "height": 400
+    },
+    {
+      "source_role": "campaign/nagi-idle",
+      "path": "assets/campaign/nagi-idle.webp",
+      "mime": "image/webp",
+      "bytes": 36802,
+      "sha256": "e13444b00b5eb14a1907ec2d51d66ce4a2d0277d44579e0b0a9ad039ff11ae8d",
+      "lifecycle": "active",
+      "width": 214,
+      "height": 400
+    },
+    {
+      "source_role": "campaign/ponytail-attack",
+      "path": "assets/campaign/ponytail-attack.webp",
+      "mime": "image/webp",
+      "bytes": 55712,
+      "sha256": "03222c141b84795f31cd8e7bc60af5a56f08c4f12e0433bdbcfd06defe58c376",
+      "lifecycle": "active",
+      "width": 393,
+      "height": 400
+    },
+    {
+      "source_role": "campaign/ponytail-defence",
+      "path": "assets/campaign/ponytail-defence.webp",
+      "mime": "image/webp",
+      "bytes": 45262,
+      "sha256": "1b298c29a4df49f6f00c05f1b9946d50def7f7814459997e8e3c5ac32941db3e",
+      "lifecycle": "active",
+      "width": 377,
+      "height": 400
+    },
+    {
+      "source_role": "campaign/ponytail-head",
+      "path": "assets/campaign/ponytail-head.webp",
+      "mime": "image/webp",
+      "bytes": 28060,
+      "sha256": "7f8b23e293393e6bd7d4c339b776769b4913fa944e359ba7a7cfb3d55340b6a7",
+      "lifecycle": "active",
+      "width": 400,
+      "height": 215
+    },
+    {
+      "source_role": "campaign/ponytail-idle",
+      "path": "assets/campaign/ponytail-idle.webp",
+      "mime": "image/webp",
+      "bytes": 45372,
+      "sha256": "b878fe02b2babfbe6f1ef88fc14dbc27967814b2a9352daeae3164da0caea96a",
+      "lifecycle": "active",
+      "width": 386,
+      "height": 400
+    },
+    {
+      "source_role": "campaign/ponytail-ready",
+      "path": "assets/campaign/ponytail-ready.webp",
+      "mime": "image/webp",
+      "bytes": 45570,
+      "sha256": "c616e4e35521365d7a47452c72663a8a9c4eec28b74d356d7f90abe8d3cedeb1",
+      "lifecycle": "active",
+      "width": 400,
+      "height": 394
+    },
+    {
+      "source_role": "campaign/ssp01",
+      "path": "assets/campaign/ssp01.svg",
+      "mime": "image/svg+xml",
+      "bytes": 16626,
+      "sha256": "f54ced02cbafe8f7f24cf142d1ebf0f269fe2b230cb85373caeb2ea1187a05c0",
+      "lifecycle": "active"
+    },
+    {
+      "source_role": "campaign/ssp02",
+      "path": "assets/campaign/ssp02.svg",
+      "mime": "image/svg+xml",
+      "bytes": 6243,
+      "sha256": "d8ebd7eebb30994032f450397f9527fe7bf5f2e292922e7bd06c785ae6016aa4",
+      "lifecycle": "active"
+    },
+    {
+      "source_role": "campaign/ssp03",
+      "path": "assets/campaign/ssp03.svg",
+      "mime": "image/svg+xml",
+      "bytes": 2506,
+      "sha256": "6e13c1560a2f1152746f314ae97136968d2a5b136a6cea9ee07e10c7b3640109",
+      "lifecycle": "active"
     }
   ],
   "known_missing_haru_cutins": [
@@ -610,5 +814,6 @@
   "note": "Only current runtime image references and eight audio samples. All retained media bytes unchanged. Deprecated and inactive candidates archived outside deployment.",
   "archived_candidate_cutins": [
     "E02-A"
-  ]
+  ],
+  "integration": "Beta 02 on 0.62; root campaign, lab.html shared engine"
 }
