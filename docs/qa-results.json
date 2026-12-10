@@ -1,78 +1,336 @@
 {
-  "mode": "content injection",
-  "boot": {
-    "player": 100,
-    "enemy": 0,
-    "boss": false,
-    "armed": false
-  },
-  "partial": {
-    "disabled": true,
-    "fill": "65%",
-    "header": 0
-  },
-  "armed": {
-    "preview": {
-      "n": "雷霆一閃",
-      "p": 146,
-      "a": 99,
-      "c": 0.8,
-      "e": "直接得分",
-      "i": "up",
-      "art": 3,
-      "win": 0.5862,
-      "point": 58,
-      "next": 28,
-      "tactics": {
-        "mod": "normal",
-        "foot": "normal",
-        "place": 1
+  "version": "0.55",
+  "tests": {
+    "controls": {
+      "mode": "content injection",
+      "boot": {
+        "player": 100,
+        "enemy": 0,
+        "boss": false,
+        "armed": false
       },
-      "us": true
+      "partial": {
+        "disabled": true,
+        "fill": "65%",
+        "header": 0
+      },
+      "armed": {
+        "preview": {
+          "n": "雷霆一閃",
+          "p": 146,
+          "a": 99,
+          "c": 0.8,
+          "e": "直接得分",
+          "i": "up",
+          "art": 3,
+          "win": 0.5862,
+          "point": 58,
+          "next": 28,
+          "tactics": {
+            "mod": "normal",
+            "foot": "normal",
+            "place": 1
+          },
+          "us": true
+        },
+        "cards": [
+          "疾風快擊",
+          "雷霆一閃"
+        ]
+      },
+      "cancel": {
+        "player": 100,
+        "enemy": 0,
+        "boss": false,
+        "armed": false
+      },
+      "arena_click_preserves": true,
+      "pause": [
+        216.69999999999982,
+        216.69999999999982
+      ],
+      "skip": {
+        "id": 1,
+        "kind": "us",
+        "event": "end",
+        "reason": "skip",
+        "frames": 1,
+        "hit": false
+      },
+      "consumption": {
+        "player": 0,
+        "enemy": 0,
+        "boss": false,
+        "armed": false
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "scrollWidth": 390,
+        "scrollHeight": 844
+      },
+      "errors": []
     },
-    "cards": [
-      "疾風快擊",
-      "雷霆一閃"
-    ]
+    "fullPlayback": {
+      "mode": "content injection",
+      "build": {
+        "version": "0.55",
+        "cinematic": "0.55-crossfade",
+        "runtime": "0.55"
+      },
+      "crossfade": {
+        "front": "0.188531",
+        "back": "1",
+        "layer": "1",
+        "words": "雷霆一閃"
+      },
+      "usTrace": [
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "preload",
+          "assets": 3
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "frame",
+          "index": 0,
+          "duration": 2000
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "dwell",
+          "index": 0,
+          "ms": 2017
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "frame",
+          "index": 1,
+          "duration": 2500
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "dwell",
+          "index": 1,
+          "ms": 2516
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "frame",
+          "index": 2,
+          "duration": 3500
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "dwell",
+          "index": 2,
+          "ms": 3517
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "end",
+          "reason": "complete",
+          "frames": 3,
+          "hit": true
+        }
+      ],
+      "flow": [
+        [
+          "us",
+          "complete"
+        ]
+      ],
+      "usConsumed": 0,
+      "scoreFlow": [
+        "judge",
+        "point-win"
+      ],
+      "score": [
+        1,
+        0
+      ],
+      "reset": {
+        "active": null,
+        "score": [
+          0,
+          0
+        ],
+        "us": 100,
+        "last": {
+          "id": 4,
+          "kind": "us",
+          "event": "end",
+          "reason": "cancel",
+          "frames": 1,
+          "hit": false
+        }
+      },
+      "errors": []
+    },
+    "plansAndNarrative": {
+      "mode": "content injection",
+      "build": {
+        "version": "0.55",
+        "cinematic": "0.55-crossfade",
+        "runtime": "0.55"
+      },
+      "plans": [
+        {
+          "style": "fast",
+          "i": 1,
+          "frames": 2,
+          "duration": 6000,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "fast",
+          "i": 3,
+          "frames": 3,
+          "duration": 8000,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "loop",
+          "i": 0,
+          "frames": 2,
+          "duration": 6000,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "chop",
+          "i": 2,
+          "frames": 1,
+          "duration": 3500,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "chop",
+          "i": 4,
+          "frames": 1,
+          "duration": 3500,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "chop",
+          "i": 9,
+          "frames": 2,
+          "duration": 6000,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "chop",
+          "i": 10,
+          "frames": 1,
+          "duration": 3500,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "all",
+          "i": 0,
+          "frames": 2,
+          "duration": 6000,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "all",
+          "i": 1,
+          "frames": 2,
+          "duration": 6000,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "all",
+          "i": 2,
+          "frames": 1,
+          "duration": 3500,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "all",
+          "i": 3,
+          "frames": 3,
+          "duration": 8000,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "all",
+          "i": 4,
+          "frames": 1,
+          "duration": 3500,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "all",
+          "i": 9,
+          "frames": 2,
+          "duration": 6000,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        },
+        {
+          "style": "all",
+          "i": 10,
+          "frames": 1,
+          "duration": 3500,
+          "unique": true,
+          "valid": true,
+          "names": 1
+        }
+      ],
+      "title": {
+        "font": "40.608px",
+        "text": "雷霆一閃",
+        "frame": 376,
+        "word": 342
+      },
+      "manualNagi": {
+        "lead": "看到了嗎？",
+        "hero": "你的努力沒有白費。",
+        "visible": "1",
+        "active": "match-narrative"
+      },
+      "manualResult": true,
+      "errors": []
+    }
   },
-  "cancel": {
-    "player": 100,
-    "enemy": 0,
-    "boss": false,
-    "armed": false
-  },
-  "arena_click_preserves": true,
-  "pause": [
-    216.59999999999945,
-    216.59999999999945
-  ],
-  "skip": {
-    "id": 1,
-    "kind": "us",
-    "event": "end",
-    "reason": "skip",
-    "frames": 1,
-    "hit": false
-  },
-  "consumption": {
-    "player": 0,
-    "enemy": 0,
-    "boss": false,
-    "armed": false
-  },
-  "viewport": {
-    "width": 390,
-    "height": 844,
-    "scrollWidth": 390,
-    "scrollHeight": 844
-  },
-  "errors": [],
-  "version": "0.54",
-  "verified_asset_hashes": 85,
-  "js_syntax": "passed",
+  "unchangedMediaHashes": 85,
   "limitations": [
-    "Browser direct navigation blocked; content injection substituted media data URLs and audio fetch.",
-    "Full uninterrupted timeline, all 21 scenarios, point deduplication under repeated callbacks, reset, live GitHub and iPhone not certified.",
-    "Rainbow class and names observed; computed visual border not independently captured."
+    "Chromium content injection (local URL navigation blocked by environment); no live GitHub or iPhone verification.",
+    "Full gameplay played for fast US; separate point-win and manual narrative fixtures. Other eligible US plans structurally checked, not every skill played.",
+    "Final typography screenshot tested in extra run; bootstrap build guard syntax checked but not exercised in actual HTTP navigation.",
+    "Existing partial art library, synthetic audio and legacy gameplay functions remain."
   ]
 }

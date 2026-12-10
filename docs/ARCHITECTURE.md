@@ -36,3 +36,6 @@ For later code modularization, establish regression tests and an explicit state/
 ## v0.54 stabilisation
 
 `normalizePlan54` removes repeated source images; `run53` rejects overlapping sessions on the same token; `pointSerial54`/`scoredSerial54` guard repeated score commits. The existing runtime remains cumulative, not a complete event-director rewrite.
+
+## v0.55
+The cinematic clock controls incoming/outgoing opacity and start/end fades. Duplicate completed events are tracked by match token, point serial, rally and event category. Point results use the point serial captured before the shot. Runtime build marker and bootstrap handshake identify mixed releases.

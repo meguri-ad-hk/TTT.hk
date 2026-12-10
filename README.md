@@ -1,4 +1,4 @@
-# Table Tennis Tamashii (TTT) — v0.54
+# Table Tennis Tamashii (TTT) — v0.55
 
 GitHub Pages deployment package for the existing Ultimate Skill Showcase. This is a development/test build, not a final public beta.
 
@@ -61,3 +61,12 @@ Event 17 (fast-style US) starts by default with US 100. Open Settings to switch 
 - Single active cinematic session; overlapping requests are blocked, point scoring has a serial guard, and the redundant score overlay is removed.
 - Stage image URL resolves against document.baseURI (retains Stage Fix).
 - QA: JS syntax, asset hashes, boot, partial charge, arm/cancel, skill names and power, arena click, pause, explicit skip, consumption, mobile viewport passed in content injection. Full event regression and live deployment are unverified. See docs/qa-results.json.
+
+## v0.55 cinematic stabilisation
+
+- Fixed root paths; upload the contents, not a versioned directory. Deploy all changed files in one commit.
+- Settings displays BUILD 0.55 · CINEMATIC 0.55 from the running JS. All CSS/JS URLs are versioned; bootstrap rejects mismatched cinematic/runtime versions.
+- Three distinct artwork beats for smash US (2.0/2.5/3.5 s); fewer if only fewer appropriate assets are available. Single RAF clock controls crossfade and pause; previous artwork remains visible during transition.
+- Event keys and captured point IDs prevent repeated event playback and stale point callbacks. Existing score → judge → one reaction sequence retained.
+- Separate US, judge and Nagi typography. Existing assets unchanged.
+- QA evidence and limitations in docs/qa-results.json. Live GitHub Pages and iPhone verification remain outstanding.
