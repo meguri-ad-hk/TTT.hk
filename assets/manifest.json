@@ -1,0 +1,782 @@
+{
+  "version": "0.52",
+  "source": "TTT_Battle_Showcase_v052.html",
+  "source_sha256": "8654dc5ceeedb8e4c06595e4f106efc03ed9e8ee2a6d5d59df614ed42836f98f",
+  "media_references": 77,
+  "unique_media_files": 77,
+  "audio_files": [
+    {
+      "id": "celebration",
+      "path": "assets/audio/celebration.wav",
+      "rate": 44100,
+      "samples": 23373,
+      "seconds": 0.53,
+      "pcm_sha256": "5c9b7368e42baa9a8fad44840279ad502d398d32f1affd490cb34a2399a78048",
+      "sha256": "669c12a4b2ff4b840cbc4c9be87797491b05f97b647f057f69be1a11f2690ee5"
+    },
+    {
+      "id": "effort_a",
+      "path": "assets/audio/effort_a.wav",
+      "rate": 44100,
+      "samples": 14112,
+      "seconds": 0.32,
+      "pcm_sha256": "c0fdb9db7aa8f788df3fdd5fd6d10b66a892782f23dd39ec9b4c736eefb26f5e",
+      "sha256": "b2b900b3d4e558a6f1e91ba3340d2d51f86389f945e0ca74b766088fd518e18b"
+    },
+    {
+      "id": "effort_b",
+      "path": "assets/audio/effort_b.wav",
+      "rate": 44100,
+      "samples": 10584,
+      "seconds": 0.24,
+      "pcm_sha256": "a1a46295a2db5653a95a9b2ad2b0eb7c3660484252699ae9caf7c4863e04e608",
+      "sha256": "5521110ad5318a40af966f07cba6b5698067be897fce1f59b2877a6b338c499f"
+    },
+    {
+      "id": "frustration",
+      "path": "assets/audio/frustration.wav",
+      "rate": 44100,
+      "samples": 15876,
+      "seconds": 0.36,
+      "pcm_sha256": "7f69b4c74260948a56f04b946e860dbd9a58cc3e198d62cde8324d4f21b6ec9c",
+      "sha256": "f0ba98b2e88add5dca44cc3d9f4b25c0f522649bc374ca5590a5625126f572cd"
+    },
+    {
+      "id": "net_touch",
+      "path": "assets/audio/net_touch.wav",
+      "rate": 44100,
+      "samples": 5733,
+      "seconds": 0.13,
+      "pcm_sha256": "edac7f145e4409cf236dfd6640a5d03d915a53e7266559275d79f9742db91d30",
+      "sha256": "d1d7c4e8f0e967ab54212a92887789a91af0aa50193d07c603a25966c07b7f1f"
+    },
+    {
+      "id": "paddle_hit",
+      "path": "assets/audio/paddle_hit.wav",
+      "rate": 44100,
+      "samples": 3748,
+      "seconds": 0.085,
+      "pcm_sha256": "5de537632e9a251724e689e62a081eeaa56fab61328d16bdf3a25e041b6b4d59",
+      "sha256": "23bf27e2a4ad06665cdf6dfbdedab96f6cff47e8dbda26f89ef79020bad7f496"
+    },
+    {
+      "id": "smash_shout",
+      "path": "assets/audio/smash_shout.wav",
+      "rate": 44100,
+      "samples": 21168,
+      "seconds": 0.48,
+      "pcm_sha256": "99701a51e061e877d660c1fea31a883969f1bd5f2ca433250cfd0eb069ca865c",
+      "sha256": "96a3625721314c014eeb6388d01a1661d9fee301310bb27b578ebb2d26d150b9"
+    },
+    {
+      "id": "table_bounce",
+      "path": "assets/audio/table_bounce.wav",
+      "rate": 44100,
+      "samples": 4851,
+      "seconds": 0.11,
+      "pcm_sha256": "8a5d8ba0eb82ed30e1c69f4896fbd0ba4349f306812468e695219a8e3a96ee7e",
+      "sha256": "88fffdf52152b7e2367063b7db468154159d6ad181880b185a78fc8fea132cc7"
+    }
+  ],
+  "media": [
+    {
+      "source_role": "characters/umpire/gesture",
+      "path": "assets/characters/umpire/gesture.webp",
+      "mime": "image/webp",
+      "bytes": 51728,
+      "sha256": "53f7c04bb3aa83908d6baec46c01bd6dd377c49f23df6eccb9ba5bacb5c19ea0",
+      "width": 473,
+      "height": 541
+    },
+    {
+      "source_role": "characters/haru/legacy-body",
+      "path": "assets/characters/haru/legacy-body.webp",
+      "mime": "image/webp",
+      "bytes": 46750,
+      "sha256": "1260dc207d47206ed5a0aedc75025b1e83313ff9f8d23424379df4e179f44988",
+      "width": 485,
+      "height": 575
+    },
+    {
+      "source_role": "characters/legacy/ren-body",
+      "path": "assets/characters/legacy/ren-body.webp",
+      "mime": "image/webp",
+      "bytes": 43434,
+      "sha256": "9206c4328d05ac9b59e02882b9c761708a1c2ee3908e0dcd289011ddaee5dac1",
+      "width": 485,
+      "height": 575
+    },
+    {
+      "source_role": "characters/haru/legacy-portrait",
+      "path": "assets/characters/haru/legacy-portrait.webp",
+      "mime": "image/webp",
+      "bytes": 21612,
+      "sha256": "875f0dc5be29722aefbfd008a4305b728d81d93011170c89ad88e743bb7d00c7",
+      "width": 280,
+      "height": 255
+    },
+    {
+      "source_role": "characters/legacy/ren-portrait",
+      "path": "assets/characters/legacy/ren-portrait.webp",
+      "mime": "image/webp",
+      "bytes": 18094,
+      "sha256": "6672811eb0888d4373d1a07f2b4fd1f698f1b7c6ad6094aee74890b577a04256",
+      "width": 280,
+      "height": 255
+    },
+    {
+      "source_role": "characters/haru/legacy-pose-01",
+      "path": "assets/characters/haru/legacy-pose-01.webp",
+      "mime": "image/webp",
+      "bytes": 9506,
+      "sha256": "3ef446aeec4b7c21e174b41abd08271215ca2aa3518187e75fb3947dd02e7cd0",
+      "width": 176,
+      "height": 141
+    },
+    {
+      "source_role": "characters/haru/legacy-pose-02",
+      "path": "assets/characters/haru/legacy-pose-02.webp",
+      "mime": "image/webp",
+      "bytes": 9162,
+      "sha256": "b3625900c7911e2f1a7b219adf98798935fa9c692d56c70811fa057970e0df5c",
+      "width": 176,
+      "height": 141
+    },
+    {
+      "source_role": "characters/haru/legacy-pose-03",
+      "path": "assets/characters/haru/legacy-pose-03.webp",
+      "mime": "image/webp",
+      "bytes": 8778,
+      "sha256": "546bc1c1ecde04d8c1625389ab2d234f4f6edd4ce18e8a2a0a770154431da85a",
+      "width": 176,
+      "height": 141
+    },
+    {
+      "source_role": "characters/haru/legacy-pose-04",
+      "path": "assets/characters/haru/legacy-pose-04.webp",
+      "mime": "image/webp",
+      "bytes": 8686,
+      "sha256": "dc9386c3e3e65c15ec72f945c6889392efbcda804fb9f60c7fa1317108fbe11e",
+      "width": 176,
+      "height": 141
+    },
+    {
+      "source_role": "characters/haru/legacy-pose-05",
+      "path": "assets/characters/haru/legacy-pose-05.webp",
+      "mime": "image/webp",
+      "bytes": 8678,
+      "sha256": "46c23afea4a2bee816521c1890de15c1b17a4ef4ceaf661c5e42f03c5baf898a",
+      "width": 176,
+      "height": 141
+    },
+    {
+      "source_role": "characters/haru/legacy-pose-06",
+      "path": "assets/characters/haru/legacy-pose-06.webp",
+      "mime": "image/webp",
+      "bytes": 9500,
+      "sha256": "d29f60ebb84cde5bef026dfea26678b3e2b61c729fd91d4c341c11e055c4ce08",
+      "width": 176,
+      "height": 141
+    },
+    {
+      "source_role": "characters/haru/legacy-pose-07",
+      "path": "assets/characters/haru/legacy-pose-07.webp",
+      "mime": "image/webp",
+      "bytes": 9256,
+      "sha256": "550df58e0b38b2f7937a5c72aed42ae59051dd4aca1f09c5f96c1a45ab640511",
+      "width": 176,
+      "height": 141
+    },
+    {
+      "source_role": "characters/haru/legacy-pose-08",
+      "path": "assets/characters/haru/legacy-pose-08.webp",
+      "mime": "image/webp",
+      "bytes": 9470,
+      "sha256": "42eba3c0802325d233221232fa453dd13d2266b6f2b1463ca4a3a467bff83140",
+      "width": 176,
+      "height": 141
+    },
+    {
+      "source_role": "characters/haru/legacy-pose-09",
+      "path": "assets/characters/haru/legacy-pose-09.webp",
+      "mime": "image/webp",
+      "bytes": 9542,
+      "sha256": "d5f4f5146ba1b1e8de2e6804bac64f2ed613e3910c4755620468b5fcf3f831fc",
+      "width": 176,
+      "height": 141
+    },
+    {
+      "source_role": "characters/haru/rear-pose-01",
+      "path": "assets/characters/haru/rear-pose-01.webp",
+      "mime": "image/webp",
+      "bytes": 58204,
+      "sha256": "e80ceee4781c7e068537da41697c21957ab485c8ee3eb408f46f8082d2d5812a",
+      "width": 480,
+      "height": 512
+    },
+    {
+      "source_role": "characters/haru/rear-pose-02",
+      "path": "assets/characters/haru/rear-pose-02.webp",
+      "mime": "image/webp",
+      "bytes": 67534,
+      "sha256": "b79380525179dee2827591ba370f46af70923eb6505080a9b9e144e4a3f89a84",
+      "width": 480,
+      "height": 512
+    },
+    {
+      "source_role": "characters/haru/rear-pose-03",
+      "path": "assets/characters/haru/rear-pose-03.webp",
+      "mime": "image/webp",
+      "bytes": 69528,
+      "sha256": "031f2c7b48fa869a59cf879a77d642e9f2012d8cea4c12770baab265519c5de6",
+      "width": 576,
+      "height": 512
+    },
+    {
+      "source_role": "characters/haru/rear-pose-04",
+      "path": "assets/characters/haru/rear-pose-04.webp",
+      "mime": "image/webp",
+      "bytes": 61026,
+      "sha256": "eee15657341bc70cd7ae0b3923be7bc6750cc698ba1b0ab7137cad0d73cfbfc7",
+      "width": 480,
+      "height": 512
+    },
+    {
+      "source_role": "characters/haru/rear-pose-05",
+      "path": "assets/characters/haru/rear-pose-05.webp",
+      "mime": "image/webp",
+      "bytes": 60300,
+      "sha256": "5112c4f60ed912ad28d5e5bcae0d0f1edf22acd41673d1dc44eb649c5cc6767d",
+      "width": 440,
+      "height": 512
+    },
+    {
+      "source_role": "characters/haru/rear-pose-06",
+      "path": "assets/characters/haru/rear-pose-06.webp",
+      "mime": "image/webp",
+      "bytes": 69664,
+      "sha256": "0a68dc594e569e5f5d16a58b9b73adf5b0a4975c5ce83494d301ed7b078c8653",
+      "width": 616,
+      "height": 512
+    },
+    {
+      "source_role": "stages/community",
+      "path": "assets/stages/community.webp",
+      "mime": "image/webp",
+      "bytes": 178296,
+      "sha256": "dcd639aff627a54debd8db2c6c52f95e97ace36a3d504c4727021970041afa45",
+      "width": 950,
+      "height": 1187
+    },
+    {
+      "source_role": "stages/second-venue",
+      "path": "assets/stages/second-venue.webp",
+      "mime": "image/webp",
+      "bytes": 178552,
+      "sha256": "03ba6749e856e56e63dd99062696875da04b2f7a07984a307dee349c12dd1457",
+      "width": 1000,
+      "height": 1250
+    },
+    {
+      "source_role": "cutins/team/victory",
+      "path": "assets/cutins/team/victory.webp",
+      "mime": "image/webp",
+      "bytes": 171302,
+      "sha256": "026158a5f232db89a1bd322547fc88c0702cd74e93997b30e1c11c989f6ab55f",
+      "width": 965,
+      "height": 541
+    },
+    {
+      "source_role": "cutins/team/defeat",
+      "path": "assets/cutins/team/defeat.webp",
+      "mime": "image/webp",
+      "bytes": 140960,
+      "sha256": "02a298f9a455186dab64039306defe80af86a257ece5469196b3dac1c2cb9617",
+      "width": 965,
+      "height": 539
+    },
+    {
+      "source_role": "legacy/video/smash",
+      "path": "assets/legacy/video/smash.mp4",
+      "mime": "video/mp4",
+      "bytes": 620330,
+      "sha256": "de86ec10d5085bcf7a1165cdcc5e80ee6027e0353df1eb2267c18e265a47ac44"
+    },
+    {
+      "source_role": "legacy/video/celebration",
+      "path": "assets/legacy/video/celebration.mp4",
+      "mime": "video/mp4",
+      "bytes": 318561,
+      "sha256": "cf63ed2586fa395fa270da4dff394c9d72e4fa55e0874d9f32ca1c3644f06b4f"
+    },
+    {
+      "source_role": "characters/nagi/portrait-01",
+      "path": "assets/characters/nagi/portrait-01.webp",
+      "mime": "image/webp",
+      "bytes": 16430,
+      "sha256": "222ccc3d97e49caf67f5dbfb31001ca25045d205484e8114797cf60ea69ce171",
+      "width": 228,
+      "height": 256
+    },
+    {
+      "source_role": "characters/nagi/portrait-02",
+      "path": "assets/characters/nagi/portrait-02.webp",
+      "mime": "image/webp",
+      "bytes": 16302,
+      "sha256": "485557f6325ca115f6d95958813ea3aca3d59def00479d6101983a9ddf126cae",
+      "width": 228,
+      "height": 256
+    },
+    {
+      "source_role": "characters/nagi/portrait-03",
+      "path": "assets/characters/nagi/portrait-03.webp",
+      "mime": "image/webp",
+      "bytes": 17202,
+      "sha256": "d46593bbd87bd2db26fea533c478d17fb14c8c2319facb97ab34b91308821971",
+      "width": 228,
+      "height": 256
+    },
+    {
+      "source_role": "characters/nagi/portrait-04",
+      "path": "assets/characters/nagi/portrait-04.webp",
+      "mime": "image/webp",
+      "bytes": 16854,
+      "sha256": "f25dcb5f71d30942761a88604bffee08bbb46724e2e5c2b67af5ff710177d28b",
+      "width": 228,
+      "height": 256
+    },
+    {
+      "source_role": "characters/nagi/portrait-05",
+      "path": "assets/characters/nagi/portrait-05.webp",
+      "mime": "image/webp",
+      "bytes": 16212,
+      "sha256": "aba4c52237b45db205ae6af1a60ff3013912d43d2d1102e5aa0f02a3edaf76fb",
+      "width": 228,
+      "height": 256
+    },
+    {
+      "source_role": "characters/nagi/portrait-06",
+      "path": "assets/characters/nagi/portrait-06.webp",
+      "mime": "image/webp",
+      "bytes": 16612,
+      "sha256": "852618ad997eae79d410d74935c4ccb3df63a816f53817bfcc3bf36fa12a02c5",
+      "width": 228,
+      "height": 256
+    },
+    {
+      "source_role": "cutins/haru/legacy-storyboard-01",
+      "path": "assets/cutins/haru/legacy-storyboard-01.jpg",
+      "mime": "image/jpeg",
+      "bytes": 148863,
+      "sha256": "16c71f221075bf3df385b299b7dc3ccb737d61f36576fc556a4986f5d4caa14b",
+      "width": 833,
+      "height": 467
+    },
+    {
+      "source_role": "cutins/haru/legacy-storyboard-02",
+      "path": "assets/cutins/haru/legacy-storyboard-02.jpg",
+      "mime": "image/jpeg",
+      "bytes": 515304,
+      "sha256": "db2c5a6c1e96ff64d0a04d3bc7b44cc597ea70be953b862bef0a50efe9866b2b",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/legacy-storyboard-03",
+      "path": "assets/cutins/haru/legacy-storyboard-03.jpg",
+      "mime": "image/jpeg",
+      "bytes": 599423,
+      "sha256": "7e662f9963bbc8a71da554d061c8265372fc1e4bdd08367446f6438c86193227",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/legacy-storyboard-04",
+      "path": "assets/cutins/haru/legacy-storyboard-04.jpg",
+      "mime": "image/jpeg",
+      "bytes": 159723,
+      "sha256": "33f98eef24079f92f3395eea176f8dd3831f2202c6840abedb14c590fe9928c4",
+      "width": 833,
+      "height": 468
+    },
+    {
+      "source_role": "characters/lena/pose-01",
+      "path": "assets/characters/lena/pose-01.webp",
+      "mime": "image/webp",
+      "bytes": 63818,
+      "sha256": "3ca96f7c1cfa1e4597d96549317e62d37d1ad9db11c021ef3a7b0b647e15410e",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "source_role": "characters/lena/pose-02",
+      "path": "assets/characters/lena/pose-02.webp",
+      "mime": "image/webp",
+      "bytes": 72066,
+      "sha256": "20266547129278b5cf06d5f5a3b1e9c960d49e242de0639157e32f2482121010",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "source_role": "characters/lena/pose-03",
+      "path": "assets/characters/lena/pose-03.webp",
+      "mime": "image/webp",
+      "bytes": 77546,
+      "sha256": "cc2e3dd8d8776b78a4b1c25b4601662e5c83a06316bec61fc44516537c2fe166",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "source_role": "characters/lena/pose-04",
+      "path": "assets/characters/lena/pose-04.webp",
+      "mime": "image/webp",
+      "bytes": 68896,
+      "sha256": "884052cb5d8f78fb7a1cbb36b6c5eb3594082068e577e0807d18af3ac7a8c4e0",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "source_role": "characters/lena/pose-05",
+      "path": "assets/characters/lena/pose-05.webp",
+      "mime": "image/webp",
+      "bytes": 71188,
+      "sha256": "eb0250356a7cadccd0bfb8690fa2ae4227058fb21337903e64d1dbc3d7aa324e",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "source_role": "characters/lena/pose-06",
+      "path": "assets/characters/lena/pose-06.webp",
+      "mime": "image/webp",
+      "bytes": 58832,
+      "sha256": "16593764a4270e9680b7dfd72007d287440d5e5c5317e9c3484728e37b96b911",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "source_role": "characters/haru/pose-01",
+      "path": "assets/characters/haru/pose-01.webp",
+      "mime": "image/webp",
+      "bytes": 80696,
+      "sha256": "e3d8bd95ee871aad96e93775f6f0a540b5c1a3a950ce2c70f0e0dfb6b89eb2d5",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "source_role": "characters/haru/pose-02",
+      "path": "assets/characters/haru/pose-02.webp",
+      "mime": "image/webp",
+      "bytes": 89550,
+      "sha256": "420b96a9684174186b2818e8b45a2f80f5337c21a98188a29732377708cedbad",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "source_role": "characters/haru/pose-03",
+      "path": "assets/characters/haru/pose-03.webp",
+      "mime": "image/webp",
+      "bytes": 104404,
+      "sha256": "1ed386ee03d4add4e4e9d4eb66400242ecab305188fc2eb49d5f89bfa6c84812",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "source_role": "characters/haru/pose-04",
+      "path": "assets/characters/haru/pose-04.webp",
+      "mime": "image/webp",
+      "bytes": 86540,
+      "sha256": "40b8709902e5d93d57ce52087936c34feed59b10acfe9590f073b083413f7dca",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "source_role": "characters/haru/pose-05",
+      "path": "assets/characters/haru/pose-05.webp",
+      "mime": "image/webp",
+      "bytes": 90874,
+      "sha256": "3f128eea36d8d162fd78d5cd594dc96a789e1473775fa67d4e377295284d52d0",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "source_role": "characters/haru/pose-06",
+      "path": "assets/characters/haru/pose-06.webp",
+      "mime": "image/webp",
+      "bytes": 79092,
+      "sha256": "29f251a4f9b94bf26f3000ee5e614d396a80a607c2607f1aae3c94ec7c1dddf5",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "source_role": "cutins/haru/approved45-01",
+      "path": "assets/cutins/haru/approved45-01.jpg",
+      "mime": "image/jpeg",
+      "bytes": 502832,
+      "sha256": "10a4eee4524ef55d97a5a866485ca7ca3a953fea2bab8a37e0d8b12a95f8b5f3",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/approved45-02",
+      "path": "assets/cutins/haru/approved45-02.jpg",
+      "mime": "image/jpeg",
+      "bytes": 635182,
+      "sha256": "e041b6be8c7905db907a6a45c9bf4f6fba261f5a3dce8cc4bd73c81a4f185346",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/approved45-03",
+      "path": "assets/cutins/haru/approved45-03.jpg",
+      "mime": "image/jpeg",
+      "bytes": 464645,
+      "sha256": "d2fd5f434c56e5cd3bb0513197c3a272aa931ce98821e12972cd3cc9ac18449b",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/approved45-04",
+      "path": "assets/cutins/haru/approved45-04.jpg",
+      "mime": "image/jpeg",
+      "bytes": 602205,
+      "sha256": "6f4721fc4642909831f96e78933ff99ffef3a94f47083551d4a5957175a78589",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/nagi/narrative-01",
+      "path": "assets/cutins/nagi/narrative-01.webp",
+      "mime": "image/webp",
+      "bytes": 65296,
+      "sha256": "40ed4fb7506f69322ea8550640d0d5146126eba553f951904ce54f43ef1a783a",
+      "width": 407,
+      "height": 596
+    },
+    {
+      "source_role": "cutins/nagi/narrative-02",
+      "path": "assets/cutins/nagi/narrative-02.webp",
+      "mime": "image/webp",
+      "bytes": 64962,
+      "sha256": "7517e1f5a22065d7f319604a933a26e59becdeff35db3b31ceed95c45cd87211",
+      "width": 408,
+      "height": 596
+    },
+    {
+      "source_role": "cutins/nagi/narrative-03",
+      "path": "assets/cutins/nagi/narrative-03.webp",
+      "mime": "image/webp",
+      "bytes": 66260,
+      "sha256": "d7d0c70b55204283f918cd6961cd0cd4e9072afa363ad6e5dea9f3d722f8f4d7",
+      "width": 404,
+      "height": 596
+    },
+    {
+      "source_role": "cutins/nagi/narrative-04",
+      "path": "assets/cutins/nagi/narrative-04.webp",
+      "mime": "image/webp",
+      "bytes": 65426,
+      "sha256": "d6ef95b20588d54452e126bfb5fa707fa2d57979aa919c2eb6f66b6d6679a1f6",
+      "width": 407,
+      "height": 597
+    },
+    {
+      "source_role": "cutins/nagi/narrative-05",
+      "path": "assets/cutins/nagi/narrative-05.webp",
+      "mime": "image/webp",
+      "bytes": 65520,
+      "sha256": "5be4d1fa73a3933f2236934078ce46e249515bff1fb18ea3f8539e9bc145f59e",
+      "width": 408,
+      "height": 597
+    },
+    {
+      "source_role": "cutins/nagi/narrative-06",
+      "path": "assets/cutins/nagi/narrative-06.webp",
+      "mime": "image/webp",
+      "bytes": 64834,
+      "sha256": "2431da10115fe9f1b2a9c2ecf422d617931b4c871648d8fe5fe4d4afbe63ec2f",
+      "width": 404,
+      "height": 597
+    },
+    {
+      "source_role": "cutins/haru/legacy50-01",
+      "path": "assets/cutins/haru/legacy50-01.jpg",
+      "mime": "image/jpeg",
+      "bytes": 414676,
+      "sha256": "8b2c542e752929f9b0ef0f846a103f67583bd0749037b9f7bdfac7105524992d",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/legacy50-02",
+      "path": "assets/cutins/haru/legacy50-02.jpg",
+      "mime": "image/jpeg",
+      "bytes": 526501,
+      "sha256": "dcc12014a61ce1282761fa434ceaac7d03173b4c76dd67f93ca50aeb43898c84",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/legacy50-03",
+      "path": "assets/cutins/haru/legacy50-03.jpg",
+      "mime": "image/jpeg",
+      "bytes": 446629,
+      "sha256": "6b394389ed9f0c00afa7c177ee8b1db8c7b4f449793d78306cec6806b1d4ff99",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/legacy50-04",
+      "path": "assets/cutins/haru/legacy50-04.jpg",
+      "mime": "image/jpeg",
+      "bytes": 441423,
+      "sha256": "e595153b210a252f278b138fb2651838844a588323203e85df27c77c225951e6",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/legacy50-05",
+      "path": "assets/cutins/haru/legacy50-05.jpg",
+      "mime": "image/jpeg",
+      "bytes": 493996,
+      "sha256": "e708b8b4dc7b965b37ced60bc790f3851bcd276d388055852ea2201cc86c07ba",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/legacy50-06",
+      "path": "assets/cutins/haru/legacy50-06.jpg",
+      "mime": "image/jpeg",
+      "bytes": 405307,
+      "sha256": "cf9f4c860636010de8af018c0d26415665e5c103ac8d35de9e3d8a3a12bc7a85",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/E02-A",
+      "path": "assets/cutins/haru/E02-A.jpg",
+      "mime": "image/jpeg",
+      "bytes": 296970,
+      "sha256": "abe463315776cc3ac9ef82cccb017108eeb3825585b47ab4aa429b65de2941d6",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/P01-A",
+      "path": "assets/cutins/haru/P01-A.jpg",
+      "mime": "image/jpeg",
+      "bytes": 319466,
+      "sha256": "84c31875afc5edfdcfecf49343eb87386ee93e6b29e4e4cbe0f027f6ef9130ce",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/P01-B",
+      "path": "assets/cutins/haru/P01-B.jpg",
+      "mime": "image/jpeg",
+      "bytes": 301554,
+      "sha256": "4915c9ea8818ed5435753723cdbea49d235d00030369663eb25375f2ed840866",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/P02-A",
+      "path": "assets/cutins/haru/P02-A.jpg",
+      "mime": "image/jpeg",
+      "bytes": 378688,
+      "sha256": "aed84c8b0ca0b99577e71f27961c997599aa821ff50032e3ba9e3ca0e76215a1",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/P02-B",
+      "path": "assets/cutins/haru/P02-B.jpg",
+      "mime": "image/jpeg",
+      "bytes": 361614,
+      "sha256": "8d4258aed832ebccdb139754e629b078f3aa245bbb840b57ba21445e8672bafa",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/P03-A",
+      "path": "assets/cutins/haru/P03-A.jpg",
+      "mime": "image/jpeg",
+      "bytes": 310461,
+      "sha256": "1c48b9c250772c6f83a5c65507d0c581a64f37765b422a529f9a4745f58c284a",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/P03-B",
+      "path": "assets/cutins/haru/P03-B.jpg",
+      "mime": "image/jpeg",
+      "bytes": 283664,
+      "sha256": "99e2c340416da918140da5f2b1033172e20504a24d55ecaf39dda3b429e4a8fd",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/P04-A",
+      "path": "assets/cutins/haru/P04-A.jpg",
+      "mime": "image/jpeg",
+      "bytes": 336764,
+      "sha256": "b0c45965baf0a4a41056cf1f210b7b748ec6ff6ef9a0ece3b1f697664be9d46d",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/P05-A",
+      "path": "assets/cutins/haru/P05-A.jpg",
+      "mime": "image/jpeg",
+      "bytes": 350665,
+      "sha256": "f0d5f04b46827f0619093bfc0b0be32f8d9b924da7e126156d8a7bb9fc9ad9b0",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/P05-B",
+      "path": "assets/cutins/haru/P05-B.jpg",
+      "mime": "image/jpeg",
+      "bytes": 384491,
+      "sha256": "878ae8fc1db1723215563f94eb254f1548536c08fcba000210f78ac914d2ae38",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/P06-A",
+      "path": "assets/cutins/haru/P06-A.jpg",
+      "mime": "image/jpeg",
+      "bytes": 310530,
+      "sha256": "865896b91fd91d49e0f67149a06dc41590cce0534a069ddff796c912f2309fa4",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/P06-B",
+      "path": "assets/cutins/haru/P06-B.jpg",
+      "mime": "image/jpeg",
+      "bytes": 326969,
+      "sha256": "2468b52bdec9bced493d5eeb2486cc6c548b6dd90988934ad583202895cc33f2",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "source_role": "cutins/haru/R01-A",
+      "path": "assets/cutins/haru/R01-A.jpg",
+      "mime": "image/jpeg",
+      "bytes": 394614,
+      "sha256": "7affb342a7b84209e3b03e22225e34fd277957786cd7528cfbea8caf50d00b80",
+      "width": 1672,
+      "height": 941
+    }
+  ],
+  "known_missing_haru_cutins": [
+    "P04-B",
+    "E01-A",
+    "E01-B",
+    "E02-B",
+    "R01-B",
+    "R02-A",
+    "R02-B"
+  ],
+  "note": "Original encoded media retained, including legacy fallback assets. This is a deployment conversion, not new art or balancing."
+}

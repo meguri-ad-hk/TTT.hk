@@ -1,0 +1,113 @@
+{
+  "direct_browser_navigation": "Blocked by environment administrator; no live GitHub deployment tested.",
+  "checks": {
+    "http_files_verified": 93,
+    "boot": {
+      "player": 100,
+      "enemy": 0,
+      "boss": false,
+      "armed": false
+    },
+    "audio_loaded": 8,
+    "mobile_layout": {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 844,
+      "cards": 4
+    },
+    "normal_smash": 91,
+    "buff_smash": 146,
+    "consumption": {
+      "player": 0,
+      "enemy": 0,
+      "boss": false,
+      "armed": false
+    },
+    "cutin_visible": true,
+    "skip_closed": true,
+    "us_fixtures": [
+      {
+        "style": "fast",
+        "state": {
+          "player": 100,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "cards": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "style": "loop",
+        "state": {
+          "player": 100,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "cards": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "style": "chop",
+        "state": {
+          "player": 100,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "cards": [
+          9,
+          10
+        ]
+      },
+      {
+        "style": "all",
+        "state": {
+          "player": 100,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "cards": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "style": "all",
+        "state": {
+          "player": 100,
+          "enemy": 100,
+          "boss": true,
+          "armed": false
+        },
+        "cards": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "desktop_layout": {
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 900
+    }
+  },
+  "runtime_errors": [],
+  "test_scope": "Static local HTTP verification and Chromium content-injection test using exact extracted JS/CSS, with media paths resolved to data URIs and WAV fetch simulated from the same files."
+}
