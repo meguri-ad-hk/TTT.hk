@@ -1,6 +1,6 @@
-import { runtime } from './state.js?v=062';
-import { $, clamp } from './dom.js?v=062';
-import { pick, tacKeysByIndex } from './game-config.js?v=062';
+import { runtime } from './state.js?v=062r1';
+import { $, clamp } from './dom.js?v=062r1';
+import { pick, tacKeysByIndex } from './game-config.js?v=062r1';
 // TTT 0.62 — explicit ES module.
 export const moves=[{n:'正手拉球',p:76,a:86,c:.5,e:'強上旋',i:'spin',art:0},{n:'反手快撥',p:60,a:93,c:.2,e:'快攻',i:'fast',art:1},{n:'搓球',p:29,a:97,c:.2,e:'下旋限制',i:'back',art:2},{n:'扣殺',p:91,a:72,c:.8,e:'直接得分',i:'up',art:3},{n:'擋球',p:38,a:96,c:.1,e:'穩定回球',i:'shield',art:4},{n:'下旋發球',p:48,a:94,c:.2,e:'限制進攻',i:'back',art:5},{n:'逆旋發球',p:64,a:89,c:.3,e:'搶攻',i:'spin',art:6},{n:'快長發球',p:72,a:85,c:.4,e:'壓縮反應',i:'fast',art:7},{n:'短球發球',p:31,a:97,c:.1,e:'限制進攻',i:'shield',art:8},{n:"極限救球",p:18,a:54,c:1.2,e:"勉強到枱",i:"shield",art:4},{n:"高球救援",p:12,a:72,c:.6,e:"高吊回球",i:"up",art:4}];
 export function ballFrom(i,p,serve=false){if(i>=9)return {spin:"弱上旋",speed:i===9?24:18,pos:pick(["中路","正手位","反手位"]),depth:"長球",height:"偏高",serve:false};let spin=i===2||i===5?'強下旋':i===8?'弱下旋':i===0?'強上旋':i===3||i===7?'弱上旋':i===6?'中上旋':i===4?'弱上旋':'中上旋';let speed=clamp(Math.round(p+(Math.random()-.5)*16),15,99);let short=(i===2||i===5||i===8)&&Math.random()<.75;let high=i===4&&Math.random()<.55||p<35&&!short&&Math.random()<.5;let pos=pick(['正手位','反手位','中路','正手大角','反手大角']);let depth=short?'短球':high?'半出台':'長球';return {spin,speed,pos,depth,height:high?'偏高':'偏低',serve}}

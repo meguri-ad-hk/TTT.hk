@@ -1,6 +1,6 @@
-import { runtime } from './state.js?v=062';
-import { $ } from './dom.js?v=062';
-import { audioBank } from './audio-bank.js?v=062';
+import { runtime } from './state.js?v=062r1';
+import { $ } from './dom.js?v=062r1';
+import { audioBank } from './audio-bank.js?v=062r1';
 // TTT 0.62 — explicit ES module.
 runtime.crowdNode40 = null;
 export function stopCrowd40(){try{runtime.crowdNode40?.stop()}catch{}runtime.crowdNode40=null}

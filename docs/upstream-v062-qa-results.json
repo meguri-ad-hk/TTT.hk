@@ -1,0 +1,1122 @@
+{
+  "build": "0.62",
+  "scope": "Asset registry/lifecycle refactor; exact retained media bytes; no gameplay changes",
+  "showcase": {
+    "passed": 21,
+    "total": 21,
+    "fixtures": [
+      {
+        "event": 0,
+        "point": [
+          1,
+          0
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "key",
+            "reason": "complete",
+            "frames": 3
+          },
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "point-win",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 12,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 1,
+        "point": [
+          0,
+          0
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "play",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 12,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 2,
+        "point": [
+          1,
+          0
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "play",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "point-win",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 12,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 3,
+        "point": [
+          0,
+          1
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "play",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "narrative",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 18,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 4,
+        "point": [
+          1,
+          0
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "point-win",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 5,
+        "point": [
+          0,
+          1
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "narrative",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 6,
+        "point": [
+          11,
+          9
+        ],
+        "terminal": "result",
+        "trace": [
+          {
+            "kind": "key",
+            "reason": "complete",
+            "frames": 3
+          },
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "match-win",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "match-narrative",
+            "reason": "continue",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 12,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 7,
+        "point": [
+          11,
+          7
+        ],
+        "terminal": "result",
+        "trace": [
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "match-win",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "match-narrative",
+            "reason": "continue",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 8,
+        "point": [
+          7,
+          11
+        ],
+        "terminal": "result",
+        "trace": [
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "match-loss",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "match-narrative",
+            "reason": "continue",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 9,
+        "point": [
+          11,
+          7
+        ],
+        "terminal": "result",
+        "trace": [],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 10,
+        "point": [
+          0,
+          0
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "narrative",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 11,
+        "point": [
+          0,
+          0
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "narrative",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 12,
+        "point": [
+          0,
+          0
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "narrative",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 13,
+        "point": [
+          10,
+          9
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "narrative",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 14,
+        "point": [
+          11,
+          7
+        ],
+        "terminal": "result",
+        "trace": [
+          {
+            "kind": "match-narrative",
+            "reason": "continue",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 15,
+        "point": [
+          7,
+          11
+        ],
+        "terminal": "result",
+        "trace": [
+          {
+            "kind": "match-narrative",
+            "reason": "continue",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 16,
+        "point": [
+          1,
+          0
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "us",
+            "reason": "complete",
+            "frames": 3
+          },
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "point-win",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 17,
+        "point": [
+          1,
+          0
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "us",
+            "reason": "complete",
+            "frames": 2
+          },
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "point-win",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 18,
+        "point": [
+          0,
+          1
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "us",
+            "reason": "complete",
+            "frames": 2
+          },
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "narrative",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 19,
+        "point": [
+          1,
+          0
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "us",
+            "reason": "complete",
+            "frames": 2
+          },
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "point-win",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": false,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      },
+      {
+        "event": 20,
+        "point": [
+          0,
+          1
+        ],
+        "terminal": "showcase-complete",
+        "trace": [
+          {
+            "kind": "us",
+            "reason": "complete",
+            "frames": 2
+          },
+          {
+            "kind": "us",
+            "reason": "complete",
+            "frames": 2
+          },
+          {
+            "kind": "judge",
+            "reason": "complete",
+            "frames": 1
+          },
+          {
+            "kind": "narrative",
+            "reason": "complete",
+            "frames": 1
+          }
+        ],
+        "us": {
+          "player": 0,
+          "enemy": 0,
+          "boss": true,
+          "armed": false
+        },
+        "layout": [
+          390,
+          844,
+          390,
+          844
+        ],
+        "pass": true
+      }
+    ],
+    "errors": []
+  },
+  "controls": {
+    "mode": "Chromium real clock, ES modules via import map and original media bytes",
+    "errors": [],
+    "checks": {
+      "boot": {
+        "version": "0.62",
+        "cinematic": "0.62",
+        "runtime": "0.62",
+        "architecture": "esm-dag"
+      },
+      "assets": 8,
+      "cta": {
+        "width": [
+          186,
+          186
+        ],
+        "height": [
+          40,
+          40
+        ],
+        "font": [
+          "650 13.26px / 14.586px \"Noto Sans TC\", \"PingFang TC\", \"Microsoft JhengHei\", system-ui, sans-serif",
+          "650 13.26px / 14.586px \"Noto Sans TC\", \"PingFang TC\", \"Microsoft JhengHei\", system-ui, sans-serif"
+        ],
+        "label": "必殺技",
+        "fullFill": "184px",
+        "animation": "rainbow-flow, rainbow-ready",
+        "skipHidden": true,
+        "stage": "community",
+        "background": true
+      },
+      "armed": [
+        {
+          "id": 1,
+          "name": "疾風快擊",
+          "power": "101",
+          "background": "linear-gradient(160deg, rgb(26, 68, 77), rgb(18, 46, 57) 63%, rgb(16, 35, 47)), linear-gradient(105deg, rgb(239, 133, 145), rgb(242, 211, 145), rgb(131, 215, 186), rgb(138, 185, 240), rgb(196, 158, 233), rgb(239, 133, 145))"
+        },
+        {
+          "id": 3,
+          "name": "雷霆一閃",
+          "power": "146",
+          "background": "linear-gradient(160deg, rgb(26, 68, 77), rgb(18, 46, 57) 63%, rgb(16, 35, 47)), linear-gradient(105deg, rgb(239, 133, 145), rgb(242, 211, 145), rgb(131, 215, 186), rgb(138, 185, 240), rgb(196, 158, 233), rgb(239, 133, 145))"
+        }
+      ],
+      "control_lock": true,
+      "pause_elapsed": [
+        349.96800000000076,
+        349.96800000000076
+      ],
+      "crossfade": {
+        "count": 2,
+        "opacity": [
+          "1",
+          "0.111918"
+        ],
+        "front": "0.111918",
+        "back": "1"
+      },
+      "real_us_trace": [
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "preload",
+          "assets": 3
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "frame",
+          "index": 0,
+          "duration": 2000
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "dwell",
+          "index": 0,
+          "ms": 2017
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "frame",
+          "index": 1,
+          "duration": 2500
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "dwell",
+          "index": 1,
+          "ms": 2517
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "frame",
+          "index": 2,
+          "duration": 3500
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "dwell",
+          "index": 2,
+          "ms": 3517
+        },
+        {
+          "id": 1,
+          "kind": "us",
+          "event": "end",
+          "reason": "complete",
+          "frames": 3,
+          "hit": true
+        }
+      ],
+      "point_flow": [
+        "us",
+        "judge",
+        "point-win"
+      ],
+      "audio_counts": {
+        "smash_shout": 1,
+        "paddle_hit": 1,
+        "table_bounce": 1,
+        "celebration": 1
+      },
+      "skip_reset": true,
+      "queue": [
+        {
+          "id": 5,
+          "kind": "qa-A",
+          "event": "preload",
+          "assets": 0
+        },
+        {
+          "id": 5,
+          "kind": "qa-A",
+          "event": "duplicate-request",
+          "requested": "qa-A"
+        },
+        {
+          "id": 5,
+          "kind": "qa-A",
+          "event": "queued",
+          "requested": "qa-B"
+        },
+        {
+          "id": 5,
+          "kind": "qa-A",
+          "event": "frame",
+          "index": 0,
+          "duration": 450
+        },
+        {
+          "id": 5,
+          "kind": "qa-A",
+          "event": "dwell",
+          "index": 0,
+          "ms": 450
+        },
+        {
+          "id": 5,
+          "kind": "qa-A",
+          "event": "end",
+          "reason": "complete",
+          "frames": 1,
+          "hit": false
+        },
+        {
+          "id": 6,
+          "kind": "qa-B",
+          "event": "preload",
+          "assets": 0
+        },
+        {
+          "id": 6,
+          "kind": "qa-B",
+          "event": "frame",
+          "index": 0,
+          "duration": 450
+        },
+        {
+          "id": 6,
+          "kind": "qa-B",
+          "event": "dwell",
+          "index": 0,
+          "ms": 450
+        },
+        {
+          "id": 6,
+          "kind": "qa-B",
+          "event": "end",
+          "reason": "complete",
+          "frames": 1,
+          "hit": false
+        }
+      ],
+      "bad_asset_recovered": true,
+      "custom": {
+        "name": "TEST PLAYER",
+        "profile": "qa-custom",
+        "near": true,
+        "thumbs": true,
+        "frames": 1
+      },
+      "desktop": {
+        "viewport": [
+          1440,
+          900
+        ],
+        "scroll": [
+          1440,
+          900
+        ],
+        "cta": [
+          331,
+          331
+        ]
+      }
+    }
+  },
+  "match": {
+    "mode": "Chromium virtual time; deterministic seeded RNG; actual skill clicks and normal match mode",
+    "errors": [],
+    "championship": "championship",
+    "custom_serve": {
+      "choice": {
+        "i": 5,
+        "tech": "reverse",
+        "spin": "上旋",
+        "mod": "strong",
+        "foot": "fast",
+        "place": 0
+      },
+      "metrics": "命中\n63%\n得分\n11%\n速度\n86\n體力\n0.6\n還原\n20",
+      "completed": true
+    },
+    "normal_match": {
+      "p": 2,
+      "o": 5,
+      "target": 5,
+      "points": 7,
+      "attempts": 8,
+      "over": true,
+      "judges": 7,
+      "result": "比賽結算",
+      "decisions": 8
+    },
+    "duplicate_final_point": true
+  },
+  "deployment": {
+    "modules": 21,
+    "dependency_graph": {
+      "state.js": [],
+      "dom.js": [],
+      "ui.js": [
+        "audio-engine.js",
+        "battle-rules.js",
+        "character.js",
+        "commands.js",
+        "dom.js",
+        "game-config.js",
+        "skill-system.js",
+        "state.js"
+      ],
+      "skill-system.js": [
+        "battle-rules.js",
+        "game-config.js",
+        "state.js"
+      ],
+      "cinematic.js": [
+        "assets.js",
+        "audio-engine.js",
+        "character.js",
+        "cutin-assets.js",
+        "dom.js",
+        "skill-system.js",
+        "state.js"
+      ],
+      "audio-engine.js": [
+        "audio-bank.js",
+        "dom.js",
+        "state.js"
+      ],
+      "game-config.js": [
+        "dom.js"
+      ],
+      "game.js": [
+        "arena.js",
+        "assets.js",
+        "audio-engine.js",
+        "character.js",
+        "cinematic.js",
+        "commands.js",
+        "cutin-assets.js",
+        "dom.js",
+        "event-director.js",
+        "game-config.js",
+        "lifecycle.js",
+        "narrative.js",
+        "showcase.js",
+        "skill-system.js",
+        "state.js",
+        "ui.js",
+        "venue.js"
+      ],
+      "cutin-assets.js": [
+        "character.js",
+        "dom.js",
+        "state.js"
+      ],
+      "bootstrap.js": [
+        "audio-bank.js",
+        "game.js"
+      ],
+      "audio-bank.js": [],
+      "event-director.js": [
+        "arena.js",
+        "audio-engine.js",
+        "battle-rules.js",
+        "character.js",
+        "cinematic.js",
+        "cutin-assets.js",
+        "dom.js",
+        "game-config.js",
+        "lifecycle.js",
+        "narrative.js",
+        "skill-system.js",
+        "state.js",
+        "ui.js"
+      ],
+      "arena.js": [
+        "character.js",
+        "dom.js",
+        "lifecycle.js",
+        "state.js",
+        "venue.js"
+      ],
+      "battle-rules.js": [
+        "dom.js",
+        "game-config.js",
+        "state.js"
+      ],
+      "commands.js": [],
+      "lifecycle.js": [
+        "dom.js",
+        "state.js"
+      ],
+      "venue.js": [
+        "dom.js"
+      ],
+      "character.js": [
+        "assets.js"
+      ],
+      "narrative.js": [
+        "assets.js",
+        "audio-engine.js",
+        "character.js",
+        "cinematic.js",
+        "commands.js",
+        "dom.js",
+        "game-config.js",
+        "state.js"
+      ],
+      "assets.js": [],
+      "showcase.js": [
+        "cinematic.js",
+        "dom.js",
+        "event-director.js",
+        "game-config.js",
+        "narrative.js",
+        "state.js",
+        "ui.js"
+      ]
+    },
+    "cycles": 0,
+    "media_hashes_verified": 59,
+    "http_files_verified": 98,
+    "nested_root_index": true,
+    "unique_dom_ids": 114,
+    "node_syntax": "pass",
+    "orphan_assets": 0,
+    "asset_reference_count": 59
+  },
+  "cleanup_test": {
+    "dry_run": true,
+    "apply": true,
+    "deleted_paths": 39,
+    "unrelated_preserved": true,
+    "all_active_preserved": true
+  },
+  "media_byte_comparison": {
+    "retained": 59,
+    "archived": 26,
+    "passed": true
+  },
+  "limitations": "Browser tests use native ES modules via import map and exact asset bytes, virtual time for fixtures/match and real time for controls. Separate HTTP verification uses actual nested repository URLs. Live GitHub and physical iPhone not tested."
+}

@@ -5,6 +5,6 @@
 - Candidate / archived: not selected by the current runtime; stored separately from deployment, not discarded from source history.
 - Deprecated: old duplicate paths and retired media; remove from the published tree after upload.
 
-`js/assets.js` owns runtime image URLs. `js/audio-bank.js` owns audio URLs and PCM metadata. `assets/manifest.json` inventories deployed media with SHA-256. `tests/verify_deployment.py` checks exact equality between runtime references, inventory and files, plus module dependencies and nested HTTP delivery. Do not add unused placeholders to production. Update registry, inventory, and tests together whenever a new asset becomes active. Candidate art can return later with an explicit semantic role and tests.
+`js/assets.js` owns core runtime image URLs; `js/campaign-data.js` owns the provisional campaign-specific asset URLs. `js/audio-bank.js` owns audio URLs and PCM metadata. `assets/manifest.json` inventories deployed media with SHA-256. `tests/verify_deployment.py` checks exact equality between runtime references, inventory and files, plus module dependencies and nested HTTP delivery. Do not add unused placeholders to production. Update registry, inventory, and tests together whenever a new asset becomes active. Candidate art can return later with an explicit semantic role and tests.
 
 See `asset-cleanup.json` for exact old paths. GitHub uploads overwrite but do not delete absent files. Use the separate cleanup instructions after deploying.

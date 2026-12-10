@@ -1,0 +1,19 @@
+{
+  "mode": "Chromium 390x844, exact modules/assets via import map, mock storage, forced score boundary tests",
+  "errors": [],
+  "checks": [
+    "boot and locked stages",
+    "stage 1 configuration",
+    "actual skill processed",
+    "loss no unlock",
+    "retry score reset",
+    "stage 1 target/name",
+    "stage 1 persisted and unlocked",
+    "stage 2 target/name",
+    "stage 2 persisted and unlocked",
+    "stage 3 target/name",
+    "stage 3 persisted and unlocked",
+    "campaign complete",
+    "four match records"
+  ]
+}

@@ -1,17 +1,12 @@
-# Table Tennis Tamashii — v0.62 Engineering Foundation
+# TTT v0.62 — Integrated Master / Beta 02
 
-Asset lifecycle refactor of v0.61. No new gameplay features; active art and audio are byte-identical, with explicit semantic paths and unused candidates archived.
+One repository, one shared engine. `index.html` is the three-stage campaign; `lab.html` is the original v0.62 gameplay showcase. Campaign assets and modules come from Beta 02 (v0.61), ported onto the original v0.62 asset-cleanup baseline. Battle, audio, cinematic, rules and skill modules retain v0.62 logic. Only game initialization and narrative settlement have campaign hooks; module cache revision is 062r1.
 
 ## Deploy
-Extract the ZIP and upload its contents to the existing GitHub repository root. Keep stable filenames and folders. Commit to the Pages branch. Settings should show **BUILD 0.62 · CINEMATIC 0.62**. No npm build, backend or API key required. For local play, run `python3 -m http.server 8000` from the repository root, then open the served URL. Do not double-click index.html: native ES modules and WAV fetch require HTTP.
+Extract this ZIP and upload its contents (not the enclosing folder) to the repository root on the Pages branch. Keep `.nojekyll`. Do not upload the archived assets ZIP. Use the upstream `docs/asset-cleanup.json` and cleanup script to remove retired old v0.61 asset paths; upload alone does not delete them. Remove any obsolete beta02 directory if previously deployed, after backing up/tagging the repository. The existing root URL becomes the campaign. `/lab.html` is the engineering entry point. Use a local HTTP server, not file://.
 
-## Play
-Start in the charged fast-style US fixture. Settings exposes all 21 Showcase fixtures and normal matches. The equally sized tactical/US controls share their typography and geometry. US is its own charge gauge; the fully charged state uses rainbow motion, not READY text. Eligible cards change name, power and frame after activation. Only bosses have enemy US.
+## Save and scope
+Campaign keeps `ttt.ssp.beta01.v1`; existing same-origin records remain readable. Clear progress affects older builds with the same key. NPC art, local scenes and storyline are provisional. No server-side telemetry. The engine version remains 0.62; integration revision is 062r1, not a separate game version.
 
-## Reproduce tests
-Use Python 3, Playwright, Chromium and Node.js. Run `python tests/verify_deployment.py`, `python tests/regression_showcases.py 0 7`, `python tests/regression_showcases.py 7 16`, `python tests/regression_showcases.py 16 21`, `python tests/regression_controls.py` from the repository root. Set CHROMIUM_PATH if not `/usr/bin/chromium`. The browser harness uses import maps and the exact packaged media bytes because browser URL navigation was restricted in the test environment. The independent HTTP verifier checks the unmodified package on a nested repository path. See `docs/qa-results.json` for exact evidence and scope. Normal match test is provided separately; its status is recorded in the same report.
-
-Actual GitHub Pages and physical iPhone testing are external acceptance checks, not claimed here. The character registry supports resolved custom art; it is not a new procedural art generator. The unused refinements stylesheet is removed. See docs/ASSET_LIFECYCLE.md and docs/asset-cleanup.json; upload alone does not delete old paths.
-
-## Retired paths
-After copying v0.62 into a local Git checkout, run `python3 docs/cleanup-deployment.py` for a dry run; `python3 docs/cleanup-deployment.py --apply` stages only the listed retired paths. It validates all active media first and does not commit/push. Review changes and commit. Web upload users can use `docs/asset-cleanup.json` to remove the same paths manually. The separate archive is not for deployment.
+## QA
+See docs/integration-qa.json, docs/campaign-qa.json and docs/lab-controls-qa.json. Upstream reports are labelled as upstream evidence, not new tests. Browser tests use Chromium/import maps and mock storage for campaign. Physical iPhone Safari, public Pages delivery and full natural match balancing remain external acceptance checks.

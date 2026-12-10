@@ -1,16 +1,16 @@
-import { $, clamp, facts, hideNagi39, log, stage26 } from './dom.js?v=062';
-import { wait, invalidateLifecycle } from './lifecycle.js?v=062';
-import { playerName } from './character.js?v=062';
-import { runtime } from './state.js?v=062';
-import { advancePost, clearPresentation40, narrative40, postMatch, showNagi39 } from './narrative.js?v=062';
-import { getTargetScore, pick, scenarios } from './game-config.js?v=062';
-import { animateBall, drawBall, moveRen39, nearStroke, readyPlayer, resetRen39, showBall, swingEnemy, targetBall } from './arena.js?v=062';
-import { closeCompare, closeTactics, finish44, render, resumeGame, updateBattleControls } from './ui.js?v=062';
-import { chooseEnemy, eligible52, forecast } from './skill-system.js?v=062';
-import { access, applyTacticalBall, ballFrom, classify, flightGeometry, options, resolveShot } from './battle-rules.js?v=062';
-import { completed55, playPlan53, referee40, ultimatePlan53 } from './cinematic.js?v=062';
-import { crowd40, impact40, stopVoice51 } from './audio-engine.js?v=062';
-import { cutPlan48, shouldCut39 } from './cutin-assets.js?v=062';
+import { $, clamp, facts, hideNagi39, log, stage26 } from './dom.js?v=062r1';
+import { wait, invalidateLifecycle } from './lifecycle.js?v=062r1';
+import { playerName } from './character.js?v=062r1';
+import { runtime } from './state.js?v=062r1';
+import { advancePost, clearPresentation40, narrative40, postMatch, showNagi39 } from './narrative.js?v=062r1';
+import { getTargetScore, pick, scenarios } from './game-config.js?v=062r1';
+import { animateBall, drawBall, moveRen39, nearStroke, readyPlayer, resetRen39, showBall, swingEnemy, targetBall } from './arena.js?v=062r1';
+import { closeCompare, closeTactics, finish44, render, resumeGame, updateBattleControls } from './ui.js?v=062r1';
+import { chooseEnemy, eligible52, forecast } from './skill-system.js?v=062r1';
+import { access, applyTacticalBall, ballFrom, classify, flightGeometry, options, resolveShot } from './battle-rules.js?v=062r1';
+import { completed55, playPlan53, referee40, ultimatePlan53 } from './cinematic.js?v=062r1';
+import { crowd40, impact40, stopVoice51 } from './audio-engine.js?v=062r1';
+import { cutPlan48, shouldCut39 } from './cutin-assets.js?v=062r1';
 // TTT 0.62 — explicit ES module.
 export function setScene(sc,b){showNagi39(sc,b);$('stage').dataset.film='';$('hero').classList.remove('big');$('hero').dataset.kind='scenario';$('hero').dataset.scene=sc;runtime.st.scene=sc;runtime.st.ball=b;$('cards').dataset.scene=sc;let [n,en,c]=scenarios[sc];$('hero').style.setProperty('--accent',c);$('hero').dataset.mood=sc==='chance'||sc==='counter'?'good':sc==='pressure'||sc==='emergency'?'danger':'neutral';$('mini').style.setProperty('--accent',c);$('heroname').textContent=n;$('heroen').textContent=en;$('facts').innerHTML=facts(b);$('mini').innerHTML=`<strong>${n}</strong><div class="details">${facts(b)}</div>`;drawBall(b,false);readyPlayer(b);$('sceneCamera').classList.toggle('has-ball',!!b)}
 

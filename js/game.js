@@ -1,22 +1,22 @@
-import { invalidateLifecycle } from './lifecycle.js?v=062';
-import { bindCommands } from './commands.js?v=062';
-import { $, ballCamera, frame43, hideNagi39, judge49, layer43, nc46, select43, svg52, usBtn52 } from './dom.js?v=062';
-import { TTTStageEnvironment } from './venue.js?v=062';
-import { measureBallCamera } from './arena.js?v=062';
-import { nagiEvents46, scenes43 } from './game-config.js?v=062';
-import { runtime } from './state.js?v=062';
-import { TTTCharacterPresentation, characterNamesToDOM } from './character.js?v=062';
-import { HARU_CUTINS, VENUE_ART } from './assets.js?v=062';
-import { advancePost, clearPresentation40, postMatch } from './narrative.js?v=062';
-import { play, reset } from './event-director.js?v=062';
-import { closeCompare, closeTactics, openCompare, openTactics, pauseGame, render, resumeGame, updateBattleControls } from './ui.js?v=062';
-import { choose43 } from './showcase.js?v=062';
-import { context40, sound51, stopCrowd40, stopVoice51 } from './audio-engine.js?v=062';
-import { cutPlan48, rotation50 } from './cutin-assets.js?v=062';
-import { US52, forecast, gauge52 } from './skill-system.js?v=062';
-import { installCinematic53 } from './cinematic.js?v=062';
+import { invalidateLifecycle } from './lifecycle.js?v=062r1';
+import { bindCommands } from './commands.js?v=062r1';
+import { $, ballCamera, frame43, hideNagi39, judge49, layer43, nc46, select43, svg52, usBtn52 } from './dom.js?v=062r1';
+import { TTTStageEnvironment } from './venue.js?v=062r1';
+import { measureBallCamera } from './arena.js?v=062r1';
+import { nagiEvents46, scenes43 } from './game-config.js?v=062r1';
+import { runtime } from './state.js?v=062r1';
+import { TTTCharacterPresentation, characterNamesToDOM } from './character.js?v=062r1';
+import { HARU_CUTINS, VENUE_ART } from './assets.js?v=062r1';
+import { advancePost, clearPresentation40, postMatch } from './narrative.js?v=062r1';
+import { play, reset } from './event-director.js?v=062r1';
+import { closeCompare, closeTactics, openCompare, openTactics, pauseGame, render, resumeGame, updateBattleControls } from './ui.js?v=062r1';
+import { choose43 } from './showcase.js?v=062r1';
+import { context40, sound51, stopCrowd40, stopVoice51 } from './audio-engine.js?v=062r1';
+import { cutPlan48, rotation50 } from './cutin-assets.js?v=062r1';
+import { US52, forecast, gauge52 } from './skill-system.js?v=062r1';
+import { installCinematic53 } from './cinematic.js?v=062r1';
 export const dockObserver47=new MutationObserver(()=>updateBattleControls());
-export async function initializeGame(){
+export async function initializeGame({showcase=true}={}){
 bindCommands({play,reset,showcase:choose43});
 characterNamesToDOM();
 $('lights').innerHTML=Array.from({length:8},(_,i)=>`<rect x="${i*48-4}" y="12" width="30" height="5" rx="2"/>`).join('');
@@ -106,6 +106,6 @@ window.TTTUS52={rules:US52,state:()=>({player:gauge52(false),enemy:gauge52(true)
 installCinematic53();
 window.TTT_BUILD=Object.freeze({version:'0.62',cinematic:'0.62',runtime:'0.62',architecture:'esm-dag'});
 document.getElementById('build55').textContent='BUILD 0.62 · CINEMATIC 0.62';
-choose43(16);
+if(showcase)choose43(16);else{runtime.showcase44=false;runtime.entering44=false;}
 window.TTTCharacterPresentation = TTTCharacterPresentation; window.TTTStageEnvironment = TTTStageEnvironment;
 }
