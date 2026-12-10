@@ -19,3 +19,12 @@
 #frame43>img.under53{opacity:1!important;animation:none!important;transform:scale(1.02)}#frame43>img.on{z-index:1}#frame43>img.under53{z-index:0}#fx43,#words43{z-index:3}#frame43[data-beat53="reveal"]>img.on{animation:usReveal53 2s ease-out both}@keyframes usReveal53{from{transform:scale(1.10)}to{transform:scale(1.045)}}#frame43[data-beat53="after"]>img.on{animation:usAfter53 2.2s ease-out both}@keyframes usAfter53{from{transform:scale(1.045)}to{transform:scale(1)}}
 #layer43.paused53 *,#stage.paused53 #team41 *{animation-play-state:paused!important}#layer43.paused53{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){#usBtn52::before,#cards .usCard52,#frame43>img.on{animation:none!important}#frame43>img{transition:none!important}}
+
+/* v0.54: activated eligible cards inherit the same rainbow palette as US. */
+#game #cards .action.usCard52,#game #cards.ready38 .action.usCard52:not(:disabled){border:2px solid transparent!important;background:linear-gradient(160deg,#1a444d,#122e39 63%,#10232f) padding-box,linear-gradient(110deg,#ef8591,#e9ce79,#83d7ba,#8ab9f0,#c49ee9,#ef8591) border-box!important;background-size:100% 100%,230% 100%!important;background-position:0 0,0 0;box-shadow:none!important;animation:usCardFlow54 2.2s linear infinite!important;animation-delay:0s!important;}
+#game #cards .action.usCard52::after,#game #cards.ready38 .action.usCard52:not(:disabled)::after{display:none!important;animation:none!important}
+#game #cards .action.usCard52 .move{color:#fff0ce!important;font-size:clamp(10px,3.1vw,15px);white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#game #cards .action.usCard52 .power{color:#fff1bd!important}
+@keyframes usCardFlow54{0%{background-position:0 0,0 0}100%{background-position:0 0,230% 0}}
+@media(prefers-reduced-motion:reduce){#game #cards .action.usCard52,#game #cards.ready38 .action.usCard52:not(:disabled){animation:none!important}}
+#skip[hidden]{display:none!important}

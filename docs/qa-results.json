@@ -1,49 +1,78 @@
 {
-  "version": "0.53",
-  "method": "Chromium content injection with local media substituted as data URIs; direct HTTP navigation blocked by administrator.",
-  "observed": {
-    "boot_player_us": 100,
-    "armed_smash_name": "雷霆一閃",
-    "armed_smash_power": 146,
-    "armed_backhand_name": "疾風快擊",
-    "armed_backhand_power": 101,
-    "us_completed": true,
-    "us_frames": [
-      {
-        "index": 0,
-        "target_ms": 1800,
-        "observed_ms": 1817
-      },
-      {
-        "index": 1,
-        "target_ms": 2000,
-        "observed_ms": 2017
-      },
-      {
-        "index": 2,
-        "target_ms": 1700,
-        "observed_ms": 1717
-      },
-      {
-        "index": 3,
-        "target_ms": 2300,
-        "observed_ms": 2317
-      },
-      {
-        "index": 4,
-        "target_ms": 2200,
-        "observed_ms": 2217
-      }
-    ],
-    "hit": true,
-    "runtime_errors_in_completed_test": []
+  "mode": "content injection",
+  "boot": {
+    "player": 100,
+    "enemy": 0,
+    "boss": false,
+    "armed": false
   },
-  "not_certified": [
-    "pause/skip/reset extended regression run timed out",
-    "all showcase events",
-    "actual GitHub Pages navigation",
-    "iPhone physical device",
-    "complete Boss combat",
-    "audio perceptual quality"
+  "partial": {
+    "disabled": true,
+    "fill": "65%",
+    "header": 0
+  },
+  "armed": {
+    "preview": {
+      "n": "雷霆一閃",
+      "p": 146,
+      "a": 99,
+      "c": 0.8,
+      "e": "直接得分",
+      "i": "up",
+      "art": 3,
+      "win": 0.5862,
+      "point": 58,
+      "next": 28,
+      "tactics": {
+        "mod": "normal",
+        "foot": "normal",
+        "place": 1
+      },
+      "us": true
+    },
+    "cards": [
+      "疾風快擊",
+      "雷霆一閃"
+    ]
+  },
+  "cancel": {
+    "player": 100,
+    "enemy": 0,
+    "boss": false,
+    "armed": false
+  },
+  "arena_click_preserves": true,
+  "pause": [
+    216.59999999999945,
+    216.59999999999945
+  ],
+  "skip": {
+    "id": 1,
+    "kind": "us",
+    "event": "end",
+    "reason": "skip",
+    "frames": 1,
+    "hit": false
+  },
+  "consumption": {
+    "player": 0,
+    "enemy": 0,
+    "boss": false,
+    "armed": false
+  },
+  "viewport": {
+    "width": 390,
+    "height": 844,
+    "scrollWidth": 390,
+    "scrollHeight": 844
+  },
+  "errors": [],
+  "version": "0.54",
+  "verified_asset_hashes": 85,
+  "js_syntax": "passed",
+  "limitations": [
+    "Browser direct navigation blocked; content injection substituted media data URLs and audio fetch.",
+    "Full uninterrupted timeline, all 21 scenarios, point deduplication under repeated callbacks, reset, live GitHub and iPhone not certified.",
+    "Rainbow class and names observed; computed visual border not independently captured."
   ]
 }

@@ -1,4 +1,4 @@
-# Runtime architecture — v0.53 deployment
+# Runtime architecture — v0.54 deployment
 
 ## Startup order
 
@@ -32,3 +32,7 @@ These identifiers refer to the existing runtime, not new API contracts. In parti
 5. Test the relevant showcase event and the original flow before promoting a release.
 
 For later code modularization, establish regression tests and an explicit state/interface contract before extracting battle, cinematic and progression modules. Do not split the cumulative wrappers blindly; classic script ordering and function reassignment are significant.
+
+## v0.54 stabilisation
+
+`normalizePlan54` removes repeated source images; `run53` rejects overlapping sessions on the same token; `pointSerial54`/`scoredSerial54` guard repeated score commits. The existing runtime remains cumulative, not a complete event-director rewrite.

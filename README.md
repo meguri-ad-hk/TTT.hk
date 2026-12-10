@@ -1,4 +1,4 @@
-# Table Tennis Tamashii (TTT) — v0.53
+# Table Tennis Tamashii (TTT) — v0.54
 
 GitHub Pages deployment package for the existing Ultimate Skill Showcase. This is a development/test build, not a final public beta.
 
@@ -54,9 +54,10 @@ Event 17 (fast-style US) starts by default with US 100. Open Settings to switch 
 - Seven Haru A/B cut-in illustrations remain missing. US cinematic reuses existing imagery; Nagi and umpire art remain provisional. Custom character cinematic engineering, formal RPG balance, and complete Boss gameplay verification are not included.
 - Direct browser navigation was blocked by the test environment. Local HTTP responses and Chromium content-injection behavior were verified separately; actual GitHub Pages deployment and iPhone device QA remain unverified. See `docs/qa-results.json`.
 
-## v0.53 changes
+## v0.54 stabilisation
 
-- Player US charge is shown in the button; eligible skill names and forecasts change when armed. Boss opponent meter is retained.
-- Cinematic beats advance sequentially after asset decoding, rather than selecting a frame based on total elapsed time. Explicit skip only during the new cinematic session.
-- Five US beats reuse existing art; not five unique production illustrations.
-- QA: one full fast-style US playback verified in Chromium content injection; additional pause/reset/skip regression run timed out and is not certified.
+- US button is the player gauge; armed eligible cards have rainbow borders overriding the normal gold ready state.
+- Cinematic plans deduplicate repeated images; US uses the available distinct semantic images rather than padding to five shots.
+- Single active cinematic session; overlapping requests are blocked, point scoring has a serial guard, and the redundant score overlay is removed.
+- Stage image URL resolves against document.baseURI (retains Stage Fix).
+- QA: JS syntax, asset hashes, boot, partial charge, arm/cancel, skill names and power, arena click, pause, explicit skip, consumption, mobile viewport passed in content injection. Full event regression and live deployment are unverified. See docs/qa-results.json.
