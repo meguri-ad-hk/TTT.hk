@@ -1,165 +1,45 @@
 {
-  "safe": {
-    "artBottom": 535.5625,
-    "bannerTop": 541.5625,
-    "overlap": false
-  },
-  "celebration": {
-    "kind": "celebration",
-    "art": true,
-    "overlap": false,
-    "visual_check": "Separate art and banner visually confirmed in Chromium 390x680; original v064 Celebration-B art."
-  },
-  "motion": {
-    "x": 0.21899754591789392,
-    "y": 0.03484051866875585,
-    "tx": 0.22,
-    "ty": 0.035,
-    "pose": 0,
-    "pulse": 0
-  },
-  "states": [
-    {
-      "points": [
-        0,
-        0
-      ],
-      "games": [
-        0,
-        0
-      ],
-      "finished": false,
-      "mode": "serve",
-      "us": 0,
-      "serves": 0,
-      "modal": false
-    },
-    {
-      "points": [
-        0,
-        0
-      ],
-      "games": [
-        0,
-        0
-      ],
-      "finished": false,
-      "mode": "response",
-      "us": 33,
-      "serves": 1,
-      "modal": false
-    },
-    {
-      "points": [
-        1,
-        0
-      ],
-      "games": [
-        0,
-        0
-      ],
-      "finished": false,
-      "mode": "serve",
-      "us": 33,
-      "serves": 1,
-      "modal": false
-    },
-    {
-      "points": [
-        1,
-        0
-      ],
-      "games": [
-        0,
-        0
-      ],
-      "finished": false,
-      "mode": "response",
-      "us": 67,
-      "serves": 2,
-      "modal": false
-    },
-    {
-      "points": [
-        1,
-        0
-      ],
-      "games": [
-        0,
-        0
-      ],
-      "finished": false,
-      "mode": "response",
-      "us": 67,
-      "serves": 2,
-      "modal": false
-    },
-    {
-      "points": [
-        2,
-        0
-      ],
-      "games": [
-        0,
-        0
-      ],
-      "finished": false,
-      "mode": "response",
-      "us": 67,
-      "serves": 2,
-      "modal": false
-    },
-    {
-      "points": [
-        2,
-        0
-      ],
-      "games": [
-        0,
-        0
-      ],
-      "finished": false,
-      "mode": "response",
-      "us": 67,
-      "serves": 2,
-      "modal": false
-    },
-    {
-      "points": [
-        4,
-        0
-      ],
-      "games": [
-        0,
-        0
-      ],
-      "finished": false,
-      "mode": "serve",
-      "us": 67,
-      "serves": 2,
-      "modal": false
-    },
-    {
-      "points": [
-        4,
-        0
-      ],
-      "games": [
-        0,
-        0
-      ],
-      "finished": false,
-      "mode": "response",
-      "us": 100,
-      "serves": 3,
-      "modal": false
-    }
+  "passed": [
+    "62 audio samples decoded",
+    "14 unique recorded paddle candidates played",
+    "14 unique recorded bounce candidates played",
+    "6 unique recorded hard contact samples played",
+    "WebAudio playback for all recorded candidates",
+    "serve two bounces",
+    "serve net correct sequence",
+    "return net only",
+    "out return no bounce",
+    "R18 decision behavior retained",
+    "repeat select does not advance",
+    "actual serve triggers contact and two bounce events",
+    "serve counted once",
+    "mute suppresses playback",
+    "no page errors"
   ],
   "errors": [],
-  "limitations": [
-    "Chromium emulated mobile; Safari device not tested.",
-    "Point loss uses Haru focus reaction pending dedicated approved point-loss art.",
-    "Full match and US execution not manually played through in this revision.",
-    "Movement is restored lane/depth targeting using v064 pose assets adapted to R16 court, not byte-identical old arena engine."
-  ]
+  "serve_trace": [
+    {
+      "kind": "soft",
+      "key": "paddle_candidate_01",
+      "transport": "web-audio",
+      "time": 2248.600000000093
+    },
+    {
+      "kind": "table",
+      "key": "bounce_candidate_01",
+      "transport": "web-audio",
+      "time": 2279.4000000001397
+    },
+    {
+      "kind": "table",
+      "key": "bounce_candidate_02",
+      "transport": "web-audio",
+      "time": 2329.4000000001397
+    }
+  ],
+  "scope": "Chromium mobile viewport, WebAudio playback calls and event checks; not listening approval or iPhone Safari verification",
+  "source": "TTT_Audio_Audition_Corrected.html (34 recorded-review candidate data URLs; exact bytes retained); TTT_Audio_Deployment_v064.zip (generated and retained voice/reaction samples; matching embedded music)",
+  "source_rights": "Recorded-review source identified in earlier chat as YouTube wgrWjp5XhX0; rights unverified. Private playtest only pending authorization for public distribution.",
+  "timing": "Flight phase markers, approximate visual bounce timings; no new physical ball trajectory.",
+  "sha256": "af3d45d06f61cad877ee891b6e6d95c3ab4fca32f3994bb4763a6a825668e12e"
 }

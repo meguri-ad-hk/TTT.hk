@@ -1,7 +1,5 @@
-TTT v0.65 R17 — Gameplay Regression Restoration Playtest
-
-Deploy: extract ZIP. Replace index.html at the same GitHub Pages path used for R16 Playtest02. Retain existing unrelated assets and files. The HTML includes all required assets. .nojekyll is optional if already present.
-
-Baseline: v065 R16 Gameplay Deployment Pack 02. Restored original v064 Celebration, victory/defeat, action cut-in art, court sprites and result sounds. Global nonoverlapping image/banner layout. Restore lateral/depth movement and strike poses for both players; ball size and flight trail; one-time charge ready sound/burst; enhanced US trail. Points and games auto-advance; match end has dedicated replay screen. Retains six points per game, best of three, 3 own serves to full Tamashii and existing shot formulas.
-
-QA: node syntax and Chromium mobile-size smoke test passed; original art and safe-area separation visually checked, 0 observed JS errors in smoke test, observed third serve 100% and normal points auto-advance. Safari device and complete match/US playback still pending. Point-loss reaction uses focus art (not new dedicated defeat art); match defeat uses original team defeat art. This is a playtest, not a production release.
+TTT v0.65 R19 — Audio System Integration (private playtest)
+Base: R18 Decision System. R16 UI, R17 restoration, R18 Select/Confirm rules preserved.
+Deploy index.html over the existing playtest index.html only. Keep the original master untouched. All assets are embedded. Refresh Safari after commit.
+Audio: 14 recorded paddle candidates, 14 recorded bounce candidates, 6 recorded hard contacts, all from the corrected audition, retaining the requested swap. Soft uses the recorded paddle pool at lower gain. Net and retained character effort/shout/reaction use v0.64 assets; 23 generated Foley samples retained (20 as fallback pools and 3 net samples). Normal and boss BGM identical to R18/v0.64. No new extraction from the original video. Source rights unverified: private testing only until authorization for public release.
+QA: 15 Chromium checks passed; iPhone Safari, audible quality, full match, exact physical impact timing and all other previously integrated systems still need acceptance testing. Bounce cues are linked to normalized flight phase, not physical collisions. The existing public GitHub Pages URL is not private access control; use local HTML or access-controlled staging if testing unlicensed samples.
