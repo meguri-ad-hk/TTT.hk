@@ -1,7 +1,7 @@
-import { runtime } from './state.js?v=062r1';
-import { $ } from './dom.js?v=062r1';
-import { cinematicArt } from './character.js?v=062r1';
-// TTT 0.62 — explicit ES module.
+import { runtime } from './state.js?v=063';
+import { $ } from './dom.js?v=063';
+import { cinematicArt } from './character.js?v=063';
+// TTT 0.63 — explicit ES module.
 export function shouldCut39(i,m){if(m.us||runtime.showcase44)return true;let mode=$('cinFreq39').value;if(i===3)return true;let key=runtime.st.p>=runtime.st.target-1||runtime.st.o>=runtime.st.target-1;if(mode==='fast')return key&&(i===0||i>=9);if(mode==='full')return true;let probability=key?.95:i>=9?.9:i>=5?.65:m.p>=65?.65:.35;return ++runtime.cutCounter39%3===0||Math.random()<probability}
 export const rotation50={};
 export function alternate50(id,variants){const j=rotation50[id]||0;rotation50[id]=j+1;return variants[j%variants.length]}

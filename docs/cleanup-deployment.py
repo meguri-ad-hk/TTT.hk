@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Remove only known retired v0.61 paths after installing v0.62 in a Git working tree.
+"""Remove only known retired v0.61 paths after installing v0.62 or v0.63 in a Git working tree.
 Dry-run by default. --apply stages tracked deletions; does not commit or push.
 """
 import argparse, hashlib, json, subprocess
@@ -7,9 +7,10 @@ from pathlib import Path
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('--apply',action='store_true');args=p.parse_args()
 root=Path(__file__).resolve().parents[1]
 def git(*a):return subprocess.run(['git','-C',str(root),*a],check=True,text=True,capture_output=True).stdout
-if Path(git('rev-parse','--show-toplevel').strip()).resolve()!=root:raise SystemExit('Run from a checkout with v0.62 contents at the Git repository root.')
+if Path(git('rev-parse','--show-toplevel').strip()).resolve()!=root:raise SystemExit('Run from a checkout with v0.62/v0.63 contents at the Git repository root.')
 manifest=json.loads((root/'assets/manifest.json').read_text());cleanup=json.loads((root/'docs/asset-cleanup.json').read_text())
-if manifest['version']!=cleanup['to'] or 'bootstrap.js?v=062' not in (root/'index.html').read_text():raise SystemExit('Expected v0.62 package is not installed.')
+version=manifest['version'];suffix={'0.62':'062','0.63':'063'}.get(version)
+if not suffix or f'bootstrap.js?v={suffix}' not in (root/'index.html').read_text():raise SystemExit('Expected v0.62 or v0.63 package is not installed.')
 active={x['path'] for x in manifest['media']+manifest['audio_files']}
 for x in manifest['media']+manifest['audio_files']:
  f=root/x['path']

@@ -5,7 +5,7 @@ from browser_harness import s,root
 # Full fixture execution with virtual browser time, deterministic outcome RNG. Real clock test separately.
 start=int(sys.argv[1]) if len(sys.argv)>1 else 0
 end=int(sys.argv[2]) if len(sys.argv)>2 else 21
-report={'build':'0.62','mode':'Chromium ES-module import-map, exact media bytes, virtual browser clock','fixtures':[],'errors':[]}
+report={'build':'0.63','mode':'Chromium ES-module import-map, exact media bytes, virtual browser clock','fixtures':[],'errors':[]}
 with sync_playwright() as p:
  b=p.chromium.launch(executable_path=__import__('os').environ.get('CHROMIUM_PATH','/usr/bin/chromium'),headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
  page=b.new_page(viewport={'width':390,'height':844},device_scale_factor=1,is_mobile=True,has_touch=True)
@@ -50,6 +50,6 @@ with sync_playwright() as p:
    rec['pass']=True;report['fixtures'].append(rec);print('PASS',i+1,rec['terminal'],[x['kind'] for x in rec['trace']],flush=True)
   except Exception as e:
    rec={'event':i,'pass':False,'error':str(e)[:800],'runtime_errors':report['errors'][:],'debug':page.evaluate("({state:qa.runtime.st,active:TTTAudit53.active(),trace:TTTAudit53.trace().slice(-12),complete:qa.runtime.complete44})")};report['fixtures'].append(rec);print('FAIL',i+1,str(e)[:600],flush=True)
-  Path(f'qa62_{start}_{end}.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+  Path(f'qa63_{start}_{end}.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
  b.close()
 print('DONE',sum(x['pass'] for x in report['fixtures']),len(report['fixtures']),report['errors'],flush=True)

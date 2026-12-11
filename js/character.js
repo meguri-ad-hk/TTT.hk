@@ -1,4 +1,4 @@
-import { HARU_ART, HARU_CUTINS, LENA_POSES, TEAM_ART } from './assets.js?v=062r1';
+import { HARU_ART, HARU_CUTINS, LENA_POSES, TEAM_ART } from './assets.js?v=063';
 // Character identity and presentation. Default preset art is not gameplay identity.
 const $=id=>document.getElementById(id);
 export const poseKeys=['forehand','backhand','push','smash','block','serveBackspin','serveTopspin','serveFast','serveShort','dive','lob'];

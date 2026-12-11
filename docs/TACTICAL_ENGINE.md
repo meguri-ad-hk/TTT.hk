@@ -1,0 +1,16 @@
+# Tactical Intelligence v1.0 — v0.63 review candidate
+
+## Single owners
+`battle-rules.js`: serve / response forecast, stamina, outgoing shot descriptors, legal configurations, scene classification, and random outcome resolution. `skill-system.js`: US transformations, opponent weighted decisions and tactical forecast. `event-director.js`: executes one state transition per actual shot/point. `ui.js`: displays shared forecasts, does not recalculate gameplay. `arena.js`: path-clock contact markers; `audio-engine.js`: playback/variation.
+
+### Forecast semantics
+PWR is shot threat, ACC is successful table contact probability, WIN is `ACC × conditional direct win`, STA is actual cost, REC is next-shot recovery burden. UI differences are against the selected quick move (custom serve compared with default lower-spin preset 5). Two-shot win/loss includes player shot and one opponent reply; the remaining probability is an unfinished rally. The three colored shares are conditional on that unfinished rally and sum to 100% after rounding. The pp delta is the change in two-shot net (win probability minus loss probability), not match win probability. Outgoing shot descriptors are deterministic given configuration; randomness is in the shot outcome and weighted opponent choice. This makes forecasts auditable but is a beta abstraction, not a physical ball simulation.
+
+### Balance decisions
+- Preserve the v0.62 four-style counter system; use a modest style affinity in mastery (+6 for preferred response family, -3 for other families, all-round neutral); serve style affinity applies a small accuracy fit.
+- Different serve techniques, spin directions/intensity, actual ball speed and placement. Spin and pace now affect ordinary rally reception as well as serve reception.
+- Recovery previously read from wrong object; fixed authoritative match state. Stamina uses one cost scale (1.8) and recovery rule (0.35/point). These values are provisional and explicitly selected from batch results, not an approved final balance.
+- Opponent AI weights candidate shots by immediate win/loss, stamina, recovery and next scene pressure. Boss is more concentrated; no perfect omniscient AI. Regular opponent does not use US. Player quick and custom use identical formulas.
+
+### Test scope and limitations
+Final batch: 10,000 five-point, 1,000 eleven-point completed simulated matches. Five profile/boss pairings × five style pairings × policies, seeded RNG. Source engine imported directly; headless adapter duplicates event-director score/turn orchestration, excludes browser, animation and audio. A real browser regression independently executes showcases, a normal match, UI controls and flight audio. This is not 11,000 full browser sessions and not exhaustive balance/physical-device testing. The player policies are algorithms, not human skill samples. Custom lookahead screens candidates by immediate utility and representative groups; not exhaustive optimal play. AI is still too easy for an optimized lookahead policy and configuration selection concentrates around certain placements and serves; this remains a calibration risk. New Foley is procedural, and the original voice/crowd quality remains a listening-approval blocker. No live deployment was attempted.

@@ -1,5 +1,5 @@
 
-// TTT 0.62 — explicit ES module.
+// TTT 0.63 — explicit ES module.
 
 export const TTT_AUDIO_FILES = {
   "celebration": {
@@ -30,7 +30,7 @@ export const TTT_AUDIO_FILES = {
   "paddle_hit": {
     "path": "./assets/audio/paddle_hit.wav",
     "rate": 44100,
-    "samples": 3748
+    "samples": 3749
   },
   "smash_shout": {
     "path": "./assets/audio/smash_shout.wav",

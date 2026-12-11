@@ -32,4 +32,4 @@ with sync_playwright() as p:
  rec=e("({p:qa.runtime.st.p,o:qa.runtime.st.o,target:qa.runtime.st.target,points:qa.runtime.st.points,attempts:qa.runtime.st.attempts,over:qa.runtime.st.over,judges:TTTAudit53.trace().filter(x=>x.kind==='judge'&&x.event==='end').length,result:document.getElementById('resultTitle').textContent})");assert rec['over'] and max(rec['p'],rec['o'])>=5 and abs(rec['p']-rec['o'])>=2 and rec['judges']==rec['points'];report['normal_match']=rec;report['normal_match']['decisions']=decisions
  # Reentrant scoring for an already awarded point (current serial) is idempotent.
  e("void qa.events.point(true,qa.runtime.token,qa.runtime.pointSerial54)");tick();assert e('qa.runtime.st.p')==rec['p'] and e('qa.runtime.st.o')==rec['o'];report['duplicate_final_point']=True
- assert not report['errors'],report['errors'];Path('qa62_match.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False),flush=True);b.close()
+ assert not report['errors'],report['errors'];Path('qa63_match.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False),flush=True);b.close()
