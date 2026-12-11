@@ -1,0 +1,102 @@
+{
+  "reason": "user requested paddle / bounce interchange",
+  "original_foley_mapping": [
+    {
+      "file": "paddle_hit_01.wav",
+      "previous_sample": "table_bounce_01.wav",
+      "sha256": "e5c4a1ca016bd89c1cb82281fcea9c493903cd89c02b3ebdd0d5306dc3ac1a0e"
+    },
+    {
+      "file": "table_bounce_01.wav",
+      "previous_sample": "paddle_hit_01.wav",
+      "sha256": "625102dcc32bbdb8bf77ff2a0325190669b4028bd96bceb9f86d8a96e6882ee6"
+    },
+    {
+      "file": "paddle_hit_02.wav",
+      "previous_sample": "table_bounce_02.wav",
+      "sha256": "7cfb0bd7f7b957d93dec1af09993eab13631eb31909860948d77374bb70f6905"
+    },
+    {
+      "file": "table_bounce_02.wav",
+      "previous_sample": "paddle_hit_02.wav",
+      "sha256": "bafb802d2401186703a6bf42ab4711e0263abbe1ad19e607f845591eb1983c10"
+    },
+    {
+      "file": "paddle_hit_03.wav",
+      "previous_sample": "table_bounce_03.wav",
+      "sha256": "1a61e7e6248231a8ad41f4886864f6b0c81bc80170e72160b0b3a46631bf76d8"
+    },
+    {
+      "file": "table_bounce_03.wav",
+      "previous_sample": "paddle_hit_03.wav",
+      "sha256": "f30a99524c6a5e0dce2cde737701c0487030bd37ed6e41e2a2df581131f12963"
+    },
+    {
+      "file": "paddle_hit_04.wav",
+      "previous_sample": "table_bounce_04.wav",
+      "sha256": "abcd7564248d12bd278ec071f736151a30df3b37faca1a8c076d33a2fb6b5f42"
+    },
+    {
+      "file": "table_bounce_04.wav",
+      "previous_sample": "paddle_hit_04.wav",
+      "sha256": "ab5ad0f3843b9e3c943d6cdb1dc7179ed29658ebc4b0bb598d876c620c5ed0e2"
+    },
+    {
+      "file": "paddle_hit_05.wav",
+      "previous_sample": "table_bounce_05.wav",
+      "sha256": "22b045dd29a5e86751e22c8deca1e11d933f73c3433c9a8882f7ec547762adb4"
+    },
+    {
+      "file": "table_bounce_05.wav",
+      "previous_sample": "paddle_hit_05.wav",
+      "sha256": "a81a4079574e36f21b3db63cd67ea1ce37c32ac85707ce443a1d483d1335661b"
+    },
+    {
+      "file": "paddle_hit_06.wav",
+      "previous_sample": "table_bounce_06.wav",
+      "sha256": "6bc27796022749718d0a6a9139230254298d917628f9af4c35b329ce955fa4f7"
+    },
+    {
+      "file": "table_bounce_06.wav",
+      "previous_sample": "paddle_hit_06.wav",
+      "sha256": "30e52f8f9a6b4f9dfc215b3ac64a4d9abe570dc15f3621105cee877599464f7f"
+    }
+  ],
+  "private_audition_recorded_pairs_swapped": 14,
+  "old_comparison_unchanged": true,
+  "pools": {
+    "hit": [
+      "paddle_hit_01",
+      "paddle_hit_02",
+      "paddle_hit_03",
+      "paddle_hit_04",
+      "paddle_hit_05",
+      "paddle_hit_06"
+    ],
+    "table": [
+      "table_bounce_01",
+      "table_bounce_02",
+      "table_bounce_03",
+      "table_bounce_04",
+      "table_bounce_05",
+      "table_bounce_06"
+    ],
+    "net": [
+      "net_touch_01",
+      "net_touch_02",
+      "net_touch_03"
+    ],
+    "soft": [
+      "soft_contact_01",
+      "soft_contact_02",
+      "soft_contact_03",
+      "soft_contact_04"
+    ],
+    "smash": [
+      "smash_contact_01",
+      "smash_contact_02",
+      "smash_contact_03",
+      "smash_contact_04"
+    ]
+  }
+}
