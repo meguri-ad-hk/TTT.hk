@@ -1,0 +1,239 @@
+{
+  "active": [
+    {
+      "role": "serve-forehand",
+      "variant": "A",
+      "path": "assets/cutins/haru/P01-A.jpg",
+      "status": "existing deployed art",
+      "sha256": "84c31875afc5edfdcfecf49343eb87386ee93e6b29e4e4cbe0f027f6ef9130ce",
+      "deployment": true
+    },
+    {
+      "role": "serve-forehand",
+      "variant": "B",
+      "path": "assets/cutins/haru/P01-B.jpg",
+      "status": "existing deployed art",
+      "sha256": "4915c9ea8818ed5435753723cdbea49d235d00030369663eb25375f2ed840866",
+      "deployment": true
+    },
+    {
+      "role": "serve-backhand",
+      "variant": "A",
+      "path": "assets/cutins/haru/serve-backhand-A.webp",
+      "status": "new generated candidate",
+      "sha256": "fc3c0269b7de1ab9c7f2db48991630eaa3dcfb5a88922378744d996f4d947dd7",
+      "deployment": true
+    },
+    {
+      "role": "serve-backhand",
+      "variant": "B",
+      "path": "assets/cutins/haru/serve-backhand-B.webp",
+      "status": "new generated candidate; beta runtime",
+      "sha256": "5faea9a56650849e18117dfdd2fb96e3473897df62f3714231e71dc041da97bc",
+      "deployment": true
+    },
+    {
+      "role": "serve-reverse",
+      "variant": "A",
+      "path": "assets/cutins/haru/serve-reverse-A.webp",
+      "status": "new generated candidate",
+      "sha256": "108f302cc84cd38a06ffd4a270d9a8edcef23e96cecc38d1d8ad626f70903bbc",
+      "deployment": true
+    },
+    {
+      "role": "serve-reverse",
+      "variant": "B",
+      "path": "assets/cutins/haru/serve-reverse-B.webp",
+      "status": "new generated candidate; beta runtime",
+      "sha256": "0029d4a62d75dd9ae98793e113ec37071290cf7799678f129bde37739b62c2e2",
+      "deployment": true
+    },
+    {
+      "role": "serve-hook",
+      "variant": "A",
+      "path": "assets/cutins/haru/serve-hook-A.webp",
+      "status": "new generated candidate",
+      "sha256": "dfef350ebe1c81282ef14eda05e2a0b2eea35e024f3f78433ed1f30ed372ade9",
+      "deployment": true
+    },
+    {
+      "role": "serve-hook",
+      "variant": "B",
+      "path": "assets/cutins/haru/serve-hook-B.webp",
+      "status": "new generated candidate; beta runtime",
+      "sha256": "bffaf04ac8fb9beff4e94cd4097d99ff082e99eee24822c712e57ed407b96614",
+      "deployment": true
+    },
+    {
+      "role": "forehand",
+      "variant": "A",
+      "path": "assets/cutins/haru/P02-A.jpg",
+      "status": "existing deployed art",
+      "sha256": "aed84c8b0ca0b99577e71f27961c997599aa821ff50032e3ba9e3ca0e76215a1",
+      "deployment": true
+    },
+    {
+      "role": "forehand",
+      "variant": "B",
+      "path": "assets/cutins/haru/P02-B.jpg",
+      "status": "existing deployed art",
+      "sha256": "8d4258aed832ebccdb139754e629b078f3aa245bbb840b57ba21445e8672bafa",
+      "deployment": true
+    },
+    {
+      "role": "backhand",
+      "variant": "A",
+      "path": "assets/cutins/haru/P03-A.jpg",
+      "status": "existing deployed art",
+      "sha256": "1c48b9c250772c6f83a5c65507d0c581a64f37765b422a529f9a4745f58c284a",
+      "deployment": true
+    },
+    {
+      "role": "backhand",
+      "variant": "B",
+      "path": "assets/cutins/haru/P03-B.jpg",
+      "status": "existing deployed art",
+      "sha256": "99e2c340416da918140da5f2b1033172e20504a24d55ecaf39dda3b429e4a8fd",
+      "deployment": true
+    },
+    {
+      "role": "push",
+      "variant": "A",
+      "path": "assets/cutins/haru/push-A.webp",
+      "status": "new generated candidate",
+      "sha256": "fdd73e4da0b33d37d97b19403c05baa2c0a27c7f0d2066818fe8c0f6911d8fb6",
+      "deployment": true
+    },
+    {
+      "role": "push",
+      "variant": "B",
+      "path": "assets/cutins/haru/push-B.webp",
+      "status": "new generated candidate",
+      "sha256": "86efc0364379e85c397a1e99a9e4644ff3962cd1f222d4687df3e636a3f246a2",
+      "deployment": true
+    },
+    {
+      "role": "block",
+      "variant": "A",
+      "path": "assets/cutins/haru/block-A.webp",
+      "status": "new generated candidate",
+      "sha256": "89eda23f06f94b7d12cc71146bd6f3fd6abeaeff5b0f6bc1d66c8283f7777ef3",
+      "deployment": true
+    },
+    {
+      "role": "block",
+      "variant": "B",
+      "path": "assets/cutins/haru/block-B.webp",
+      "status": "new generated candidate",
+      "sha256": "18c9bd8974e46f84e587fee95b79dfdc8b8e7b8db62829a04495e8b62aa35cdf",
+      "deployment": true
+    },
+    {
+      "role": "save",
+      "variant": "A",
+      "path": "assets/cutins/haru/P04-A.jpg",
+      "status": "existing deployed art",
+      "sha256": "b0c45965baf0a4a41056cf1f210b7b748ec6ff6ef9a0ece3b1f697664be9d46d",
+      "deployment": true
+    },
+    {
+      "role": "save",
+      "variant": "B",
+      "path": "assets/cutins/haru/save-B.webp",
+      "status": "new generated candidate; beta runtime",
+      "sha256": "28b18ef3d68832a00128b439e7038d25b62f3de39646979ae4223b97eff543d2",
+      "deployment": true
+    },
+    {
+      "role": "lob",
+      "variant": "A",
+      "path": "assets/cutins/haru/lob-A.webp",
+      "status": "new generated candidate",
+      "sha256": "2166fa5751b0052c668612b4726c17c846141054e1a6fdcdc793c144e7d0ff25",
+      "deployment": true
+    },
+    {
+      "role": "lob",
+      "variant": "B",
+      "path": "assets/cutins/haru/lob-B.webp",
+      "status": "new generated candidate",
+      "sha256": "c8eb84dd77ac6c962e51911c707f7fdec141e176bd2b6319938c598da9cd3a17",
+      "deployment": true
+    },
+    {
+      "role": "smash-prepare",
+      "variant": "A",
+      "path": "assets/cutins/haru/P06-A.jpg",
+      "status": "existing deployed art",
+      "sha256": "865896b91fd91d49e0f67149a06dc41590cce0534a069ddff796c912f2309fa4",
+      "deployment": true
+    },
+    {
+      "role": "smash-prepare",
+      "variant": "B",
+      "path": "assets/cutins/haru/P06-B.jpg",
+      "status": "existing deployed art",
+      "sha256": "2468b52bdec9bced493d5eeb2486cc6c548b6dd90988934ad583202895cc33f2",
+      "deployment": true
+    },
+    {
+      "role": "smash-impact",
+      "variant": "A",
+      "path": "assets/cutins/haru/P05-A.jpg",
+      "status": "existing deployed art",
+      "sha256": "f0d5f04b46827f0619093bfc0b0be32f8d9b924da7e126156d8a7bb9fc9ad9b0",
+      "deployment": true
+    },
+    {
+      "role": "smash-impact",
+      "variant": "B",
+      "path": "assets/cutins/haru/P05-B.jpg",
+      "status": "existing deployed art",
+      "sha256": "878ae8fc1db1723215563f94eb254f1548536c08fcba000210f78ac914d2ae38",
+      "deployment": true
+    },
+    {
+      "role": "focus",
+      "variant": "A",
+      "path": "assets/cutins/haru/focus.jpg",
+      "status": "existing deployed art",
+      "sha256": "16c71f221075bf3df385b299b7dc3ccb737d61f36576fc556a4986f5d4caa14b",
+      "deployment": true
+    },
+    {
+      "role": "focus",
+      "variant": "B",
+      "path": "assets/cutins/haru/focus-B.webp",
+      "status": "new generated candidate; beta runtime",
+      "sha256": "5bd4a6058f20dbcc4bdacbd0e6f2a16a17e9100c54daed9b781e1c31aaf8d58a",
+      "deployment": true
+    },
+    {
+      "role": "celebration",
+      "variant": "A",
+      "path": "assets/cutins/haru/R01-A.jpg",
+      "status": "existing deployed art",
+      "sha256": "7affb342a7b84209e3b03e22225e34fd277957786cd7528cfbea8caf50d00b80",
+      "deployment": true
+    },
+    {
+      "role": "celebration",
+      "variant": "B",
+      "path": "assets/cutins/haru/celebration-B.webp",
+      "status": "new generated candidate; beta runtime",
+      "sha256": "9998c45e91dbca45cb60ddf30926a89692c1c871483bce78daa9a5f6b797b2ef",
+      "deployment": true
+    }
+  ],
+  "review_only": [
+    "ready-A",
+    "ready-B",
+    "defeat-A",
+    "defeat-B"
+  ],
+  "shared": {
+    "nagi": 6,
+    "team": 2,
+    "umpire": 1
+  }
+}

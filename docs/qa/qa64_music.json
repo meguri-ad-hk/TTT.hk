@@ -1,0 +1,42 @@
+{
+  "build": "0.64",
+  "checks": {
+    "normal": {
+      "kind": "normal",
+      "paused": false,
+      "volume": 0.25,
+      "loop": true
+    },
+    "duck": {
+      "kind": "normal",
+      "paused": false,
+      "volume": 0.1,
+      "loop": true
+    },
+    "pause": {
+      "kind": "normal",
+      "paused": true,
+      "volume": 0.1,
+      "loop": true
+    },
+    "resume": {
+      "kind": "normal",
+      "paused": false,
+      "volume": 0.1,
+      "loop": true
+    },
+    "boss": {
+      "kind": "boss",
+      "paused": false,
+      "volume": 0.25,
+      "loop": true
+    },
+    "mute": {
+      "kind": "boss",
+      "paused": true,
+      "volume": 0.25,
+      "loop": true
+    }
+  },
+  "errors": []
+}

@@ -1,6 +1,6 @@
-import { runtime } from './state.js?v=063r1';
-import { actualStyle, baseForecast, moves, replyOptions, outgoingBall, nextScene } from './battle-rules.js?v=063r1';
-// TTT 0.63 — explicit ES module.
+import { runtime } from './state.js?v=064';
+import { actualStyle, baseForecast, moves, replyOptions, outgoingBall, nextScene } from './battle-rules.js?v=064';
+// TTT 0.64 — explicit ES module.
 export const US52={fast:{ids:[1,3],power:1.6,accuracy:16,win:.20},loop:{ids:[0],power:1.65,accuracy:16,win:.22},chop:{ids:[2,4,9,10],power:1.35,accuracy:25,win:.08},all:{ids:[0,1,2,3,4,9,10],power:1.4,accuracy:12,win:.12}};
 export const eligible52=(i,enemy=false)=>US52[actualStyle(enemy)].ids.includes(i);
 export const gauge52=enemy=>enemy?(runtime.st.usEnemy||0):(runtime.st.us||0);
@@ -29,3 +29,5 @@ export function tacticalForecast(i,choice=null,m=forecast(i,false,runtime.st.bal
  const b=outgoingBall(i,m);for(const c of replyDistribution(b,state)){const e=c.m,eh=e.a/100,ew=eh*e.win,q=cont*c.prob;win+=q*(1-eh);loss+=q*ew;const next=outgoingBall(c.i,e),weight=q*eh*(1-e.win),scene=nextScene(next,state.sta);if(scene==='emergency'||scene==='pressure')pressure+=weight;else if(scene==='chance'||scene==='counter')initiative+=weight;else neutral+=weight;}
  const total=initiative+neutral+pressure;const shares=total>1e-10?[initiative,neutral,pressure].map(x=>x/total):[0,0,0];return {win,loss,continuing:total,shares,utility:win-loss+.18*(initiative-pressure)-.006*m.c-.001*(m.next||0)};
 }
+
+export function outcomePercentages(next){const raw=[next.win,...next.shares.map(x=>x*next.continuing),next.loss].map(x=>Math.max(0,x));const sum=raw.reduce((a,b)=>a+b,0)||1;const vals=raw.map(x=>100*x/sum),p=vals.map(Math.floor);let remaining=100-p.reduce((a,b)=>a+b,0);const order=vals.map((v,i)=>({i,f:v-p[i]})).sort((a,b)=>b.f-a.f||a.i-b.i);for(let k=0;k<remaining;k++)p[order[k].i]++;return p;}

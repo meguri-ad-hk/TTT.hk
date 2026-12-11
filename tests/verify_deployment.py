@@ -7,7 +7,7 @@ for x in media:
  assert hashlib.sha256((r/x['path']).read_bytes()).hexdigest()==x['sha256'],x['path']
 modules={p.name:p for p in (r/'js').glob('*.js')}; graph={}
 for n,p in modules.items():
- s=p.read_text(); graph[n]=sorted(set(re.findall(r"from\s*['\"]\./([\w-]+\.js)\?v=063r1['\"]",s)))
+ s=p.read_text(); graph[n]=sorted(set(re.findall(r"from\s*['\"]\./([\w-]+\.js)\?v=064['\"]",s)))
  assert all(x in modules for x in graph[n]),(n,graph[n])
  subprocess.run(['node','--input-type=module','--check'],input=s,text=True,check=True,capture_output=True)
 seen=set(); stack=set()
@@ -18,18 +18,18 @@ def visit(n):
  for d in graph[n]:visit(d)
  stack.remove(n);seen.add(n)
 for n in graph:visit(n)
-html=(r/'index.html').read_text(); assert 'type="module" src="./js/campaign-bootstrap.js?v=063r1"' in html
+html=(r/'index.html').read_text(); assert 'type="module" src="./js/bootstrap.js?v=064"' in html
 assert len(re.findall(r'<script\b',html))==1
 ids=re.findall(r'\bid="([^"]+)"',html);assert len(ids)==len(set(ids))
 # Resolve CSS and JS asset strings against their real paths.
-for p in [r/'index.html',r/'lab.html',*modules.values(),*(r/'css').glob('*.css')]:
- for a in re.findall(r'(?:\./|\.\./)?assets/[\w./-]+\.(?:png|jpg|jpeg|webp|gif|mp4|wav|svg)',p.read_text()):
+for p in [r/'index.html',*modules.values(),*(r/'css').glob('*.css')]:
+ for a in re.findall(r'(?:\./|\.\./)?assets/[\w./-]+\.(?:png|jpg|jpeg|webp|gif|mp4|m4a|wav|svg)',p.read_text()):
   assert (r/a[a.index('assets/'):]).is_file(),(str(p),a)
 asset_paths={p.relative_to(r).as_posix() for p in (r/'assets').rglob('*') if p.is_file() and p.name!='manifest.json'}
 manifest_paths={x['path'] for x in media}
 references=set()
-for p in [r/'index.html',r/'lab.html',*modules.values(),*(r/'css').glob('*.css')]:
- for a in re.findall(r'(?:\./|\.\./)?assets/[\w./-]+\.(?:png|jpg|jpeg|webp|gif|mp4|wav|svg)',p.read_text()):references.add(a[a.index('assets/'):])
+for p in [r/'index.html',*modules.values(),*(r/'css').glob('*.css')]:
+ for a in re.findall(r'(?:\./|\.\./)?assets/[\w./-]+\.(?:png|jpg|jpeg|webp|gif|mp4|m4a|wav|svg)',p.read_text()):references.add(a[a.index('assets/'):])
 assert asset_paths==manifest_paths==references,{'unregistered':sorted(asset_paths-manifest_paths),'unreferenced':sorted(asset_paths-references),'missing':sorted(references-asset_paths)}
 class Quiet(http.server.SimpleHTTPRequestHandler):
  def log_message(self,*a):pass
@@ -40,7 +40,7 @@ base=f'http://127.0.0.1:{srv.server_port}/{quote(r.name)}/'
 files=[p for p in r.rglob('*') if p.is_file() and '__pycache__' not in p.parts];
 try:
  for p in files:
-  url=base+quote(p.relative_to(r).as_posix())+('?v=063r1' if p.suffix in ['.js','.css'] else '')
+  url=base+quote(p.relative_to(r).as_posix())+('?v=064' if p.suffix in ['.js','.css'] else '')
   with urllib.request.urlopen(url,timeout=5) as resp:assert resp.read()==p.read_bytes(),p
  with urllib.request.urlopen(base,timeout=5) as resp:assert resp.read()==(r/'index.html').read_bytes()
 finally:srv.shutdown();srv.server_close()

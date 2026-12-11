@@ -1,27 +1,16 @@
 {
-  "skill-system.js": [
-    "battle-rules.js",
-    "state.js"
-  ],
-  "commands.js": [],
-  "assets.js": [],
-  "game-config.js": [
-    "dom.js"
-  ],
-  "bootstrap.js": [
-    "audio-bank.js",
-    "game.js"
-  ],
-  "ui.js": [
-    "audio-engine.js",
+  "cutin-assets.js": [
     "battle-rules.js",
     "character.js",
-    "commands.js",
     "dom.js",
-    "game-config.js",
-    "skill-system.js",
     "state.js"
   ],
+  "lifecycle.js": [
+    "dom.js",
+    "state.js"
+  ],
+  "command-art.js": [],
+  "state.js": [],
   "event-director.js": [
     "arena.js",
     "audio-engine.js",
@@ -37,30 +26,29 @@
     "state.js",
     "ui.js"
   ],
-  "audio-engine.js": [
-    "audio-bank.js",
+  "arena.js": [
+    "character.js",
     "dom.js",
+    "lifecycle.js",
+    "state.js",
+    "venue.js"
+  ],
+  "skill-system.js": [
+    "battle-rules.js",
     "state.js"
   ],
-  "cinematic.js": [
-    "assets.js",
+  "ui.js": [
     "audio-engine.js",
+    "battle-rules.js",
     "character.js",
-    "cutin-assets.js",
-    "dom.js",
-    "skill-system.js",
-    "state.js"
-  ],
-  "narrative.js": [
-    "assets.js",
-    "audio-engine.js",
-    "character.js",
-    "cinematic.js",
+    "command-art.js",
     "commands.js",
     "dom.js",
     "game-config.js",
+    "skill-system.js",
     "state.js"
   ],
+  "assets.js": [],
   "game.js": [
     "arena.js",
     "assets.js",
@@ -80,24 +68,15 @@
     "ui.js",
     "venue.js"
   ],
-  "audio-bank.js": [],
-  "cutin-assets.js": [
+  "cinematic.js": [
+    "assets.js",
+    "audio-engine.js",
     "character.js",
+    "cutin-assets.js",
     "dom.js",
+    "skill-system.js",
     "state.js"
   ],
-  "venue.js": [
-    "dom.js"
-  ],
-  "battle-rules.js": [
-    "dom.js",
-    "game-config.js",
-    "state.js"
-  ],
-  "character.js": [
-    "assets.js"
-  ],
-  "dom.js": [],
   "showcase.js": [
     "cinematic.js",
     "dom.js",
@@ -107,16 +86,40 @@
     "state.js",
     "ui.js"
   ],
-  "lifecycle.js": [
+  "character.js": [
+    "assets.js"
+  ],
+  "bootstrap.js": [
+    "audio-bank.js",
+    "game.js"
+  ],
+  "dom.js": [],
+  "audio-bank.js": [],
+  "commands.js": [],
+  "venue.js": [
+    "dom.js"
+  ],
+  "game-config.js": [
+    "dom.js"
+  ],
+  "audio-engine.js": [
+    "audio-bank.js",
     "dom.js",
     "state.js"
   ],
-  "state.js": [],
-  "arena.js": [
-    "character.js",
+  "battle-rules.js": [
     "dom.js",
-    "lifecycle.js",
-    "state.js",
-    "venue.js"
+    "game-config.js",
+    "state.js"
+  ],
+  "narrative.js": [
+    "assets.js",
+    "audio-engine.js",
+    "character.js",
+    "cinematic.js",
+    "commands.js",
+    "dom.js",
+    "game-config.js",
+    "state.js"
   ]
 }

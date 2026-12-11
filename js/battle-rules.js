@@ -1,7 +1,7 @@
-import { runtime } from './state.js?v=063r1';
-import { $, clamp } from './dom.js?v=063r1';
-import { tacKeysByIndex } from './game-config.js?v=063r1';
-// TTT 0.63 — explicit ES module.
+import { runtime } from './state.js?v=064';
+import { $, clamp } from './dom.js?v=064';
+import { tacKeysByIndex } from './game-config.js?v=064';
+// TTT 0.64 — explicit ES module.
 // Stamina values are expressed in HUD units for all shot families and both sides.
 export const STAMINA_RULES=Object.freeze({costScale:1.8,betweenPoints:0.35});
 export function recoverBetweenPoints(sta){return clamp(sta+STAMINA_RULES.betweenPoints,0,100);}
@@ -27,14 +27,15 @@ export function baseForecast(i,enemy=false,b=runtime.st.ball,choice=null,state=r
  const strength=b?.spin?.startsWith('強')?1:b?.spin?.startsWith('中')?.55:b?.spin==='不轉'?0:.25;
  const sidespin=b?.spin?.includes('側')?1:0,under=b?.spin?.includes('下旋')?1:0,pace=clamp(((b?.speed||40)-45)/55,0,1);
  const precision=clamp(1-(a.skill-60)/100,.6,1.3);
- const receive=(strength*(under?(k==='push'?1:k==='loop'?4:k==='smash'?12:7):k==='block'?2:4)+sidespin*5)*precision+pace*(['block','dive','lob'].includes(k)?2:5);
+ const sideFit=b?.serve&&sidespin&&b.sideDirection?(b.sideDirection==='backhand'&&['drive','block'].includes(k)||b.sideDirection==='forehand'&&k==='loop'?-1.5:1.5)*strength*precision:0;
+ const receive=sideFit+(strength*(under?(k==='push'?1:k==='loop'?4:k==='smash'?12:7):k==='block'?2:4)+sidespin*5)*precision+pace*(['block','dive','lob'].includes(k)?2:5);
  const hit=Math.round(clamp(r.accuracy-receive-(b?.serve&&b.depth==='短球'&&k!=='push'?4:0),5,99));
  const p=Math.round(r.quality);return {...moves[i],p,a:hit,c:r.energy*STAMINA_RULES.costScale,win:r.conditional,point:Math.round(hit*r.conditional),next:r.next,tactics:c};
 }
 // Shot descriptors are generated once by this model, shared by gameplay and forecast.
 export function outgoingBall(i,m){
  const c=m.serveChoice||m.tactics,positions=['反手大角','中路','正手大角','反手位','中路','正手位'];
- if(m.serveChoice)return {spin:c.spin==='不轉'?'不轉':({weak:'弱',normal:'中',strong:'強'}[c.mod])+c.spin,speed:m.ballSpeed??m.p,height:'偏低',pos:positions[c.place],depth:c.place>=3?'短球':'長球',serve:true};
+ if(m.serveChoice)return {serveHand:c.tech==='backhand'?'backhand':'forehand',serveTechnique:c.tech==='backhand'||c.tech==='forehand'?'normal':c.tech,sideDirection:c.spin.includes('側')?(['reverse','backhand'].includes(c.tech)?'backhand':'forehand'):null,spin:c.spin==='不轉'?'不轉':({weak:'弱',normal:'中',strong:'強'}[c.mod])+c.spin,speed:m.ballSpeed??m.p,height:'偏低',pos:positions[c.place],depth:c.place>=3?'短球':'長球',serve:true};
  if(i>=9)return {spin:'弱上旋',speed:i===9?24:18,pos:'中路',depth:'長球',height:'偏高',serve:false};
  const spin=c.mod==='spin',power=c.mod==='power',short=c.place>=3;
  const speed=clamp(Math.round(m.p+(power?6:spin?-7:0)-(short?8:0)),15,99),height=m.p<24||i===4&&m.p<34?'偏高':'偏低';
@@ -54,7 +55,7 @@ export function serveForecast(i,enemy,choice,state=runtime.st){
  const p=Math.round(clamp(speed*.7+spin*18+(side?5:0)+(angle?4:0)+tech[1]+(under&&short?5:0)+(top&&fast?3:0),15,95));
  const win=clamp(.024+spin*.035+(side?.012:0)+(fast?.055:0)+(angle?.012:0)+tech[1]*.002-(e.skill-60)*.0014-(short&&fast?.04:0),.005,.22);
  const cost=.2+spin*.12+(fast?.2:0)+(angle?.04:0);const next=Math.round((fast?14:slow?3:5)+spin*5+tech[0]*.5+(angle?3:0));
- return {...moves[i],n:choice?({forehand:'正手',backhand:'反手',reverse:'逆旋',hook:'勾手'}[c.tech]+'發球'):moves[i].n,p,a:hit,c:cost*STAMINA_RULES.costScale,win,point:Math.round(hit*win),next,serveChoice:c,ballSpeed:speed};
+ return {...moves[i],n:choice?({forehand:'正手',backhand:'反手',reverse:'正手逆旋',hook:'正手勾手'}[c.tech]+'發球'):moves[i].n,p,a:hit,c:cost*STAMINA_RULES.costScale,win,point:Math.round(hit*win),next,serveChoice:c,ballSpeed:speed};
 }
 export const styleNames={fast:'快打',loop:'弧圈',chop:'削球',all:'全能'},counters={fast:'chop',chop:'loop',loop:'fast'};
 export function actualStyle(enemy){return $(enemy?'enemyStyle':'ownStyle').value}

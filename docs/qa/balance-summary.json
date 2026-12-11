@@ -1,0 +1,22 @@
+{
+  "quick-greedy": {
+    "matches": 2500,
+    "wins": 1434,
+    "win_rate_pct": 57.36
+  },
+  "quick-lookahead": {
+    "matches": 2500,
+    "wins": 1970,
+    "win_rate_pct": 78.8
+  },
+  "custom-greedy": {
+    "matches": 2500,
+    "wins": 1481,
+    "win_rate_pct": 59.24
+  },
+  "custom-lookahead": {
+    "matches": 2500,
+    "wins": 2254,
+    "win_rate_pct": 90.16
+  }
+}

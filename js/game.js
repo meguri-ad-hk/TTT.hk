@@ -1,22 +1,22 @@
-import { invalidateLifecycle } from './lifecycle.js?v=063r1';
-import { bindCommands } from './commands.js?v=063r1';
-import { $, ballCamera, frame43, hideNagi39, judge49, layer43, nc46, select43, svg52, usBtn52 } from './dom.js?v=063r1';
-import { TTTStageEnvironment } from './venue.js?v=063r1';
-import { measureBallCamera } from './arena.js?v=063r1';
-import { nagiEvents46, scenes43 } from './game-config.js?v=063r1';
-import { runtime } from './state.js?v=063r1';
-import { TTTCharacterPresentation, characterNamesToDOM } from './character.js?v=063r1';
-import { HARU_CUTINS, VENUE_ART } from './assets.js?v=063r1';
-import { advancePost, clearPresentation40, postMatch } from './narrative.js?v=063r1';
-import { play, reset } from './event-director.js?v=063r1';
-import { closeCompare, closeTactics, openCompare, openTactics, pauseGame, render, resumeGame, updateBattleControls } from './ui.js?v=063r1';
-import { choose43 } from './showcase.js?v=063r1';
-import { context40, sound51, stopCrowd40, stopVoice51 } from './audio-engine.js?v=063r1';
-import { cutPlan48, rotation50 } from './cutin-assets.js?v=063r1';
-import { US52, forecast, gauge52 } from './skill-system.js?v=063r1';
-import { installCinematic53 } from './cinematic.js?v=063r1';
-export const dockObserver47=new MutationObserver(()=>updateBattleControls());
-export async function initializeGame({showcase=true}={}){
+import { invalidateLifecycle } from './lifecycle.js?v=064';
+import { bindCommands } from './commands.js?v=064';
+import { $, ballCamera, frame43, hideNagi39, judge49, layer43, nc46, select43, svg52, usBtn52 } from './dom.js?v=064';
+import { TTTStageEnvironment } from './venue.js?v=064';
+import { measureBallCamera } from './arena.js?v=064';
+import { nagiEvents46, scenes43 } from './game-config.js?v=064';
+import { runtime } from './state.js?v=064';
+import { TTTCharacterPresentation, characterNamesToDOM } from './character.js?v=064';
+import { HARU_CUTINS, HARU_NEW_CUTINS, VENUE_ART } from './assets.js?v=064';
+import { advancePost, clearPresentation40, postMatch } from './narrative.js?v=064';
+import { play, reset } from './event-director.js?v=064';
+import { closeCompare, closeTactics, openCompare, openTactics, pauseGame, render, resumeGame, updateBattleControls } from './ui.js?v=064';
+import { choose43 } from './showcase.js?v=064';
+import { context40, sound51, stopCrowd40, stopVoice51, syncBattleMusic, unlockBattleMusic, battleMusicState } from './audio-engine.js?v=064';
+import { cutPlan48, rotation50 } from './cutin-assets.js?v=064';
+import { US52, forecast, gauge52 } from './skill-system.js?v=064';
+import { installCinematic53 } from './cinematic.js?v=064';
+export const dockObserver47=new MutationObserver(()=>{updateBattleControls();syncBattleMusic()});
+export async function initializeGame(){
 bindCommands({play,reset,showcase:choose43});
 characterNamesToDOM();
 $('lights').innerHTML=Array.from({length:8},(_,i)=>`<rect x="${i*48-4}" y="12" width="30" height="5" rx="2"/>`).join('');
@@ -94,9 +94,10 @@ scenes43[3][1]='極限救球 · 專屬插畫';
 select43.options[3].textContent='04 · '+scenes43[3][1];
 runtime.voiceNodes51 = new Set();
 runtime.audioCounts51 = {};
-window.TTTAssets51={count:Object.keys(HARU_CUTINS).length,audio:Object.keys(sound51),archived:['E02-A'],missing:['P04-B','E01-A','E01-B','E02-B','R01-B','R02-A','R02-B'],audioCounts:()=>({...runtime.audioCounts51}),rotation:()=>({...rotation50})};
-$('sound').onclick=()=>{runtime.sound=!runtime.sound;$('sound').textContent=runtime.sound?'♪':'×';$('sound').setAttribute('aria-pressed',String(runtime.sound));if(!runtime.sound){stopVoice51();stopCrowd40();runtime.audio?.suspend().catch(()=>{});}else if(!runtime.paused)context40();};
-document.addEventListener('pointerdown',()=>{if(runtime.sound&&!runtime.paused)context40()},{capture:true});
+window.TTTAssets51={count:Object.keys(HARU_CUTINS).length+Object.keys(HARU_NEW_CUTINS).length,audio:Object.keys(sound51),reviewOnly:['ready-A','ready-B','defeat-A','defeat-B'],missing:[],audioCounts:()=>({...runtime.audioCounts51}),rotation:()=>({...rotation50})};
+$('sound').onclick=()=>{runtime.sound=!runtime.sound;$('sound').textContent=runtime.sound?'♪':'×';$('sound').setAttribute('aria-pressed',String(runtime.sound));if(!runtime.sound){stopVoice51();stopCrowd40();runtime.audio?.suspend().catch(()=>{});}else if(!runtime.paused)context40();syncBattleMusic();};
+document.addEventListener('pointerdown',()=>{if(runtime.sound&&!runtime.paused){context40();unlockBattleMusic()}},{capture:true});
+document.addEventListener('visibilitychange',syncBattleMusic);window.TTTBattleAudio={state:battleMusicState};
 usBtn52.onclick=()=>{if(usBtn52.disabled)return;closeTactics();runtime.armed52=!runtime.armed52;render()};
 for(const [id,name] of [['usfast','必殺技 · 快打'],['usloop','必殺技 · 弧圈'],['uschop','必殺技 · 削球'],['usall','必殺技 · 全能'],['usboss','必殺技 · Boss 對戰']]){scenes43.push([id,name]);select43.add(new Option(String(scenes43.length).padStart(2,'0')+' · '+name,scenes43.length-1))}
 $('settingsBtn').innerHTML=svg52('M9 5V19 M15 5V19');
@@ -104,8 +105,8 @@ $('skip43').innerHTML=svg52('M4 6L10 12L4 18 M13 6L19 12L13 18');
 $('stage').append($('skip43'));
 window.TTTUS52={rules:US52,state:()=>({player:gauge52(false),enemy:gauge52(true),boss:runtime.boss52,armed:runtime.armed52}),preview:(i)=>forecast(i),start:choose43};
 installCinematic53();
-window.TTT_BUILD=Object.freeze({version:'0.63',cinematic:'0.63',runtime:'0.63',architecture:'esm-dag',revision:'063r1'});
-document.getElementById('build55').textContent='BUILD 0.63 · CINEMATIC 0.63';
-if(showcase)choose43(16);else{runtime.showcase44=false;runtime.entering44=false;}
+window.TTT_BUILD=Object.freeze({version:'0.64',cinematic:'0.64',runtime:'0.64',architecture:'esm-dag'});
+document.getElementById('build55').textContent='BUILD 0.64 · CINEMATIC 0.64';
+choose43(16);
 window.TTTCharacterPresentation = TTTCharacterPresentation; window.TTTStageEnvironment = TTTStageEnvironment;
 }

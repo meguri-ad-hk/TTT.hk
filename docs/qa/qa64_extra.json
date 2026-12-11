@@ -1,0 +1,223 @@
+{
+  "mode": "Chromium real clock, ES modules via import map and original media bytes",
+  "errors": [],
+  "checks": {
+    "boot": {
+      "version": "0.64",
+      "cinematic": "0.64",
+      "runtime": "0.64",
+      "architecture": "esm-dag"
+    },
+    "assets": 28,
+    "cta": {
+      "width": [
+        186,
+        186
+      ],
+      "height": [
+        40,
+        40
+      ],
+      "font": [
+        "650 13.26px / 14.586px \"Noto Sans TC\", \"PingFang TC\", \"Microsoft JhengHei\", system-ui, sans-serif",
+        "650 13.26px / 14.586px \"Noto Sans TC\", \"PingFang TC\", \"Microsoft JhengHei\", system-ui, sans-serif"
+      ],
+      "label": "必殺技",
+      "fullFill": "184px",
+      "animation": "rainbow-flow, rainbow-ready",
+      "skipHidden": true,
+      "stage": "community",
+      "background": true
+    },
+    "armed": [
+      {
+        "id": 1,
+        "name": "疾風快擊",
+        "power": "102",
+        "background": "linear-gradient(160deg, rgb(26, 68, 77), rgb(18, 46, 57) 63%, rgb(16, 35, 47)), linear-gradient(105deg, rgb(239, 133, 145), rgb(242, 211, 145), rgb(131, 215, 186), rgb(138, 185, 240), rgb(196, 158, 233), rgb(239, 133, 145))"
+      },
+      {
+        "id": 3,
+        "name": "雷霆一閃",
+        "power": "147",
+        "background": "linear-gradient(160deg, rgb(26, 68, 77), rgb(18, 46, 57) 63%, rgb(16, 35, 47)), linear-gradient(105deg, rgb(239, 133, 145), rgb(242, 211, 145), rgb(131, 215, 186), rgb(138, 185, 240), rgb(196, 158, 233), rgb(239, 133, 145))"
+      }
+    ],
+    "control_lock": true,
+    "pause_elapsed": [
+      383.23399999999947,
+      383.23399999999947
+    ],
+    "crossfade": {
+      "count": 2,
+      "opacity": [
+        "1",
+        "0.112124"
+      ],
+      "front": "0.112124",
+      "back": "1"
+    },
+    "real_us_trace": [
+      {
+        "id": 1,
+        "kind": "us",
+        "event": "preload",
+        "assets": 3
+      },
+      {
+        "id": 1,
+        "kind": "us",
+        "event": "frame",
+        "index": 0,
+        "duration": 2000
+      },
+      {
+        "id": 1,
+        "kind": "us",
+        "event": "dwell",
+        "index": 0,
+        "ms": 2017
+      },
+      {
+        "id": 1,
+        "kind": "us",
+        "event": "frame",
+        "index": 1,
+        "duration": 2500
+      },
+      {
+        "id": 1,
+        "kind": "us",
+        "event": "dwell",
+        "index": 1,
+        "ms": 2517
+      },
+      {
+        "id": 1,
+        "kind": "us",
+        "event": "frame",
+        "index": 2,
+        "duration": 3500
+      },
+      {
+        "id": 1,
+        "kind": "us",
+        "event": "dwell",
+        "index": 2,
+        "ms": 3517
+      },
+      {
+        "id": 1,
+        "kind": "us",
+        "event": "end",
+        "reason": "complete",
+        "frames": 3,
+        "hit": true
+      }
+    ],
+    "point_flow": [
+      "us",
+      "judge",
+      "point-win"
+    ],
+    "audio_counts": {
+      "smash_shout": 1,
+      "smash_contact_01": 1,
+      "table_bounce_01": 1,
+      "celebration": 1
+    },
+    "skip_reset": true,
+    "queue": [
+      {
+        "id": 5,
+        "kind": "qa-A",
+        "event": "preload",
+        "assets": 0
+      },
+      {
+        "id": 5,
+        "kind": "qa-A",
+        "event": "duplicate-request",
+        "requested": "qa-A"
+      },
+      {
+        "id": 5,
+        "kind": "qa-A",
+        "event": "queued",
+        "requested": "qa-B"
+      },
+      {
+        "id": 5,
+        "kind": "qa-A",
+        "event": "frame",
+        "index": 0,
+        "duration": 450
+      },
+      {
+        "id": 5,
+        "kind": "qa-A",
+        "event": "dwell",
+        "index": 0,
+        "ms": 450
+      },
+      {
+        "id": 5,
+        "kind": "qa-A",
+        "event": "end",
+        "reason": "complete",
+        "frames": 1,
+        "hit": false
+      },
+      {
+        "id": 6,
+        "kind": "qa-B",
+        "event": "preload",
+        "assets": 0
+      },
+      {
+        "id": 6,
+        "kind": "qa-B",
+        "event": "frame",
+        "index": 0,
+        "duration": 450
+      },
+      {
+        "id": 6,
+        "kind": "qa-B",
+        "event": "dwell",
+        "index": 0,
+        "ms": 450
+      },
+      {
+        "id": 6,
+        "kind": "qa-B",
+        "event": "end",
+        "reason": "complete",
+        "frames": 1,
+        "hit": false
+      }
+    ],
+    "bad_asset_recovered": true,
+    "custom": {
+      "name": "TEST PLAYER",
+      "profile": "qa-custom",
+      "near": true,
+      "thumbs": true,
+      "frames": 1
+    },
+    "desktop": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "scroll": [
+        1440,
+        900
+      ],
+      "cta": [
+        331,
+        331
+      ]
+    }
+  }
+}

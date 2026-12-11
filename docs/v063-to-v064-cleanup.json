@@ -1,0 +1,10 @@
+{
+  "from": "0.63",
+  "to": "0.64",
+  "removed_paths": [
+    "assets/audio/net_touch.wav",
+    "assets/audio/paddle_hit.wav",
+    "assets/audio/table_bounce.wav"
+  ],
+  "note": "Clean replacement of game files recommended; retain .git and unrelated configuration."
+}

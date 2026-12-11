@@ -1,0 +1,22 @@
+{
+  "build": "0.64",
+  "mode": "browser actual flight path and original/prototype audio bytes",
+  "checks": {
+    "continue": {
+      "paddle_hit": 1,
+      "table_bounce": 2,
+      "net_touch": 0
+    },
+    "net": {
+      "paddle_hit": 1,
+      "table_bounce": 1,
+      "net_touch": 1
+    },
+    "out": {
+      "paddle_hit": 1,
+      "table_bounce": 1,
+      "net_touch": 0
+    }
+  },
+  "errors": []
+}

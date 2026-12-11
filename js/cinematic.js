@@ -1,11 +1,11 @@
-import { $, frame43, hideNagi39, judge49, layer43, nc46, words43 } from './dom.js?v=063r1';
-import { battleCharacters, cinematicArt } from './character.js?v=063r1';
-import { runtime } from './state.js?v=063r1';
-import { UMPIRE_ART, NAGI_NARRATIVES } from './assets.js?v=063r1';
-import { alternate50, cutPlan48, plan50 } from './cutin-assets.js?v=063r1';
-import { impact40, playSfx51, stopVoice51 } from './audio-engine.js?v=063r1';
-import { US_NAMES53, usName53 } from './skill-system.js?v=063r1';
-// TTT 0.63 — explicit ES module.
+import { $, frame43, hideNagi39, judge49, layer43, nc46, words43 } from './dom.js?v=064';
+import { battleCharacters, cinematicArt } from './character.js?v=064';
+import { runtime } from './state.js?v=064';
+import { UMPIRE_ART, NAGI_NARRATIVES } from './assets.js?v=064';
+import { alternate50, cutPlan48, plan50 } from './cutin-assets.js?v=064';
+import { impact40, playSfx51, stopVoice51 } from './audio-engine.js?v=064';
+import { US_NAMES53, usName53 } from './skill-system.js?v=064';
+// TTT 0.64 — explicit ES module.
 export function ultimatePlan53(i,us){
  const c=cinematicArt(us.enemy), focus=c.focus||battleCharacters[us.enemy?'opponent':'player'].portrait;
  const smash=c.smash?.[0]||[];const action=i===0?c.forehand?.[0]:i===1?c.backhand?.[0]:i===3?smash.at(-1):[2,4,9,10].includes(i)?c.save?.[0]:null;

@@ -10,10 +10,10 @@ au={ './'+x['path']:base64.b64encode((root/x['path']).read_bytes()).decode() for
 shim='<script>const testAudioFiles='+json.dumps(au)+';window.fetch=async p=>{const raw=atob(testAudioFiles[p]);return {ok:true,arrayBuffer:async()=>Uint8Array.from(raw,c=>c.charCodeAt(0)).buffer}};</script>'
 mods={}
 for f in (root/'js').glob('*.js'):
- s=replace(f.read_text());s=re.sub(r"'\./([\w-]+\.js)\?v=063r1'",lambda m:"'ttt/"+m[1]+"'",s)
+ s=replace(f.read_text());s=re.sub(r"'\./([\w-]+\.js)\?v=064'",lambda m:"'ttt/"+m[1]+"'",s)
  mods['ttt/'+f.name]='data:text/javascript;base64,'+base64.b64encode(s.encode()).decode()
-s=(root/'lab.html').read_text();s=re.sub(r'<link rel="stylesheet" href="\./css/([^"?]+)\?v=063r1">',lambda m:'<style>'+replace((root/'css'/m[1]).read_text())+'</style>',s)
-s=s.replace('<script type="module" src="./js/bootstrap.js?v=063r1"></script>',shim+'<script type="importmap">'+json.dumps({'imports':mods})+'</script><script type="module">import "ttt/bootstrap.js";import {runtime} from "ttt/state.js";import * as events from "ttt/event-director.js";import * as cine from "ttt/cinematic.js";window.qa={runtime,events,cine};</script>')
+s=(root/'index.html').read_text();s=re.sub(r'<link rel="stylesheet" href="\./css/([^"?]+)\?v=064">',lambda m:'<style>'+replace((root/'css'/m[1]).read_text())+'</style>',s)
+s=s.replace('<script type="module" src="./js/bootstrap.js?v=064"></script>',shim+'<script type="importmap">'+json.dumps({'imports':mods})+'</script><script type="module">import "ttt/bootstrap.js";import {runtime} from "ttt/state.js";import * as events from "ttt/event-director.js";import * as cine from "ttt/cinematic.js";window.qa={runtime,events,cine};</script>')
 if __name__=='__main__':
  with sync_playwright() as p:
   b=p.chromium.launch(executable_path=__import__('os').environ.get('CHROMIUM_PATH','/usr/bin/chromium'),headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
@@ -22,5 +22,5 @@ if __name__=='__main__':
   page.set_content(s,wait_until='load',timeout=20000)
   page.wait_for_function('window.TTTUS52 && TTTUS52.state().player===100',timeout=10000)
   print('BOOT',page.evaluate('TTTUS52.state()'),flush=True)
-  page.screenshot(path='TTT_v063_boot.png')
+  page.screenshot(path='TTT_v064_boot.png')
   b.close()
