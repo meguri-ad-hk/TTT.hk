@@ -1,163 +1,165 @@
-[
-  {
-    "full_match": {
+{
+  "safe": {
+    "artBottom": 535.5625,
+    "bannerTop": 541.5625,
+    "overlap": false
+  },
+  "celebration": {
+    "kind": "celebration",
+    "art": true,
+    "overlap": false,
+    "visual_check": "Separate art and banner visually confirmed in Chromium 390x680; original v064 Celebration-B art."
+  },
+  "motion": {
+    "x": 0.21899754591789392,
+    "y": 0.03484051866875585,
+    "tx": 0.22,
+    "ty": 0.035,
+    "pose": 0,
+    "pulse": 0
+  },
+  "states": [
+    {
       "points": [
-        6,
-        5
+        0,
+        0
       ],
       "games": [
-        2,
-        1
+        0,
+        0
       ],
-      "gameNo": 3
+      "finished": false,
+      "mode": "serve",
+      "us": 0,
+      "serves": 0,
+      "modal": false
     },
-    "charge_transitions": [
-      {
-        "us": 33,
-        "serves": 1
-      },
-      {
-        "us": 67,
-        "serves": 2
-      },
-      {
-        "us": 100,
-        "serves": 3
-      },
-      {
-        "us": 0,
-        "serves": 0
-      },
-      {
-        "us": 33,
-        "serves": 1
-      },
-      {
-        "us": 67,
-        "serves": 2
-      },
-      {
-        "us": 100,
-        "serves": 3
-      },
-      {
-        "us": 0,
-        "serves": 0
-      },
-      {
-        "us": 33,
-        "serves": 1
-      },
-      {
-        "us": 67,
-        "serves": 2
-      },
-      {
-        "us": 100,
-        "serves": 3
-      },
-      {
-        "us": 0,
-        "serves": 0
-      },
-      {
-        "us": 33,
-        "serves": 1
-      },
-      {
-        "us": 67,
-        "serves": 2
-      },
-      {
-        "us": 100,
-        "serves": 3
-      },
-      {
-        "us": 0,
-        "serves": 0
-      },
-      {
-        "us": 33,
-        "serves": 1
-      },
-      {
-        "us": 67,
-        "serves": 2
-      },
-      {
-        "us": 100,
-        "serves": 3
-      },
-      {
-        "us": 0,
-        "serves": 0
-      }
-    ],
-    "us_used": true,
-    "game_end_scores": [
-      [
-        5,
-        6
+    {
+      "points": [
+        0,
+        0
       ],
-      [
-        6,
-        2
-      ]
-    ]
-  },
-  {
-    "viewport": [
-      390,
-      844
-    ],
-    "intro": true,
-    "scenario": true,
-    "command": true,
-    "full_screen_us_demo": true,
-    "first_serve_charge": 33,
-    "errors": []
-  },
-  {
-    "viewport": [
-      375,
-      667
-    ],
-    "intro": true,
-    "scenario": true,
-    "command": true,
-    "full_screen_us_demo": true,
-    "first_serve_charge": 33,
-    "errors": []
-  },
-  {
-    "viewport": [
-      320,
-      568
-    ],
-    "intro": true,
-    "scenario": true,
-    "command": true,
-    "full_screen_us_demo": true,
-    "first_serve_charge": 33,
-    "errors": []
-  },
-  {
-    "viewport": [
-      430,
-      932
-    ],
-    "intro": true,
-    "scenario": true,
-    "command": true,
-    "full_screen_us_demo": true,
-    "first_serve_charge": 33,
-    "errors": []
-  },
-  {
-    "actual_us_after_three_own_serves": "passed",
-    "real_US_cinematic": "passed",
-    "skip_completes_rally": "passed",
-    "engine_and_asset_integrity": "exact match",
-    "browser": "Chromium simulated mobile; Safari device unverified"
-  }
-]
+      "games": [
+        0,
+        0
+      ],
+      "finished": false,
+      "mode": "response",
+      "us": 33,
+      "serves": 1,
+      "modal": false
+    },
+    {
+      "points": [
+        1,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "finished": false,
+      "mode": "serve",
+      "us": 33,
+      "serves": 1,
+      "modal": false
+    },
+    {
+      "points": [
+        1,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "finished": false,
+      "mode": "response",
+      "us": 67,
+      "serves": 2,
+      "modal": false
+    },
+    {
+      "points": [
+        1,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "finished": false,
+      "mode": "response",
+      "us": 67,
+      "serves": 2,
+      "modal": false
+    },
+    {
+      "points": [
+        2,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "finished": false,
+      "mode": "response",
+      "us": 67,
+      "serves": 2,
+      "modal": false
+    },
+    {
+      "points": [
+        2,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "finished": false,
+      "mode": "response",
+      "us": 67,
+      "serves": 2,
+      "modal": false
+    },
+    {
+      "points": [
+        4,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "finished": false,
+      "mode": "serve",
+      "us": 67,
+      "serves": 2,
+      "modal": false
+    },
+    {
+      "points": [
+        4,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "finished": false,
+      "mode": "response",
+      "us": 100,
+      "serves": 3,
+      "modal": false
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Chromium emulated mobile; Safari device not tested.",
+    "Point loss uses Haru focus reaction pending dedicated approved point-loss art.",
+    "Full match and US execution not manually played through in this revision.",
+    "Movement is restored lane/depth targeting using v064 pose assets adapted to R16 court, not byte-identical old arena engine."
+  ]
+}
