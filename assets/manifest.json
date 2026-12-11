@@ -1,844 +1,912 @@
 {
-  "version": "0.63",
-  "source": "TTT_GitHub_Deployment_v062.zip",
-  "source_sha256": "42bb0b0e8fc9687fb13bb4e5dff3935441c268eba2a22c1ffd53b3fa0a87b6e9",
-  "media_references": 76,
-  "unique_media_files": 76,
+  "version": "0.64",
+  "source": "v0.63 + corrected audio + command/cutin assets",
+  "media": [
+    {
+      "path": "assets/audio/boss_battle.m4a",
+      "sha256": "9d57a8cb5cc5d007a24d955c5eba020ab365f6ba93f7fcdfb9eaff4e80e44bdd",
+      "lifecycle": "active",
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "assets/audio/normal_battle.m4a",
+      "sha256": "bee44598b1c8e2e07c057383a28054c0ca928182a86be380428af2aa527e30ee",
+      "lifecycle": "active",
+      "mime": "audio/mp4"
+    },
+    {
+      "path": "assets/characters/haru/fallback-body.webp",
+      "sha256": "1260dc207d47206ed5a0aedc75025b1e83313ff9f8d23424379df4e179f44988",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/hud-portrait.webp",
+      "sha256": "875f0dc5be29722aefbfd008a4305b728d81d93011170c89ad88e743bb7d00c7",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/rear-pose-01.webp",
+      "sha256": "e80ceee4781c7e068537da41697c21957ab485c8ee3eb408f46f8082d2d5812a",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/rear-pose-02.webp",
+      "sha256": "b79380525179dee2827591ba370f46af70923eb6505080a9b9e144e4a3f89a84",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/rear-pose-03.webp",
+      "sha256": "031f2c7b48fa869a59cf879a77d642e9f2012d8cea4c12770baab265519c5de6",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/rear-pose-04.webp",
+      "sha256": "eee15657341bc70cd7ae0b3923be7bc6750cc698ba1b0ab7137cad0d73cfbfc7",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/rear-pose-05.webp",
+      "sha256": "5112c4f60ed912ad28d5e5bcae0d0f1edf22acd41673d1dc44eb649c5cc6767d",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/rear-pose-06.webp",
+      "sha256": "0a68dc594e569e5f5d16a58b9b73adf5b0a4975c5ce83494d301ed7b078c8653",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/thumb-backhand.webp",
+      "sha256": "b3625900c7911e2f1a7b219adf98798935fa9c692d56c70811fa057970e0df5c",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/thumb-block.webp",
+      "sha256": "46c23afea4a2bee816521c1890de15c1b17a4ef4ceaf661c5e42f03c5baf898a",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/thumb-forehand.webp",
+      "sha256": "3ef446aeec4b7c21e174b41abd08271215ca2aa3518187e75fb3947dd02e7cd0",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/thumb-push.webp",
+      "sha256": "546bc1c1ecde04d8c1625389ab2d234f4f6edd4ce18e8a2a0a770154431da85a",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/thumb-serve-backspin.webp",
+      "sha256": "d29f60ebb84cde5bef026dfea26678b3e2b61c729fd91d4c341c11e055c4ce08",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/thumb-serve-fast.webp",
+      "sha256": "42eba3c0802325d233221232fa453dd13d2266b6f2b1463ca4a3a467bff83140",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/thumb-serve-short.webp",
+      "sha256": "d5f4f5146ba1b1e8de2e6804bac64f2ed613e3910c4755620468b5fcf3f831fc",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/thumb-serve-topspin.webp",
+      "sha256": "550df58e0b38b2f7937a5c72aed42ae59051dd4aca1f09c5f96c1a45ab640511",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/haru/thumb-smash.webp",
+      "sha256": "dc9386c3e3e65c15ec72f945c6889392efbcda804fb9f60c7fa1317108fbe11e",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/lena/pose-01.webp",
+      "sha256": "3ca96f7c1cfa1e4597d96549317e62d37d1ad9db11c021ef3a7b0b647e15410e",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/lena/pose-02.webp",
+      "sha256": "20266547129278b5cf06d5f5a3b1e9c960d49e242de0639157e32f2482121010",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/lena/pose-03.webp",
+      "sha256": "cc2e3dd8d8776b78a4b1c25b4601662e5c83a06316bec61fc44516537c2fe166",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/lena/pose-04.webp",
+      "sha256": "884052cb5d8f78fb7a1cbb36b6c5eb3594082068e577e0807d18af3ac7a8c4e0",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/nagi/portrait-01.webp",
+      "sha256": "222ccc3d97e49caf67f5dbfb31001ca25045d205484e8114797cf60ea69ce171",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/nagi/portrait-02.webp",
+      "sha256": "485557f6325ca115f6d95958813ea3aca3d59def00479d6101983a9ddf126cae",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/nagi/portrait-03.webp",
+      "sha256": "d46593bbd87bd2db26fea533c478d17fb14c8c2319facb97ab34b91308821971",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/nagi/portrait-04.webp",
+      "sha256": "f25dcb5f71d30942761a88604bffee08bbb46724e2e5c2b67af5ff710177d28b",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/nagi/portrait-05.webp",
+      "sha256": "aba4c52237b45db205ae6af1a60ff3013912d43d2d1102e5aa0f02a3edaf76fb",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/nagi/portrait-06.webp",
+      "sha256": "852618ad997eae79d410d74935c4ccb3df63a816f53817bfcc3bf36fa12a02c5",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/characters/umpire/gesture.webp",
+      "sha256": "53f7c04bb3aa83908d6baec46c01bd6dd377c49f23df6eccb9ba5bacb5c19ea0",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/commands/foot-normal.svg",
+      "sha256": "43bbcd9558c137db551c2e851d1101fc50ba46b88ca8029d95fb48201913e189",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/foot-reach.svg",
+      "sha256": "7bf27266ee05d224ca9c762bc953503617dd09c237a7c2dfb32abd8875893cb8",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/foot-side.svg",
+      "sha256": "68d568be60387e0cad7bd2594c5a8cb85f7083f00aeb6895825a9223684fbada",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/generic-technique.svg",
+      "sha256": "e7162e28c66c8815b4158fc784e3fa3e72e238d13858fcebc6cd09aa51245182",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/modifier-normal.svg",
+      "sha256": "5d4f137d4ef1ef324e1c719d3337a5972826a86fd2a0a2e55d71e642fff1f95c",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/modifier-power.svg",
+      "sha256": "61acce5139a79d3567039661f0aff0cd75f7127b392c6e4c32414dc3da36a66d",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/modifier-spin.svg",
+      "sha256": "30502196340df23a5c7054d5ef2c6706250d554a0f0e4f91f5cf190d5f01d12d",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/move-0.webp",
+      "sha256": "193d423523e11d3b6bda249dd77e79681718338958b24e2e468c0d225575ef8c",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/commands/move-1.webp",
+      "sha256": "b23489d98d8e6e26dad6695a624b8def82d81eed78001bd24d8ebd1964d41319",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/commands/move-10.webp",
+      "sha256": "de0e9c29e04dafcfabe25bd0c61cb204d61998ec11af41b1ce99566bc8c238d0",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/commands/move-2.webp",
+      "sha256": "8e190ba1490d1e38c14aa7b240897cbd4cb104e2c66d2fb01ffb22a2b957538e",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/commands/move-3.webp",
+      "sha256": "d3f3340cb07653ece05d9e243d0aebfa984b1480279e8cb856e53a8e0487b852",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/commands/move-4.webp",
+      "sha256": "d3462f1c0855d8f34f819e0ed1a10a4c2e0d70567c9aa95661872e74d2b44066",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/commands/move-9.webp",
+      "sha256": "90d51c7ae5bcc4b1f95ac0f3f11fadd24cc37378d5237beeac2a150f2ec1e46e",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/commands/place-0.svg",
+      "sha256": "fe869e88f95d6498122f70efd0663d9f59ec78d4f79bb49a0c222365a73c45ab",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/place-1.svg",
+      "sha256": "90754c31524d093add550fd6404d4607bf5ae8535d190647cd57ea02557b4adc",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/place-2.svg",
+      "sha256": "06057de834a8f5804390142e8b6e3b74db87730de46b5e3091d9d1687c820f75",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/place-3.svg",
+      "sha256": "8eb1db05761c364d5cd4b97a17e2baff3e31c9ac0742b19fd3a0354f478c8eff",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/place-4.svg",
+      "sha256": "d831a0d5bdb2b8897469c2dfc8eb450c1fe5a7a18fd235b0dcb3ca53f94c40d9",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/place-5.svg",
+      "sha256": "291769ef451f24277414126cd4075b9bdfda01dc7238246e1eb13508bd6e39c3",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/serve-backhand.webp",
+      "sha256": "cea936abed01505f48395ba89d301d3bf443c16dbd157d544cea710577077968",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/commands/serve-forehand.webp",
+      "sha256": "7cdbbfad8ccae07f45ab01ed85ddc4120b713b6c7d4856d2a6d6320263d08f9b",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/commands/serve-hook.webp",
+      "sha256": "2f3c7290279b68231917b46b7f88342f948f67a62750579c86f50fbc3c8f5f56",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/commands/serve-reverse.webp",
+      "sha256": "6525857a1c444c18dcd5bb5216f043dc32bccc46e45041914b2191595aef1367",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/commands/speed-fast.svg",
+      "sha256": "61acce5139a79d3567039661f0aff0cd75f7127b392c6e4c32414dc3da36a66d",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/speed-normal.svg",
+      "sha256": "ad4bb9a791a2c558dc1f6a952c8b88078f8deee0d8ef5529b7058cff962fc7fc",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/speed-slow.svg",
+      "sha256": "5d4f137d4ef1ef324e1c719d3337a5972826a86fd2a0a2e55d71e642fff1f95c",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/spin-none.svg",
+      "sha256": "b71c2ab3259049eccce998c219736796dad5b990894a16b9cad34d159731c6e2",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/spin-side-top.svg",
+      "sha256": "22f7c54c1cde7c41f09641ac40025983e324b95aa86f26b10d186058cbec6111",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/spin-side-under.svg",
+      "sha256": "4494d9130a5d4aecea6b12f24a370502bbfb3b2c355a1afdac7203b79bf35dbe",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/spin-side.svg",
+      "sha256": "678387c5e0073a0e69aeaee28ac9a64e360bbe7df4ba7d35579165b96623b41d",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/spin-top.svg",
+      "sha256": "17464578cb05fd33bc5e52bd3c218bbbb5b24fcd5e5f84159cf897a668e74131",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/spin-under.svg",
+      "sha256": "7381f0f030fee3a5a3123202adaedcf1f26a308bdd63c37beb85e9d04662f9fd",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/strength-normal.svg",
+      "sha256": "67093c62f4552c6454b764da35297a8174382453b68be10f422d14ea0b7a467c",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/strength-strong.svg",
+      "sha256": "da577722a14261b5b8b8cb48c20499014e25dbbe245d2217803828a5e18938a5",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/commands/strength-weak.svg",
+      "sha256": "68bb6369f40d45244538419fcd3bfeda55f522dd37d11bbf7f6980650e731709",
+      "lifecycle": "active",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/cutins/haru/P01-A.jpg",
+      "sha256": "84c31875afc5edfdcfecf49343eb87386ee93e6b29e4e4cbe0f027f6ef9130ce",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/P01-B.jpg",
+      "sha256": "4915c9ea8818ed5435753723cdbea49d235d00030369663eb25375f2ed840866",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/P02-A.jpg",
+      "sha256": "aed84c8b0ca0b99577e71f27961c997599aa821ff50032e3ba9e3ca0e76215a1",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/P02-B.jpg",
+      "sha256": "8d4258aed832ebccdb139754e629b078f3aa245bbb840b57ba21445e8672bafa",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/P03-A.jpg",
+      "sha256": "1c48b9c250772c6f83a5c65507d0c581a64f37765b422a529f9a4745f58c284a",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/P03-B.jpg",
+      "sha256": "99e2c340416da918140da5f2b1033172e20504a24d55ecaf39dda3b429e4a8fd",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/P04-A.jpg",
+      "sha256": "b0c45965baf0a4a41056cf1f210b7b748ec6ff6ef9a0ece3b1f697664be9d46d",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/P05-A.jpg",
+      "sha256": "f0d5f04b46827f0619093bfc0b0be32f8d9b924da7e126156d8a7bb9fc9ad9b0",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/P05-B.jpg",
+      "sha256": "878ae8fc1db1723215563f94eb254f1548536c08fcba000210f78ac914d2ae38",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/P06-A.jpg",
+      "sha256": "865896b91fd91d49e0f67149a06dc41590cce0534a069ddff796c912f2309fa4",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/P06-B.jpg",
+      "sha256": "2468b52bdec9bced493d5eeb2486cc6c548b6dd90988934ad583202895cc33f2",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/R01-A.jpg",
+      "sha256": "7affb342a7b84209e3b03e22225e34fd277957786cd7528cfbea8caf50d00b80",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/block-A.webp",
+      "sha256": "89eda23f06f94b7d12cc71146bd6f3fd6abeaeff5b0f6bc1d66c8283f7777ef3",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/block-B.webp",
+      "sha256": "18c9bd8974e46f84e587fee95b79dfdc8b8e7b8db62829a04495e8b62aa35cdf",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/celebration-B.webp",
+      "sha256": "9998c45e91dbca45cb60ddf30926a89692c1c871483bce78daa9a5f6b797b2ef",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/focus-B.webp",
+      "sha256": "5bd4a6058f20dbcc4bdacbd0e6f2a16a17e9100c54daed9b781e1c31aaf8d58a",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/focus.jpg",
+      "sha256": "16c71f221075bf3df385b299b7dc3ccb737d61f36576fc556a4986f5d4caa14b",
+      "lifecycle": "active",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/cutins/haru/lob-A.webp",
+      "sha256": "2166fa5751b0052c668612b4726c17c846141054e1a6fdcdc793c144e7d0ff25",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/lob-B.webp",
+      "sha256": "c8eb84dd77ac6c962e51911c707f7fdec141e176bd2b6319938c598da9cd3a17",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/push-A.webp",
+      "sha256": "fdd73e4da0b33d37d97b19403c05baa2c0a27c7f0d2066818fe8c0f6911d8fb6",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/push-B.webp",
+      "sha256": "86efc0364379e85c397a1e99a9e4644ff3962cd1f222d4687df3e636a3f246a2",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/save-B.webp",
+      "sha256": "28b18ef3d68832a00128b439e7038d25b62f3de39646979ae4223b97eff543d2",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/serve-backhand-A.webp",
+      "sha256": "fc3c0269b7de1ab9c7f2db48991630eaa3dcfb5a88922378744d996f4d947dd7",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/serve-backhand-B.webp",
+      "sha256": "5faea9a56650849e18117dfdd2fb96e3473897df62f3714231e71dc041da97bc",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/serve-hook-A.webp",
+      "sha256": "dfef350ebe1c81282ef14eda05e2a0b2eea35e024f3f78433ed1f30ed372ade9",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/serve-hook-B.webp",
+      "sha256": "bffaf04ac8fb9beff4e94cd4097d99ff082e99eee24822c712e57ed407b96614",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/serve-reverse-A.webp",
+      "sha256": "108f302cc84cd38a06ffd4a270d9a8edcef23e96cecc38d1d8ad626f70903bbc",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/haru/serve-reverse-B.webp",
+      "sha256": "0029d4a62d75dd9ae98793e113ec37071290cf7799678f129bde37739b62c2e2",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/nagi/narrative-01.webp",
+      "sha256": "40ed4fb7506f69322ea8550640d0d5146126eba553f951904ce54f43ef1a783a",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/nagi/narrative-02.webp",
+      "sha256": "7517e1f5a22065d7f319604a933a26e59becdeff35db3b31ceed95c45cd87211",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/nagi/narrative-03.webp",
+      "sha256": "d7d0c70b55204283f918cd6961cd0cd4e9072afa363ad6e5dea9f3d722f8f4d7",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/nagi/narrative-04.webp",
+      "sha256": "d6ef95b20588d54452e126bfb5fa707fa2d57979aa919c2eb6f66b6d6679a1f6",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/nagi/narrative-05.webp",
+      "sha256": "5be4d1fa73a3933f2236934078ce46e249515bff1fb18ea3f8539e9bc145f59e",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/nagi/narrative-06.webp",
+      "sha256": "2431da10115fe9f1b2a9c2ecf422d617931b4c871648d8fe5fe4d4afbe63ec2f",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/team/defeat.webp",
+      "sha256": "02a298f9a455186dab64039306defe80af86a257ece5469196b3dac1c2cb9617",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/cutins/team/victory.webp",
+      "sha256": "026158a5f232db89a1bd322547fc88c0702cd74e93997b30e1c11c989f6ab55f",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/stages/community.webp",
+      "sha256": "dcd639aff627a54debd8db2c6c52f95e97ace36a3d504c4727021970041afa45",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/stages/second-venue.webp",
+      "sha256": "03ba6749e856e56e63dd99062696875da04b2f7a07984a307dee349c12dd1457",
+      "lifecycle": "active",
+      "mime": "image/webp"
+    }
+  ],
   "audio_files": [
     {
-      "id": "celebration",
       "path": "assets/audio/celebration.wav",
+      "sha256": "669c12a4b2ff4b840cbc4c9be87797491b05f97b647f057f69be1a11f2690ee5",
+      "lifecycle": "active",
+      "id": "celebration",
       "rate": 44100,
       "samples": 23373,
       "seconds": 0.53,
-      "pcm_sha256": "5c9b7368e42baa9a8fad44840279ad502d398d32f1affd490cb34a2399a78048",
-      "sha256": "669c12a4b2ff4b840cbc4c9be87797491b05f97b647f057f69be1a11f2690ee5",
-      "lifecycle": "active"
+      "pcm_sha256": "5c9b7368e42baa9a8fad44840279ad502d398d32f1affd490cb34a2399a78048"
     },
     {
-      "id": "effort_a",
       "path": "assets/audio/effort_a.wav",
+      "sha256": "b2b900b3d4e558a6f1e91ba3340d2d51f86389f945e0ca74b766088fd518e18b",
+      "lifecycle": "active",
+      "id": "effort_a",
       "rate": 44100,
       "samples": 14112,
       "seconds": 0.32,
-      "pcm_sha256": "c0fdb9db7aa8f788df3fdd5fd6d10b66a892782f23dd39ec9b4c736eefb26f5e",
-      "sha256": "b2b900b3d4e558a6f1e91ba3340d2d51f86389f945e0ca74b766088fd518e18b",
-      "lifecycle": "active"
+      "pcm_sha256": "c0fdb9db7aa8f788df3fdd5fd6d10b66a892782f23dd39ec9b4c736eefb26f5e"
     },
     {
-      "id": "effort_b",
       "path": "assets/audio/effort_b.wav",
+      "sha256": "5521110ad5318a40af966f07cba6b5698067be897fce1f59b2877a6b338c499f",
+      "lifecycle": "active",
+      "id": "effort_b",
       "rate": 44100,
       "samples": 10584,
       "seconds": 0.24,
-      "pcm_sha256": "a1a46295a2db5653a95a9b2ad2b0eb7c3660484252699ae9caf7c4863e04e608",
-      "sha256": "5521110ad5318a40af966f07cba6b5698067be897fce1f59b2877a6b338c499f",
-      "lifecycle": "active"
+      "pcm_sha256": "a1a46295a2db5653a95a9b2ad2b0eb7c3660484252699ae9caf7c4863e04e608"
     },
     {
-      "id": "frustration",
       "path": "assets/audio/frustration.wav",
+      "sha256": "f0ba98b2e88add5dca44cc3d9f4b25c0f522649bc374ca5590a5625126f572cd",
+      "lifecycle": "active",
+      "id": "frustration",
       "rate": 44100,
       "samples": 15876,
       "seconds": 0.36,
-      "pcm_sha256": "7f69b4c74260948a56f04b946e860dbd9a58cc3e198d62cde8324d4f21b6ec9c",
-      "sha256": "f0ba98b2e88add5dca44cc3d9f4b25c0f522649bc374ca5590a5625126f572cd",
-      "lifecycle": "active"
+      "pcm_sha256": "7f69b4c74260948a56f04b946e860dbd9a58cc3e198d62cde8324d4f21b6ec9c"
     },
     {
-      "id": "net_touch",
-      "path": "assets/audio/net_touch.wav",
-      "rate": 44100,
-      "samples": 5733,
-      "seconds": 0.13,
-      "pcm_sha256": "886f2f60e8394507f00c2ac9d62fdd8d769d760b675e68af105ffd42dd7d1c23",
-      "sha256": "84a33b4a93ea3e73dec96e8b4d277359e1b3654110b29f21576b840092750d15",
+      "path": "assets/audio/net_touch_01.wav",
+      "sha256": "a2094097158e3cbdee105fa98682cebb3573825e1770e2c9408ffb4e0056cfbb",
       "lifecycle": "active",
-      "provenance": "Original procedural foley prototype, not field recording"
-    },
-    {
-      "id": "paddle_hit",
-      "path": "assets/audio/paddle_hit.wav",
+      "id": "net_touch_01",
       "rate": 44100,
-      "samples": 3749,
-      "seconds": 0.08501133786848072,
-      "pcm_sha256": "63ddf7bb20819d4baa7d141ab59c5092e115c25a2b7aabc3d75b090b923a45c5",
-      "sha256": "4fae441608633a9759d867a1e0c37e8919011728b2becfe12f5e1edfaadac5d1",
-      "lifecycle": "active",
-      "provenance": "Original procedural foley prototype, not field recording"
+      "samples": 7938,
+      "seconds": 0.18,
+      "pcm_sha256": "8c5916dedbe174a4c8845f0393ab96a3ef9c4c93e63ad911551082b553add7cd"
     },
     {
-      "id": "smash_shout",
+      "path": "assets/audio/net_touch_02.wav",
+      "sha256": "4d0242a4d905fee6b7bd68e736bcc627db9c0336ff2721868a844e3a817e68f8",
+      "lifecycle": "active",
+      "id": "net_touch_02",
+      "rate": 44100,
+      "samples": 7938,
+      "seconds": 0.18,
+      "pcm_sha256": "9f23d1b7ad1bf9ca5c77fcda5cc66ad67079b521dcba5c5c3d8cccb3668a953d"
+    },
+    {
+      "path": "assets/audio/net_touch_03.wav",
+      "sha256": "c42bb1069e71eef819f72f6c4f36f3da2a51ed827e0a79a1ad8f003c48c4e3c4",
+      "lifecycle": "active",
+      "id": "net_touch_03",
+      "rate": 44100,
+      "samples": 7938,
+      "seconds": 0.18,
+      "pcm_sha256": "7c9c5af993413b268e9afb00dc81c55e66401444182e19864b71c50561fa1726"
+    },
+    {
+      "path": "assets/audio/paddle_hit_01.wav",
+      "sha256": "e5c4a1ca016bd89c1cb82281fcea9c493903cd89c02b3ebdd0d5306dc3ac1a0e",
+      "lifecycle": "active",
+      "id": "paddle_hit_01",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "cc86bdfe69759ee8328461a7534c5e9dab5f8da9ebe62b38a3b00f5234c84de7"
+    },
+    {
+      "path": "assets/audio/paddle_hit_02.wav",
+      "sha256": "7cfb0bd7f7b957d93dec1af09993eab13631eb31909860948d77374bb70f6905",
+      "lifecycle": "active",
+      "id": "paddle_hit_02",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "d1e10655d53beef34e03a3f92803cf6a5c31fec4ab7a18696d6d50cdc09192a5"
+    },
+    {
+      "path": "assets/audio/paddle_hit_03.wav",
+      "sha256": "1a61e7e6248231a8ad41f4886864f6b0c81bc80170e72160b0b3a46631bf76d8",
+      "lifecycle": "active",
+      "id": "paddle_hit_03",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "1d338c111d981faa3f6a9f232bfa5eb16382a5420bd9b11a500c3fb23cb38c5e"
+    },
+    {
+      "path": "assets/audio/paddle_hit_04.wav",
+      "sha256": "abcd7564248d12bd278ec071f736151a30df3b37faca1a8c076d33a2fb6b5f42",
+      "lifecycle": "active",
+      "id": "paddle_hit_04",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "05bf8c8c691db960e323ab2514427c869e5a1f054b1925c1f82c3e52773e38eb"
+    },
+    {
+      "path": "assets/audio/paddle_hit_05.wav",
+      "sha256": "22b045dd29a5e86751e22c8deca1e11d933f73c3433c9a8882f7ec547762adb4",
+      "lifecycle": "active",
+      "id": "paddle_hit_05",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "bb29772100962fbc37569d1adcad087777488822bb198d875af02da958e5fe9c"
+    },
+    {
+      "path": "assets/audio/paddle_hit_06.wav",
+      "sha256": "6bc27796022749718d0a6a9139230254298d917628f9af4c35b329ce955fa4f7",
+      "lifecycle": "active",
+      "id": "paddle_hit_06",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "7195e7be919c8fc6bed9e7d37e8711c6a09c6de7584f71f9a7c1a132292efa9b"
+    },
+    {
+      "path": "assets/audio/smash_contact_01.wav",
+      "sha256": "e830b30e1a20e83eca2342607ea00de2a8e6233f4b4bffb85875a36b8be9a82c",
+      "lifecycle": "active",
+      "id": "smash_contact_01",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "b84b0f0507f90a31ce166bf91738edbdfec983631014b04a7e7947d572154624"
+    },
+    {
+      "path": "assets/audio/smash_contact_02.wav",
+      "sha256": "f5aeebb13391420105485871cb2512ac7067061896c7c990e95fa8a3b07ac5ce",
+      "lifecycle": "active",
+      "id": "smash_contact_02",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "31e30ee69fee57cd21f855e97f26e1cd269211aa1e6a1c90fbb12472bf178978"
+    },
+    {
+      "path": "assets/audio/smash_contact_03.wav",
+      "sha256": "8033cb7f9e25a6cd419d9c95f8dad71c2fb24ecf3fd31083c8319afeb421fcc7",
+      "lifecycle": "active",
+      "id": "smash_contact_03",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "f92968042f8c18bf04fb9cdae8853fdd3d9f61700fbf092e0b32cf644a478624"
+    },
+    {
+      "path": "assets/audio/smash_contact_04.wav",
+      "sha256": "4d717c5bc06b09166a9754323dea5b752db1f9685343ab52c645813bc5561e0f",
+      "lifecycle": "active",
+      "id": "smash_contact_04",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "4ae003bea33c10efb7fdd1ffda9c3f9d5e6860045d6d842d0f4cfe20eb049088"
+    },
+    {
       "path": "assets/audio/smash_shout.wav",
+      "sha256": "96a3625721314c014eeb6388d01a1661d9fee301310bb27b578ebb2d26d150b9",
+      "lifecycle": "active",
+      "id": "smash_shout",
       "rate": 44100,
       "samples": 21168,
       "seconds": 0.48,
-      "pcm_sha256": "99701a51e061e877d660c1fea31a883969f1bd5f2ca433250cfd0eb069ca865c",
-      "sha256": "96a3625721314c014eeb6388d01a1661d9fee301310bb27b578ebb2d26d150b9",
-      "lifecycle": "active"
+      "pcm_sha256": "99701a51e061e877d660c1fea31a883969f1bd5f2ca433250cfd0eb069ca865c"
     },
     {
-      "id": "table_bounce",
-      "path": "assets/audio/table_bounce.wav",
+      "path": "assets/audio/soft_contact_01.wav",
+      "sha256": "7dee5503af4eadf6e30a6281183b1c08a5bd8875efd5aa7f4ec0f4e85c933f05",
+      "lifecycle": "active",
+      "id": "soft_contact_01",
       "rate": 44100,
-      "samples": 4851,
-      "seconds": 0.11,
-      "pcm_sha256": "a941c6b2bade1464b1a18e6811c1e832a822094631b1dabafa448a68f82151a5",
-      "sha256": "d178cfdb75e298fbdd8e599d1b274098d81fa64df6bffff63b5f494821f63529",
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "345901ed4fe60c0070a393050091754a2276d52c6ac4cface9214c4b3d522ceb"
+    },
+    {
+      "path": "assets/audio/soft_contact_02.wav",
+      "sha256": "6b9ff59d032d4a6a39e4cee17adb78b14b8fc46cee29f6e9e96df34cdda09988",
       "lifecycle": "active",
-      "provenance": "Original procedural foley prototype, not field recording"
+      "id": "soft_contact_02",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "9421ca621169850def500353eec04f4951e3b493e49b0e719b62d2913b7833fe"
+    },
+    {
+      "path": "assets/audio/soft_contact_03.wav",
+      "sha256": "9e8abd25f21eb524f90ffc87b9426b61d37b529421f3c1fe371da2c66d0daa43",
+      "lifecycle": "active",
+      "id": "soft_contact_03",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "f0258def8352a4f2264dd2527abdc4b26102e2030693053d8e494a4672e490bc"
+    },
+    {
+      "path": "assets/audio/soft_contact_04.wav",
+      "sha256": "d004a59aba8cfa4716bb0d81fee7b1679d3b74752667022f5682b63bb7721248",
+      "lifecycle": "active",
+      "id": "soft_contact_04",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "7bfadb7d6e89df8c1769d9c05918d821f677f18850f6408400dae67717c900a7"
+    },
+    {
+      "path": "assets/audio/table_bounce_01.wav",
+      "sha256": "625102dcc32bbdb8bf77ff2a0325190669b4028bd96bceb9f86d8a96e6882ee6",
+      "lifecycle": "active",
+      "id": "table_bounce_01",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "0933537cc364ae9f3aff0a02ea7d16ce36af37eb295042a337f1b06e1d198932"
+    },
+    {
+      "path": "assets/audio/table_bounce_02.wav",
+      "sha256": "bafb802d2401186703a6bf42ab4711e0263abbe1ad19e607f845591eb1983c10",
+      "lifecycle": "active",
+      "id": "table_bounce_02",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "0ea50c88be1ba9658b38e7398caaddf996a50e91f289ef067cb21dee68196a87"
+    },
+    {
+      "path": "assets/audio/table_bounce_03.wav",
+      "sha256": "f30a99524c6a5e0dce2cde737701c0487030bd37ed6e41e2a2df581131f12963",
+      "lifecycle": "active",
+      "id": "table_bounce_03",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "8960504dcafa4205e3a3eade786ec201ae45a65071bd1068c7efe18d217b187a"
+    },
+    {
+      "path": "assets/audio/table_bounce_04.wav",
+      "sha256": "ab5ad0f3843b9e3c943d6cdb1dc7179ed29658ebc4b0bb598d876c620c5ed0e2",
+      "lifecycle": "active",
+      "id": "table_bounce_04",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "4b3367e4acedd087ba18f85bf62bf4a6a046e997f280aa8e843b5ea46486f07c"
+    },
+    {
+      "path": "assets/audio/table_bounce_05.wav",
+      "sha256": "a81a4079574e36f21b3db63cd67ea1ce37c32ac85707ce443a1d483d1335661b",
+      "lifecycle": "active",
+      "id": "table_bounce_05",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "963e73df5c97c5880ae4ec1cf549bfe303baed1b3f85411786a71315eb773b95"
+    },
+    {
+      "path": "assets/audio/table_bounce_06.wav",
+      "sha256": "30e52f8f9a6b4f9dfc215b3ac64a4d9abe570dc15f3621105cee877599464f7f",
+      "lifecycle": "active",
+      "id": "table_bounce_06",
+      "rate": 44100,
+      "samples": 6394,
+      "seconds": 0.14498866213151929,
+      "pcm_sha256": "7c6f32babdf80a9ca604b48cdc060e7b7a183b038d6fd82510dd8a0c42faeb36"
     }
-  ],
-  "media": [
-    {
-      "source_role": "characters/umpire/gesture",
-      "path": "assets/characters/umpire/gesture.webp",
-      "mime": "image/webp",
-      "bytes": 51728,
-      "sha256": "53f7c04bb3aa83908d6baec46c01bd6dd377c49f23df6eccb9ba5bacb5c19ea0",
-      "width": 473,
-      "height": 541,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/legacy-body",
-      "path": "assets/characters/haru/fallback-body.webp",
-      "mime": "image/webp",
-      "bytes": 46750,
-      "sha256": "1260dc207d47206ed5a0aedc75025b1e83313ff9f8d23424379df4e179f44988",
-      "width": 485,
-      "height": 575,
-      "lifecycle": "fallback"
-    },
-    {
-      "source_role": "characters/haru/legacy-portrait",
-      "path": "assets/characters/haru/hud-portrait.webp",
-      "mime": "image/webp",
-      "bytes": 21612,
-      "sha256": "875f0dc5be29722aefbfd008a4305b728d81d93011170c89ad88e743bb7d00c7",
-      "width": 280,
-      "height": 255,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/legacy-pose-01",
-      "path": "assets/characters/haru/thumb-forehand.webp",
-      "mime": "image/webp",
-      "bytes": 9506,
-      "sha256": "3ef446aeec4b7c21e174b41abd08271215ca2aa3518187e75fb3947dd02e7cd0",
-      "width": 176,
-      "height": 141,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/legacy-pose-02",
-      "path": "assets/characters/haru/thumb-backhand.webp",
-      "mime": "image/webp",
-      "bytes": 9162,
-      "sha256": "b3625900c7911e2f1a7b219adf98798935fa9c692d56c70811fa057970e0df5c",
-      "width": 176,
-      "height": 141,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/legacy-pose-03",
-      "path": "assets/characters/haru/thumb-push.webp",
-      "mime": "image/webp",
-      "bytes": 8778,
-      "sha256": "546bc1c1ecde04d8c1625389ab2d234f4f6edd4ce18e8a2a0a770154431da85a",
-      "width": 176,
-      "height": 141,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/legacy-pose-04",
-      "path": "assets/characters/haru/thumb-smash.webp",
-      "mime": "image/webp",
-      "bytes": 8686,
-      "sha256": "dc9386c3e3e65c15ec72f945c6889392efbcda804fb9f60c7fa1317108fbe11e",
-      "width": 176,
-      "height": 141,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/legacy-pose-05",
-      "path": "assets/characters/haru/thumb-block.webp",
-      "mime": "image/webp",
-      "bytes": 8678,
-      "sha256": "46c23afea4a2bee816521c1890de15c1b17a4ef4ceaf661c5e42f03c5baf898a",
-      "width": 176,
-      "height": 141,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/legacy-pose-06",
-      "path": "assets/characters/haru/thumb-serve-backspin.webp",
-      "mime": "image/webp",
-      "bytes": 9500,
-      "sha256": "d29f60ebb84cde5bef026dfea26678b3e2b61c729fd91d4c341c11e055c4ce08",
-      "width": 176,
-      "height": 141,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/legacy-pose-07",
-      "path": "assets/characters/haru/thumb-serve-topspin.webp",
-      "mime": "image/webp",
-      "bytes": 9256,
-      "sha256": "550df58e0b38b2f7937a5c72aed42ae59051dd4aca1f09c5f96c1a45ab640511",
-      "width": 176,
-      "height": 141,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/legacy-pose-08",
-      "path": "assets/characters/haru/thumb-serve-fast.webp",
-      "mime": "image/webp",
-      "bytes": 9470,
-      "sha256": "42eba3c0802325d233221232fa453dd13d2266b6f2b1463ca4a3a467bff83140",
-      "width": 176,
-      "height": 141,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/legacy-pose-09",
-      "path": "assets/characters/haru/thumb-serve-short.webp",
-      "mime": "image/webp",
-      "bytes": 9542,
-      "sha256": "d5f4f5146ba1b1e8de2e6804bac64f2ed613e3910c4755620468b5fcf3f831fc",
-      "width": 176,
-      "height": 141,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/rear-pose-01",
-      "path": "assets/characters/haru/rear-pose-01.webp",
-      "mime": "image/webp",
-      "bytes": 58204,
-      "sha256": "e80ceee4781c7e068537da41697c21957ab485c8ee3eb408f46f8082d2d5812a",
-      "width": 480,
-      "height": 512,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/rear-pose-02",
-      "path": "assets/characters/haru/rear-pose-02.webp",
-      "mime": "image/webp",
-      "bytes": 67534,
-      "sha256": "b79380525179dee2827591ba370f46af70923eb6505080a9b9e144e4a3f89a84",
-      "width": 480,
-      "height": 512,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/rear-pose-03",
-      "path": "assets/characters/haru/rear-pose-03.webp",
-      "mime": "image/webp",
-      "bytes": 69528,
-      "sha256": "031f2c7b48fa869a59cf879a77d642e9f2012d8cea4c12770baab265519c5de6",
-      "width": 576,
-      "height": 512,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/rear-pose-04",
-      "path": "assets/characters/haru/rear-pose-04.webp",
-      "mime": "image/webp",
-      "bytes": 61026,
-      "sha256": "eee15657341bc70cd7ae0b3923be7bc6750cc698ba1b0ab7137cad0d73cfbfc7",
-      "width": 480,
-      "height": 512,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/rear-pose-05",
-      "path": "assets/characters/haru/rear-pose-05.webp",
-      "mime": "image/webp",
-      "bytes": 60300,
-      "sha256": "5112c4f60ed912ad28d5e5bcae0d0f1edf22acd41673d1dc44eb649c5cc6767d",
-      "width": 440,
-      "height": 512,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/haru/rear-pose-06",
-      "path": "assets/characters/haru/rear-pose-06.webp",
-      "mime": "image/webp",
-      "bytes": 69664,
-      "sha256": "0a68dc594e569e5f5d16a58b9b73adf5b0a4975c5ce83494d301ed7b078c8653",
-      "width": 616,
-      "height": 512,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "stages/community",
-      "path": "assets/stages/community.webp",
-      "mime": "image/webp",
-      "bytes": 178296,
-      "sha256": "dcd639aff627a54debd8db2c6c52f95e97ace36a3d504c4727021970041afa45",
-      "width": 950,
-      "height": 1187,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "stages/second-venue",
-      "path": "assets/stages/second-venue.webp",
-      "mime": "image/webp",
-      "bytes": 178552,
-      "sha256": "03ba6749e856e56e63dd99062696875da04b2f7a07984a307dee349c12dd1457",
-      "width": 1000,
-      "height": 1250,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/team/victory",
-      "path": "assets/cutins/team/victory.webp",
-      "mime": "image/webp",
-      "bytes": 171302,
-      "sha256": "026158a5f232db89a1bd322547fc88c0702cd74e93997b30e1c11c989f6ab55f",
-      "width": 965,
-      "height": 541,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/team/defeat",
-      "path": "assets/cutins/team/defeat.webp",
-      "mime": "image/webp",
-      "bytes": 140960,
-      "sha256": "02a298f9a455186dab64039306defe80af86a257ece5469196b3dac1c2cb9617",
-      "width": 965,
-      "height": 539,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/nagi/portrait-01",
-      "path": "assets/characters/nagi/portrait-01.webp",
-      "mime": "image/webp",
-      "bytes": 16430,
-      "sha256": "222ccc3d97e49caf67f5dbfb31001ca25045d205484e8114797cf60ea69ce171",
-      "width": 228,
-      "height": 256,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/nagi/portrait-02",
-      "path": "assets/characters/nagi/portrait-02.webp",
-      "mime": "image/webp",
-      "bytes": 16302,
-      "sha256": "485557f6325ca115f6d95958813ea3aca3d59def00479d6101983a9ddf126cae",
-      "width": 228,
-      "height": 256,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/nagi/portrait-03",
-      "path": "assets/characters/nagi/portrait-03.webp",
-      "mime": "image/webp",
-      "bytes": 17202,
-      "sha256": "d46593bbd87bd2db26fea533c478d17fb14c8c2319facb97ab34b91308821971",
-      "width": 228,
-      "height": 256,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/nagi/portrait-04",
-      "path": "assets/characters/nagi/portrait-04.webp",
-      "mime": "image/webp",
-      "bytes": 16854,
-      "sha256": "f25dcb5f71d30942761a88604bffee08bbb46724e2e5c2b67af5ff710177d28b",
-      "width": 228,
-      "height": 256,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/nagi/portrait-05",
-      "path": "assets/characters/nagi/portrait-05.webp",
-      "mime": "image/webp",
-      "bytes": 16212,
-      "sha256": "aba4c52237b45db205ae6af1a60ff3013912d43d2d1102e5aa0f02a3edaf76fb",
-      "width": 228,
-      "height": 256,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/nagi/portrait-06",
-      "path": "assets/characters/nagi/portrait-06.webp",
-      "mime": "image/webp",
-      "bytes": 16612,
-      "sha256": "852618ad997eae79d410d74935c4ccb3df63a816f53817bfcc3bf36fa12a02c5",
-      "width": 228,
-      "height": 256,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/legacy-storyboard-01",
-      "path": "assets/cutins/haru/focus.jpg",
-      "mime": "image/jpeg",
-      "bytes": 148863,
-      "sha256": "16c71f221075bf3df385b299b7dc3ccb737d61f36576fc556a4986f5d4caa14b",
-      "width": 833,
-      "height": 467,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/lena/pose-01",
-      "path": "assets/characters/lena/pose-01.webp",
-      "mime": "image/webp",
-      "bytes": 63818,
-      "sha256": "3ca96f7c1cfa1e4597d96549317e62d37d1ad9db11c021ef3a7b0b647e15410e",
-      "width": 512,
-      "height": 512,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/lena/pose-02",
-      "path": "assets/characters/lena/pose-02.webp",
-      "mime": "image/webp",
-      "bytes": 72066,
-      "sha256": "20266547129278b5cf06d5f5a3b1e9c960d49e242de0639157e32f2482121010",
-      "width": 512,
-      "height": 512,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/lena/pose-03",
-      "path": "assets/characters/lena/pose-03.webp",
-      "mime": "image/webp",
-      "bytes": 77546,
-      "sha256": "cc2e3dd8d8776b78a4b1c25b4601662e5c83a06316bec61fc44516537c2fe166",
-      "width": 512,
-      "height": 512,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "characters/lena/pose-04",
-      "path": "assets/characters/lena/pose-04.webp",
-      "mime": "image/webp",
-      "bytes": 68896,
-      "sha256": "884052cb5d8f78fb7a1cbb36b6c5eb3594082068e577e0807d18af3ac7a8c4e0",
-      "width": 512,
-      "height": 512,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/nagi/narrative-01",
-      "path": "assets/cutins/nagi/narrative-01.webp",
-      "mime": "image/webp",
-      "bytes": 65296,
-      "sha256": "40ed4fb7506f69322ea8550640d0d5146126eba553f951904ce54f43ef1a783a",
-      "width": 407,
-      "height": 596,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/nagi/narrative-02",
-      "path": "assets/cutins/nagi/narrative-02.webp",
-      "mime": "image/webp",
-      "bytes": 64962,
-      "sha256": "7517e1f5a22065d7f319604a933a26e59becdeff35db3b31ceed95c45cd87211",
-      "width": 408,
-      "height": 596,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/nagi/narrative-03",
-      "path": "assets/cutins/nagi/narrative-03.webp",
-      "mime": "image/webp",
-      "bytes": 66260,
-      "sha256": "d7d0c70b55204283f918cd6961cd0cd4e9072afa363ad6e5dea9f3d722f8f4d7",
-      "width": 404,
-      "height": 596,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/nagi/narrative-04",
-      "path": "assets/cutins/nagi/narrative-04.webp",
-      "mime": "image/webp",
-      "bytes": 65426,
-      "sha256": "d6ef95b20588d54452e126bfb5fa707fa2d57979aa919c2eb6f66b6d6679a1f6",
-      "width": 407,
-      "height": 597,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/nagi/narrative-05",
-      "path": "assets/cutins/nagi/narrative-05.webp",
-      "mime": "image/webp",
-      "bytes": 65520,
-      "sha256": "5be4d1fa73a3933f2236934078ce46e249515bff1fb18ea3f8539e9bc145f59e",
-      "width": 408,
-      "height": 597,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/nagi/narrative-06",
-      "path": "assets/cutins/nagi/narrative-06.webp",
-      "mime": "image/webp",
-      "bytes": 64834,
-      "sha256": "2431da10115fe9f1b2a9c2ecf422d617931b4c871648d8fe5fe4d4afbe63ec2f",
-      "width": 404,
-      "height": 597,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/P01-A",
-      "path": "assets/cutins/haru/P01-A.jpg",
-      "mime": "image/jpeg",
-      "bytes": 319466,
-      "sha256": "84c31875afc5edfdcfecf49343eb87386ee93e6b29e4e4cbe0f027f6ef9130ce",
-      "width": 1672,
-      "height": 941,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/P01-B",
-      "path": "assets/cutins/haru/P01-B.jpg",
-      "mime": "image/jpeg",
-      "bytes": 301554,
-      "sha256": "4915c9ea8818ed5435753723cdbea49d235d00030369663eb25375f2ed840866",
-      "width": 1672,
-      "height": 941,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/P02-A",
-      "path": "assets/cutins/haru/P02-A.jpg",
-      "mime": "image/jpeg",
-      "bytes": 378688,
-      "sha256": "aed84c8b0ca0b99577e71f27961c997599aa821ff50032e3ba9e3ca0e76215a1",
-      "width": 1672,
-      "height": 941,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/P02-B",
-      "path": "assets/cutins/haru/P02-B.jpg",
-      "mime": "image/jpeg",
-      "bytes": 361614,
-      "sha256": "8d4258aed832ebccdb139754e629b078f3aa245bbb840b57ba21445e8672bafa",
-      "width": 1672,
-      "height": 941,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/P03-A",
-      "path": "assets/cutins/haru/P03-A.jpg",
-      "mime": "image/jpeg",
-      "bytes": 310461,
-      "sha256": "1c48b9c250772c6f83a5c65507d0c581a64f37765b422a529f9a4745f58c284a",
-      "width": 1672,
-      "height": 941,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/P03-B",
-      "path": "assets/cutins/haru/P03-B.jpg",
-      "mime": "image/jpeg",
-      "bytes": 283664,
-      "sha256": "99e2c340416da918140da5f2b1033172e20504a24d55ecaf39dda3b429e4a8fd",
-      "width": 1672,
-      "height": 941,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/P04-A",
-      "path": "assets/cutins/haru/P04-A.jpg",
-      "mime": "image/jpeg",
-      "bytes": 336764,
-      "sha256": "b0c45965baf0a4a41056cf1f210b7b748ec6ff6ef9a0ece3b1f697664be9d46d",
-      "width": 1672,
-      "height": 941,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/P05-A",
-      "path": "assets/cutins/haru/P05-A.jpg",
-      "mime": "image/jpeg",
-      "bytes": 350665,
-      "sha256": "f0d5f04b46827f0619093bfc0b0be32f8d9b924da7e126156d8a7bb9fc9ad9b0",
-      "width": 1672,
-      "height": 941,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/P05-B",
-      "path": "assets/cutins/haru/P05-B.jpg",
-      "mime": "image/jpeg",
-      "bytes": 384491,
-      "sha256": "878ae8fc1db1723215563f94eb254f1548536c08fcba000210f78ac914d2ae38",
-      "width": 1672,
-      "height": 941,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/P06-A",
-      "path": "assets/cutins/haru/P06-A.jpg",
-      "mime": "image/jpeg",
-      "bytes": 310530,
-      "sha256": "865896b91fd91d49e0f67149a06dc41590cce0534a069ddff796c912f2309fa4",
-      "width": 1672,
-      "height": 941,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/P06-B",
-      "path": "assets/cutins/haru/P06-B.jpg",
-      "mime": "image/jpeg",
-      "bytes": 326969,
-      "sha256": "2468b52bdec9bced493d5eeb2486cc6c548b6dd90988934ad583202895cc33f2",
-      "width": 1672,
-      "height": 941,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "cutins/haru/R01-A",
-      "path": "assets/cutins/haru/R01-A.jpg",
-      "mime": "image/jpeg",
-      "bytes": 394614,
-      "sha256": "7affb342a7b84209e3b03e22225e34fd277957786cd7528cfbea8caf50d00b80",
-      "width": 1672,
-      "height": 941,
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "campaign/bald-attack",
-      "path": "assets/campaign/bald-attack.webp",
-      "mime": "image/webp",
-      "bytes": 39402,
-      "sha256": "21677bdf7b36470ab1ae09ffe1bca9f675fecfbcca545f8b9d747eaccf391d28",
-      "lifecycle": "active",
-      "width": 398,
-      "height": 400
-    },
-    {
-      "source_role": "campaign/bald-defence",
-      "path": "assets/campaign/bald-defence.webp",
-      "mime": "image/webp",
-      "bytes": 33882,
-      "sha256": "bc4f5f1344cad8fde1b657122dd9a17c0b0a623ec465c20799ce17120be3836d",
-      "lifecycle": "active",
-      "width": 388,
-      "height": 400
-    },
-    {
-      "source_role": "campaign/bald-head",
-      "path": "assets/campaign/bald-head.webp",
-      "mime": "image/webp",
-      "bytes": 14380,
-      "sha256": "e72f298724f635a6500e091fec8360d751167b12835e4916a1128cf0996fd2ff",
-      "lifecycle": "active",
-      "width": 400,
-      "height": 206
-    },
-    {
-      "source_role": "campaign/bald-idle",
-      "path": "assets/campaign/bald-idle.webp",
-      "mime": "image/webp",
-      "bytes": 33164,
-      "sha256": "4bf6e488bda712782b3e8b4f4fb1d96ba7019e74decb8674af430b27b01d60f2",
-      "lifecycle": "active",
-      "width": 400,
-      "height": 398
-    },
-    {
-      "source_role": "campaign/bald-ready",
-      "path": "assets/campaign/bald-ready.webp",
-      "mime": "image/webp",
-      "bytes": 32762,
-      "sha256": "3fb9b305c43cd89dec598575e50e1833ec2aa9dd50d5054dea5e26e5114beea6",
-      "lifecycle": "active",
-      "width": 400,
-      "height": 394
-    },
-    {
-      "source_role": "campaign/buzz-attack",
-      "path": "assets/campaign/buzz-attack.webp",
-      "mime": "image/webp",
-      "bytes": 37502,
-      "sha256": "20cc4ae85a6609a50a6ae44462c46472e220474be6d42d0f87bb82b362051985",
-      "lifecycle": "active",
-      "width": 390,
-      "height": 400
-    },
-    {
-      "source_role": "campaign/buzz-defence",
-      "path": "assets/campaign/buzz-defence.webp",
-      "mime": "image/webp",
-      "bytes": 34298,
-      "sha256": "980fb3f47672126cf43919dd3c81a65e2b9dfa9dd595d9ea9bfb0fdd49b57b98",
-      "lifecycle": "active",
-      "width": 309,
-      "height": 400
-    },
-    {
-      "source_role": "campaign/buzz-head",
-      "path": "assets/campaign/buzz-head.webp",
-      "mime": "image/webp",
-      "bytes": 16408,
-      "sha256": "a9eadedd9e46d4491724afe805375826246faa1f4979949a53815d9911451433",
-      "lifecycle": "active",
-      "width": 259,
-      "height": 254
-    },
-    {
-      "source_role": "campaign/buzz-idle",
-      "path": "assets/campaign/buzz-idle.webp",
-      "mime": "image/webp",
-      "bytes": 30238,
-      "sha256": "2b17f1740ad7bdc12782ab2de9bac81a066e99ec5895f29592bc6a87115e92b3",
-      "lifecycle": "active",
-      "width": 212,
-      "height": 400
-    },
-    {
-      "source_role": "campaign/buzz-ready",
-      "path": "assets/campaign/buzz-ready.webp",
-      "mime": "image/webp",
-      "bytes": 32636,
-      "sha256": "c97daf3804a993c357b9c1cce8922d7e4e93484e5142e24c733ee1aa8637f4f4",
-      "lifecycle": "active",
-      "width": 318,
-      "height": 400
-    },
-    {
-      "source_role": "campaign/haru-idle",
-      "path": "assets/campaign/haru-idle.webp",
-      "mime": "image/webp",
-      "bytes": 37770,
-      "sha256": "fc0f8aef9fd89f71a007746df799e62fec17ff6cf5bfaaeabc2ab7e60a3f8e5b",
-      "lifecycle": "active",
-      "width": 200,
-      "height": 400
-    },
-    {
-      "source_role": "campaign/mika-idle",
-      "path": "assets/campaign/mika-idle.webp",
-      "mime": "image/webp",
-      "bytes": 41402,
-      "sha256": "a6a0833c25271b7c41bc228d0fa707bc69c9ab6be4080fbbb7a3159bbe817fea",
-      "lifecycle": "active",
-      "width": 235,
-      "height": 400
-    },
-    {
-      "source_role": "campaign/nagi-idle",
-      "path": "assets/campaign/nagi-idle.webp",
-      "mime": "image/webp",
-      "bytes": 36802,
-      "sha256": "e13444b00b5eb14a1907ec2d51d66ce4a2d0277d44579e0b0a9ad039ff11ae8d",
-      "lifecycle": "active",
-      "width": 214,
-      "height": 400
-    },
-    {
-      "source_role": "campaign/ponytail-attack",
-      "path": "assets/campaign/ponytail-attack.webp",
-      "mime": "image/webp",
-      "bytes": 55712,
-      "sha256": "03222c141b84795f31cd8e7bc60af5a56f08c4f12e0433bdbcfd06defe58c376",
-      "lifecycle": "active",
-      "width": 393,
-      "height": 400
-    },
-    {
-      "source_role": "campaign/ponytail-defence",
-      "path": "assets/campaign/ponytail-defence.webp",
-      "mime": "image/webp",
-      "bytes": 45262,
-      "sha256": "1b298c29a4df49f6f00c05f1b9946d50def7f7814459997e8e3c5ac32941db3e",
-      "lifecycle": "active",
-      "width": 377,
-      "height": 400
-    },
-    {
-      "source_role": "campaign/ponytail-head",
-      "path": "assets/campaign/ponytail-head.webp",
-      "mime": "image/webp",
-      "bytes": 28060,
-      "sha256": "7f8b23e293393e6bd7d4c339b776769b4913fa944e359ba7a7cfb3d55340b6a7",
-      "lifecycle": "active",
-      "width": 400,
-      "height": 215
-    },
-    {
-      "source_role": "campaign/ponytail-idle",
-      "path": "assets/campaign/ponytail-idle.webp",
-      "mime": "image/webp",
-      "bytes": 45372,
-      "sha256": "b878fe02b2babfbe6f1ef88fc14dbc27967814b2a9352daeae3164da0caea96a",
-      "lifecycle": "active",
-      "width": 386,
-      "height": 400
-    },
-    {
-      "source_role": "campaign/ponytail-ready",
-      "path": "assets/campaign/ponytail-ready.webp",
-      "mime": "image/webp",
-      "bytes": 45570,
-      "sha256": "c616e4e35521365d7a47452c72663a8a9c4eec28b74d356d7f90abe8d3cedeb1",
-      "lifecycle": "active",
-      "width": 400,
-      "height": 394
-    },
-    {
-      "source_role": "campaign/ssp02",
-      "path": "assets/campaign/ssp02.svg",
-      "mime": "image/svg+xml",
-      "bytes": 6243,
-      "sha256": "d8ebd7eebb30994032f450397f9527fe7bf5f2e292922e7bd06c785ae6016aa4",
-      "lifecycle": "active"
-    },
-    {
-      "source_role": "campaign/ssp03",
-      "path": "assets/campaign/ssp03.svg",
-      "mime": "image/svg+xml",
-      "bytes": 2506,
-      "sha256": "6e13c1560a2f1152746f314ae97136968d2a5b136a6cea9ee07e10c7b3640109",
-      "lifecycle": "active"
-    },
-    {
-      "path": "assets/story/ssp01-practice.webp",
-      "mime": "image/webp",
-      "sha256": "16085e7e02f691566e195c18991764b8f9a5c54d91034dde3fb2e254edbc2f15",
-      "lifecycle": "active"
-    },
-    {
-      "path": "assets/story/uncle-portrait.webp",
-      "mime": "image/webp",
-      "sha256": "89c766a8394098eee0cc61558d8f09e35baccfdbd36031f468a87b8bc0ffcb5f",
-      "lifecycle": "active"
-    },
-    {
-      "path": "assets/story/ssp01-radio.webp",
-      "mime": "image/webp",
-      "sha256": "d1f4494f2b4585888bcba0ad3ecea98757f5bb850f82539ba6b7c0fa469a9b0d",
-      "lifecycle": "active"
-    },
-    {
-      "path": "assets/story/ssp01-stall.webp",
-      "mime": "image/webp",
-      "sha256": "2064cc20faf5a1ee5e42418f5e5d26b588b751fed46d15e731fa5eadde40a26b",
-      "lifecycle": "active"
-    },
-    {
-      "path": "assets/story/ssp01-street.webp",
-      "mime": "image/webp",
-      "sha256": "d023876055e45acd5718f9407adec623999b64d8f9c2b37a7279ca597b71a713",
-      "lifecycle": "active"
-    }
-  ],
-  "known_missing_haru_cutins": [
-    "P04-B",
-    "E01-A",
-    "E01-B",
-    "E02-B",
-    "R01-B",
-    "R02-A",
-    "R02-B"
-  ],
-  "note": "Only current runtime image references and eight audio samples. All retained media bytes unchanged. Deprecated and inactive candidates archived outside deployment.",
-  "archived_candidate_cutins": [
-    "E02-A"
-  ],
-  "revision": "063r1"
+  ]
 }
