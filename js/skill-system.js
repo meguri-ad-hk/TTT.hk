@@ -1,5 +1,5 @@
-import { runtime } from './state.js?v=063';
-import { actualStyle, baseForecast, moves, replyOptions, outgoingBall, nextScene } from './battle-rules.js?v=063';
+import { runtime } from './state.js?v=063r1';
+import { actualStyle, baseForecast, moves, replyOptions, outgoingBall, nextScene } from './battle-rules.js?v=063r1';
 // TTT 0.63 — explicit ES module.
 export const US52={fast:{ids:[1,3],power:1.6,accuracy:16,win:.20},loop:{ids:[0],power:1.65,accuracy:16,win:.22},chop:{ids:[2,4,9,10],power:1.35,accuracy:25,win:.08},all:{ids:[0,1,2,3,4,9,10],power:1.4,accuracy:12,win:.12}};
 export const eligible52=(i,enemy=false)=>US52[actualStyle(enemy)].ids.includes(i);

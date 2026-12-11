@@ -1,0 +1,29 @@
+{
+  "mode": "Chromium virtual time; deterministic seeded RNG; actual skill clicks and normal match mode",
+  "errors": [],
+  "championship": "championship",
+  "custom_serve": {
+    "choice": {
+      "i": 5,
+      "tech": "reverse",
+      "spin": "上旋",
+      "mod": "strong",
+      "foot": "fast",
+      "place": 0
+    },
+    "metrics": "PWR\n86\n+45\nACC\n70%\n-17\nWIN\n9%\n+5\nSTA\n1.01\n+0.46\nREC\n26\n+15",
+    "completed": true
+  },
+  "normal_match": {
+    "p": 3,
+    "o": 5,
+    "target": 5,
+    "points": 8,
+    "attempts": 9,
+    "over": true,
+    "judges": 8,
+    "result": "比賽結算",
+    "decisions": 9
+  },
+  "duplicate_final_point": true
+}

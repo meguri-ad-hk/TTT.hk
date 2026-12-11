@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.1",
+  "approval": "draft",
+  "stageId": "district-stage",
+  "chapterLabel": "CHAPTER XX",
+  "location": "地區名稱",
+  "title": "故事名稱",
+  "entry": "arrival",
+  "fallbackBackground": "env.district.street.wide.v01",
+  "scenes": [
+    {
+      "id": "arrival",
+      "type": "dialogue",
+      "background": "env.district.street.wide.v01",
+      "shot": "wide",
+      "lines": [
+        {
+          "speaker": "Haru",
+          "characterAsset": "char.haru.story.v01",
+          "emotion": "curious",
+          "text": "[角色對白：具體行動及動機]"
+        }
+      ],
+      "next": "battle"
+    },
+    {
+      "id": "battle",
+      "type": "battle",
+      "stageId": "district-stage",
+      "target": 5,
+      "opponentStyle": "fast",
+      "onWin": "win",
+      "onLose": "lose"
+    },
+    {
+      "id": "win",
+      "type": "dialogue",
+      "background": "env.district.street.wide.v01",
+      "shot": "reaction",
+      "lines": [
+        {
+          "speaker": "Haru",
+          "characterAsset": "char.haru.story.v01",
+          "emotion": "smile",
+          "text": "[戰後改變]"
+        }
+      ],
+      "next": "discovery"
+    },
+    {
+      "id": "lose",
+      "type": "choice",
+      "options": [
+        {
+          "label": "再戰",
+          "next": "battle"
+        },
+        {
+          "label": "返回地區",
+          "next": "exit"
+        }
+      ]
+    },
+    {
+      "id": "discovery",
+      "type": "discovery",
+      "asset": "prop.district.discovery.v01",
+      "title": "[地區收藏]",
+      "fact": "[可核實文化資料]",
+      "source": "[官方來源]",
+      "discoveryNumber": "XXX",
+      "next": "exit"
+    },
+    {
+      "id": "exit",
+      "type": "exit",
+      "destination": "map"
+    }
+  ]
+}

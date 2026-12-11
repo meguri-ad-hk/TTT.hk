@@ -1,10 +1,10 @@
-import { $, frame43, hideNagi39, judge49, layer43, nc46, words43 } from './dom.js?v=063';
-import { battleCharacters, cinematicArt } from './character.js?v=063';
-import { runtime } from './state.js?v=063';
-import { UMPIRE_ART, NAGI_NARRATIVES } from './assets.js?v=063';
-import { alternate50, cutPlan48, plan50 } from './cutin-assets.js?v=063';
-import { impact40, playSfx51, stopVoice51 } from './audio-engine.js?v=063';
-import { US_NAMES53, usName53 } from './skill-system.js?v=063';
+import { $, frame43, hideNagi39, judge49, layer43, nc46, words43 } from './dom.js?v=063r1';
+import { battleCharacters, cinematicArt } from './character.js?v=063r1';
+import { runtime } from './state.js?v=063r1';
+import { UMPIRE_ART, NAGI_NARRATIVES } from './assets.js?v=063r1';
+import { alternate50, cutPlan48, plan50 } from './cutin-assets.js?v=063r1';
+import { impact40, playSfx51, stopVoice51 } from './audio-engine.js?v=063r1';
+import { US_NAMES53, usName53 } from './skill-system.js?v=063r1';
 // TTT 0.63 — explicit ES module.
 export function ultimatePlan53(i,us){
  const c=cinematicArt(us.enemy), focus=c.focus||battleCharacters[us.enemy?'opponent':'player'].portrait;

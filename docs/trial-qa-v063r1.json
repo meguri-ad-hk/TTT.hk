@@ -1,0 +1,22 @@
+{
+  "mode": "Chromium mobile 390x844; import map, mock storage; forced score boundaries",
+  "checks": [
+    "only first stage open",
+    "story opened",
+    "next dialogue",
+    "previous dialogue",
+    "history",
+    "story to battle",
+    "actual skill processed",
+    "loss recorded no clear",
+    "loss story",
+    "retry choice",
+    "retry reset",
+    "win stored",
+    "win story",
+    "discovery card",
+    "back to map, discovery saved",
+    "survey saves"
+  ],
+  "errors": []
+}

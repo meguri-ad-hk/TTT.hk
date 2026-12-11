@@ -1,4 +1,4 @@
-import { $ } from './dom.js?v=063';
+import { $ } from './dom.js?v=063r1';
 export const scenarios={emergency:["極限救球","DESPERATE SAVE","#ff5059"],serve:['發球','SERVICE','#9dadbf'],receive:['接發球','RECEIVE','#9dadbf'],chance:['機會球','CHANCE BALL','#ffd04f'],pressure:['被壓制','UNDER PRESSURE','#ff5059'],short:['下旋短球','SHORT BACKSPIN','#9dadbf'],counter:['反擊機會','COUNTER CHANCE','#ffd04f'],normal:['相持','RALLY','#9dadbf']};
 export function getTargetScore(){return Math.max(5,parseInt($('formatSelect')?.value||'5',10)||5)}
 export const pick=a=>a[Math.floor(Math.random()*a.length)];

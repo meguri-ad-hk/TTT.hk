@@ -1,0 +1,159 @@
+{
+  "modules": 27,
+  "dependency_graph": {
+    "campaign-data.js": [],
+    "assets.js": [],
+    "audio-bank.js": [],
+    "showcase.js": [
+      "cinematic.js",
+      "dom.js",
+      "event-director.js",
+      "game-config.js",
+      "narrative.js",
+      "state.js",
+      "ui.js"
+    ],
+    "campaign.js": [
+      "audio-engine.js",
+      "campaign-data.js",
+      "character.js",
+      "dom.js",
+      "event-director.js",
+      "lifecycle.js",
+      "narrative.js",
+      "state.js",
+      "story-data.js",
+      "story-player.js",
+      "ui.js",
+      "venue.js"
+    ],
+    "arena.js": [
+      "character.js",
+      "dom.js",
+      "lifecycle.js",
+      "state.js",
+      "venue.js"
+    ],
+    "bootstrap.js": [
+      "audio-bank.js",
+      "game.js"
+    ],
+    "story-characters.js": [],
+    "dom.js": [],
+    "narrative.js": [
+      "assets.js",
+      "audio-engine.js",
+      "character.js",
+      "cinematic.js",
+      "commands.js",
+      "dom.js",
+      "game-config.js",
+      "state.js"
+    ],
+    "audio-engine.js": [
+      "audio-bank.js",
+      "dom.js",
+      "state.js"
+    ],
+    "state.js": [],
+    "lifecycle.js": [
+      "dom.js",
+      "state.js"
+    ],
+    "venue.js": [
+      "dom.js"
+    ],
+    "story-player.js": [
+      "story-characters.js",
+      "story-data.js"
+    ],
+    "game.js": [
+      "arena.js",
+      "assets.js",
+      "audio-engine.js",
+      "character.js",
+      "cinematic.js",
+      "commands.js",
+      "cutin-assets.js",
+      "dom.js",
+      "event-director.js",
+      "game-config.js",
+      "lifecycle.js",
+      "narrative.js",
+      "showcase.js",
+      "skill-system.js",
+      "state.js",
+      "ui.js",
+      "venue.js"
+    ],
+    "skill-system.js": [
+      "battle-rules.js",
+      "state.js"
+    ],
+    "campaign-bootstrap.js": [
+      "audio-bank.js",
+      "campaign.js",
+      "game.js"
+    ],
+    "game-config.js": [
+      "dom.js"
+    ],
+    "commands.js": [],
+    "story-data.js": [],
+    "cutin-assets.js": [
+      "character.js",
+      "dom.js",
+      "state.js"
+    ],
+    "cinematic.js": [
+      "assets.js",
+      "audio-engine.js",
+      "character.js",
+      "cutin-assets.js",
+      "dom.js",
+      "skill-system.js",
+      "state.js"
+    ],
+    "battle-rules.js": [
+      "dom.js",
+      "game-config.js",
+      "state.js"
+    ],
+    "ui.js": [
+      "audio-engine.js",
+      "battle-rules.js",
+      "character.js",
+      "commands.js",
+      "dom.js",
+      "game-config.js",
+      "skill-system.js",
+      "state.js"
+    ],
+    "character.js": [
+      "assets.js"
+    ],
+    "event-director.js": [
+      "arena.js",
+      "audio-engine.js",
+      "battle-rules.js",
+      "character.js",
+      "cinematic.js",
+      "cutin-assets.js",
+      "dom.js",
+      "game-config.js",
+      "lifecycle.js",
+      "narrative.js",
+      "skill-system.js",
+      "state.js",
+      "ui.js"
+    ]
+  },
+  "cycles": 0,
+  "media_hashes_verified": 84,
+  "http_files_verified": 148,
+  "nested_root_index": true,
+  "unique_dom_ids": 114,
+  "node_syntax": "pass",
+  "orphan_assets": 0,
+  "asset_reference_count": 84
+}

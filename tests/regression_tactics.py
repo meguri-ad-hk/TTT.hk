@@ -21,7 +21,7 @@ with sync_playwright() as p:
    assert x['viewport']==x['document'],x
    assert 'PWR' in x['metrics'] and '兩板' in x['forecast'],x
    if w>=375:assert x['panel'][1]<=x['panel'][0]+1 and x['execute']<=h+1,x
-   if w==390:page.screenshot(path=f'/mnt/data/TTT_v063_{kind}_QA.png')
+   if w==390:page.screenshot(path=f'/mnt/data/TTT_v063r1_lab_{kind}_QA.png')
  assert not report['errors'],report
  b.close()
 Path('qa63_tactics.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False),flush=True)

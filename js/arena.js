@@ -1,8 +1,8 @@
-import { runtime } from './state.js?v=063';
-import { $, ballCamera, ballEl, ballSvg, clamp } from './dom.js?v=063';
-import { stageRegistry } from './venue.js?v=063';
-import { poseArt, rearArt } from './character.js?v=063';
-import { timing, wait } from './lifecycle.js?v=063';
+import { runtime } from './state.js?v=063r1';
+import { $, ballCamera, ballEl, ballSvg, clamp } from './dom.js?v=063r1';
+import { stageRegistry } from './venue.js?v=063r1';
+import { poseArt, rearArt } from './character.js?v=063r1';
+import { timing, wait } from './lifecycle.js?v=063r1';
 // TTT 0.63 — explicit ES module.
 export function showBall(x,y){const qy=.55*y+79;const size=Math.max(7,Math.min(18,runtime.ballCameraWidth*(.018+.012*Math.max(0,Math.min(1,(y-150)/170)))));ballEl.style.transform=`translate3d(${x/360*runtime.ballCameraWidth}px,${qy/360*runtime.ballHeight42}px,0) translate(-50%,-50%) scale(${size/12})`;ballSvg.setAttribute('cx',x);ballSvg.setAttribute('cy',y);}
 export function targetBall(b,out){let x=({'正手位':230,'反手位':130,'中路':180,'正手大角':296,'反手大角':64}[b.pos]||180),y=b.depth==='短球'?239:b.depth==='半出台'?273:307;if(out){x=180+(x-180)*.46;y=b.depth==='短球'?211:185;}return {x,y,cx:x,cy:y-(b.height==='偏高'?32:10),out};}

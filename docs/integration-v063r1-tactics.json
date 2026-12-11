@@ -1,0 +1,151 @@
+{
+  "build": "0.63",
+  "mode": "Native module browser harness, actual UI controls",
+  "errors": [],
+  "checks": [
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "document": [
+        390,
+        844
+      ],
+      "panel": [
+        474,
+        474
+      ],
+      "execute": 836,
+      "metrics": "PWR\n54\n+13\nACC\n79%\n-8\nWIN\n6%\n+2\nSTA\n0.65\n+0.1\nREC\n14\n+3",
+      "forecast": "兩板得／失 22% / 24%\n-2pp\n續球 · 主動 71%\n均勢 26%\n被動 3%",
+      "kind": "serve"
+    },
+    {
+      "viewport": [
+        375,
+        667
+      ],
+      "document": [
+        375,
+        667
+      ],
+      "panel": [
+        426,
+        426
+      ],
+      "execute": 661,
+      "metrics": "PWR\n54\n+13\nACC\n79%\n-8\nWIN\n6%\n+2\nSTA\n0.65\n+0.1\nREC\n14\n+3",
+      "forecast": "兩板得／失 22% / 24%\n-2pp\n續球 · 主動 71%\n均勢 26%\n被動 3%",
+      "kind": "serve"
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "document": [
+        320,
+        568
+      ],
+      "panel": [
+        426,
+        426
+      ],
+      "execute": 562,
+      "metrics": "PWR\n54\n+13\nACC\n79%\n-8\nWIN\n6%\n+2\nSTA\n0.65\n+0.1\nREC\n14\n+3",
+      "forecast": "兩板得／失 22% / 24%\n-2pp\n續球 · 主動 71%\n均勢 26%\n被動 3%",
+      "kind": "serve"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "document": [
+        1440,
+        900
+      ],
+      "panel": [
+        474,
+        474
+      ],
+      "execute": 892,
+      "metrics": "PWR\n54\n+13\nACC\n79%\n-8\nWIN\n6%\n+2\nSTA\n0.65\n+0.1\nREC\n14\n+3",
+      "forecast": "兩板得／失 22% / 24%\n-2pp\n續球 · 主動 71%\n均勢 26%\n被動 3%",
+      "kind": "serve"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "document": [
+        390,
+        844
+      ],
+      "panel": [
+        401,
+        401
+      ],
+      "execute": 836,
+      "metrics": "PWR\n85\n+10\nACC\n87%\n-9\nWIN\n23%\n+5\nSTA\n1.29\n+0.37\nREC\n28\n+5",
+      "forecast": "兩板得／失 42% / 14%\n-8pp\n續球 · 主動 100%\n均勢 0%\n被動 0%",
+      "kind": "response"
+    },
+    {
+      "viewport": [
+        375,
+        667
+      ],
+      "document": [
+        375,
+        667
+      ],
+      "panel": [
+        362,
+        362
+      ],
+      "execute": 661,
+      "metrics": "PWR\n85\n+10\nACC\n87%\n-9\nWIN\n23%\n+5\nSTA\n1.29\n+0.37\nREC\n28\n+5",
+      "forecast": "兩板得／失 42% / 14%\n-8pp\n續球 · 主動 100%\n均勢 0%\n被動 0%",
+      "kind": "response"
+    },
+    {
+      "viewport": [
+        320,
+        568
+      ],
+      "document": [
+        320,
+        568
+      ],
+      "panel": [
+        362,
+        362
+      ],
+      "execute": 562,
+      "metrics": "PWR\n85\n+10\nACC\n87%\n-9\nWIN\n23%\n+5\nSTA\n1.29\n+0.37\nREC\n28\n+5",
+      "forecast": "兩板得／失 42% / 14%\n-8pp\n續球 · 主動 100%\n均勢 0%\n被動 0%",
+      "kind": "response"
+    },
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "document": [
+        1440,
+        900
+      ],
+      "panel": [
+        401,
+        401
+      ],
+      "execute": 892,
+      "metrics": "PWR\n85\n+10\nACC\n87%\n-9\nWIN\n23%\n+5\nSTA\n1.29\n+0.37\nREC\n28\n+5",
+      "forecast": "兩板得／失 42% / 14%\n-8pp\n續球 · 主動 100%\n均勢 0%\n被動 0%",
+      "kind": "response"
+    }
+  ]
+}

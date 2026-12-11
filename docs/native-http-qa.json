@@ -1,0 +1,11 @@
+{
+  "mode": "Chromium mobile; import-map harness; mock storage",
+  "checks": [
+    "player boot",
+    "story-to-battle",
+    "v063 tactical forecast in player mode",
+    "lab boot"
+  ],
+  "errors": [],
+  "failed_requests": []
+}

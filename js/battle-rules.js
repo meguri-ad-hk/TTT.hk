@@ -1,6 +1,6 @@
-import { runtime } from './state.js?v=063';
-import { $, clamp } from './dom.js?v=063';
-import { tacKeysByIndex } from './game-config.js?v=063';
+import { runtime } from './state.js?v=063r1';
+import { $, clamp } from './dom.js?v=063r1';
+import { tacKeysByIndex } from './game-config.js?v=063r1';
 // TTT 0.63 — explicit ES module.
 // Stamina values are expressed in HUD units for all shot families and both sides.
 export const STAMINA_RULES=Object.freeze({costScale:1.8,betweenPoints:0.35});

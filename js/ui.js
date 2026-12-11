@@ -1,11 +1,11 @@
-import { $, hideNagi39, ico, layer43, meterE52, usBtn52, usDock52 } from './dom.js?v=063';
-import { runtime } from './state.js?v=063';
-import { actualStyle, advantage, moves, options, serveForecast, servePreset, styleNames, tacAttrs, tacLegal, tacStyle, tacticalKeys, tacticalNames, tacticalProfiles } from './battle-rules.js?v=063';
-import { tacPlaces } from './game-config.js?v=063';
-import { eligible52, forecast, gauge52, tacticalForecast } from './skill-system.js?v=063';
-import { battleCharacters, playerName, thumbArt } from './character.js?v=063';
-import { dispatch } from './commands.js?v=063';
-import { stopVoice51 } from './audio-engine.js?v=063';
+import { $, hideNagi39, ico, layer43, meterE52, usBtn52, usDock52 } from './dom.js?v=063r1';
+import { runtime } from './state.js?v=063r1';
+import { actualStyle, advantage, moves, options, serveForecast, servePreset, styleNames, tacAttrs, tacLegal, tacStyle, tacticalKeys, tacticalNames, tacticalProfiles } from './battle-rules.js?v=063r1';
+import { tacPlaces } from './game-config.js?v=063r1';
+import { eligible52, forecast, gauge52, tacticalForecast } from './skill-system.js?v=063r1';
+import { battleCharacters, playerName, thumbArt } from './character.js?v=063r1';
+import { dispatch } from './commands.js?v=063r1';
+import { stopVoice51 } from './audio-engine.js?v=063r1';
 // TTT 0.63 — explicit ES module.
 export function render(){if(!runtime.st)return;for(let [id,v] of [['ps',runtime.st.p],['os',runtime.st.o]])$(id).textContent=String(v).padStart(2,'0');$('pb').style.width=runtime.st.sta+'%';$('ob').style.width=runtime.st.opp+'%';$('pst').innerHTML=ico('sta')+runtime.st.sta.toFixed(1);$('ost').innerHTML=ico('sta')+runtime.st.opp.toFixed(1);$('rally').textContent='RALLY '+String(runtime.st.r).padStart(2,'0')+' · '+runtime.st.target+'PT';$('responseLabel').textContent='';$('tacticalOpen').textContent=runtime.st.scene==='serve'?'自訂發球':'自訂戰術';$('cards').classList.toggle('serveReady',runtime.st.scene==='serve'&&!runtime.busy&&!runtime.st.over);$('cards').classList.toggle('resolving',runtime.busy||runtime.st.over);$('cards').classList.toggle('ready38',!runtime.busy&&!runtime.st.over);$('nagi39').dataset.idle=(!runtime.busy&&!runtime.st.over)?'yes':'no';$('cards').setAttribute('aria-hidden','false');$('cards').innerHTML=options().map(i=>{let m=forecast(i);return `<button class="action" aria-label="${m.n}，威力 ${m.p}，成功率 ${m.a}%，體力消耗 ${m.c}，直接得分率 ${m.point}%" data-i="${i}"><img class="thumb" src="${thumbArt(m.art)}" alt=""><div class="info"><div class="line"><span class="move">${m.n}</span><span class="power" title="預計威力">${ico('pow')}${m.p}</span></div><div class="line"><span class="metric" title="成功率">${ico('acc','acc')}${m.a}%</span><span class="metric" title="體力消耗">${ico('sta','energy')}−${m.c.toFixed(1)}</span></div><div class="outcome"><span>${ico(m.i)} ${m.e}</span><span title="預計直接得分機率">${i>=9?"—":m.point+"%"}</span></div></div></button>`}).join('');$('cards').querySelectorAll('button').forEach(b=>b.onclick=()=>dispatch('play',+b.dataset.i));$('stats').textContent=`賽制 ${runtime.st.target} 分制 · 最長來回 ${runtime.st.max} · 平均 ${runtime.st.points?(runtime.st.total/runtime.st.points).toFixed(1):'—'} · 上分淨體力消耗 ${runtime.st.last.toFixed(1)}`;$('stage').classList.toggle('idle50',!runtime.busy&&!runtime.paused&&!runtime.st.over);updateBattleControls();}
 function holdRuntime(){runtime.paused=true;runtime.pausedAnimations=$('game').getAnimations({subtree:true}).filter(a=>a.playState==='running');runtime.pausedAnimations.forEach(a=>a.pause());stopVoice51();$('stage').classList.remove('idle50');layer43.classList.add('paused53');$('stage').classList.add('paused53');updateBattleControls();if(runtime.audio)runtime.audio.suspend().catch(()=>{});}
