@@ -1,1 +1,0 @@
-TTT Beta 2R — match-only test. Upload ttt-beta2r as a new folder. Open index.html. Default attributes 70 (equivalent to UR +10), six points, three shots per full charge. No equipment or journey pages. Existing Beta 2 unaffected.
