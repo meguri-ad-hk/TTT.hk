@@ -1,5 +1,5 @@
 {
-  "version": "Master Combat + CRS1 + Gameplay UI 2.2 / Cinematic 2.0",
+  "version": "Master Combat + CRS1 + Gameplay UI 2.3 / Cinematic 2.1 RC",
   "baseline": "Beta2R",
   "public": "index.html",
   "internal": "index.html?opponent=linn",
@@ -68,5 +68,34 @@
       "css/09-style.css",
       "css/10-style.css"
     ]
+  },
+  "refactor23": {
+    "legacy_css_rules_removed": 278,
+    "legacy_css_rules_migrated": 12,
+    "metric_reference": "same shot index preset; same actor, incoming ball and US state",
+    "combat_formula_changed": false,
+    "new_runtime_files": [],
+    "additional_server_deletes": [],
+    "linn_cinematic_action": "single cinematic face template until dedicated action art is approved",
+    "qa": {
+      "viewports": [
+        [
+          390,
+          667
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          375,
+          560
+        ]
+      ],
+      "all_custom_serve_card_min_px": 44,
+      "match_finished": true,
+      "match_steps": 18,
+      "safari_live": "pending"
+    }
   }
 }

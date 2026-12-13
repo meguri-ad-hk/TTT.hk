@@ -1,0 +1,59 @@
+{
+  "baseline": "Master CRS1 + UI 2.2/Cinematic 2.0",
+  "overwrite": [
+    "config/release.json",
+    "css/cinematic-system.css",
+    "css/gameplay-base.css",
+    "css/layout-system.css",
+    "css/narrative-layout.css",
+    "index.html",
+    "js/battle-presentation.js",
+    "js/character-hud-narrative.js",
+    "js/cinematic-assets.js",
+    "js/decision-ui-header.js",
+    "js/menu-input-routing.js",
+    "js/presentation-controllers.js",
+    "js/presentation-state-adapters.js"
+  ],
+  "add": [
+    "config/ui23-delete-list.json",
+    "tests/ui23-match-regression.json",
+    "tests/ui23-qa.json",
+    "README_UI23.md"
+  ],
+  "sha256": {
+    "config/release.json": "a63fb019cd1ccf5c2910f6aac3a5828eca47959fc18bf1fdfc5c0c0639f547b2",
+    "config/ui23-delete-list.json": "d87c3ca4acc00f85953d93f92577ada951c9851b1d86d7405e0bec9b28483524",
+    "css/cinematic-system.css": "3e9df7a71d450ca39d20d71cccf2e2e4367f9e2fea70056cfcd8da554d2cbce2",
+    "css/gameplay-base.css": "80471ab8fa87de0ca5b4aa5f00857c5a4afd5b1cb84ef6e8d018169c190667ac",
+    "css/layout-system.css": "2712032f33d7ead1d7b663174cfaef14c20219ea64812b7058ec48ccaad835be",
+    "css/narrative-layout.css": "6afc4f697686aa9b7e41f3b0db964978a7703c985e9f66f7c193d94c14102ae5",
+    "index.html": "fb572abddb53d53c082f4a6029889088c1fb0fefb0e9054c900eaf88db3f1729",
+    "js/battle-presentation.js": "bd475110540016d56d99f108754f9c31c0ef70e44768d1ff8f7264bd71533357",
+    "js/character-hud-narrative.js": "1e2263a21a13ab758df89e9a895ea2895c44a2c23cbff80c85487853f1f027a5",
+    "js/cinematic-assets.js": "8467a7588d49c5bbdf76213fdda7541770e7333d435c5129b8bfcf97ec589279",
+    "js/decision-ui-header.js": "d37336887954623645cbf706f6d85bad4c020c7944a6b7a10961fd984262ecd3",
+    "js/menu-input-routing.js": "c090336dd5fcfafe13ffef982b9afe8773764deff21b0c01b72a556410717442",
+    "js/presentation-controllers.js": "eb6efddf63600475e31379c49249263927adbafbbf17ccd446039e64677aef70",
+    "js/presentation-state-adapters.js": "ffa8f4649d15b7f920e6c51ce3fe8228caebc2d53b33a7208eef33a4d6859b64",
+    "tests/ui23-match-regression.json": "11659893fd3cc2eee8102a3cc7ca8a4edc61c5867b97e7905a5bd70a6ee1659d",
+    "tests/ui23-qa.json": "4fc6f5948b7af2bbe8e987bc85acf37c636cbe0234b7c7e80981725863144a82",
+    "README_UI23.md": "b49ee79e63e515ae3a597c9478a1275818aa8d08fe5563fe6c089223d776a345"
+  },
+  "required_delete": [],
+  "conditional_delete": [
+    "js/cinematic-materials.js",
+    "css/cutin-comic-lettering.css",
+    "css/00-style.css",
+    "css/01-style.css",
+    "css/02-style.css",
+    "css/03-style.css",
+    "css/04-style.css",
+    "css/05-style.css",
+    "css/06-style.css",
+    "css/07-style.css",
+    "css/08-style.css",
+    "css/09-style.css",
+    "css/10-style.css"
+  ]
+}

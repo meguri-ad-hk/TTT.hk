@@ -1,0 +1,793 @@
+{
+  "environment": "Chromium inline harness; production JS/CSS; image paths remapped to data URLs in harness only; no live Safari/HTTP",
+  "results": [
+    {
+      "viewport": [
+        390,
+        667
+      ],
+      "opponent": "lena",
+      "scoreOpticalErrors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hud": {
+        "rivalRight": 384,
+        "ownLeft": 6,
+        "nagiBottom": 110.609375,
+        "rivalTop": 128.609375,
+        "scroll": 667,
+        "viewport": 667
+      },
+      "quick": [
+        {
+          "name": "PWR",
+          "description": "威脅",
+          "current": "69",
+          "reference": "69",
+          "delta": {
+            "text": "0",
+            "tone": "neutral",
+            "label": "與預設相同"
+          }
+        },
+        {
+          "name": "ACC",
+          "description": "命中率",
+          "current": "90%",
+          "reference": "90%",
+          "delta": {
+            "text": "0",
+            "tone": "neutral",
+            "label": "與預設相同"
+          }
+        },
+        {
+          "name": "STA 消耗",
+          "description": "本次體力消耗",
+          "current": "0.84",
+          "reference": "0.84",
+          "delta": {
+            "text": "0",
+            "tone": "neutral",
+            "label": "與預設相同"
+          }
+        },
+        {
+          "name": "REC 負擔",
+          "description": "還原負擔",
+          "current": "17",
+          "reference": "17",
+          "delta": {
+            "text": "0",
+            "tone": "neutral",
+            "label": "與預設相同"
+          }
+        }
+      ],
+      "preview": 1,
+      "custom": [
+        {
+          "name": "PWR",
+          "description": "威脅",
+          "current": "77",
+          "reference": "69",
+          "delta": {
+            "text": "+8",
+            "tone": "good",
+            "label": "相對預設戰術的差額"
+          }
+        },
+        {
+          "name": "ACC",
+          "description": "命中率",
+          "current": "79%",
+          "reference": "90%",
+          "delta": {
+            "text": "−11pp",
+            "tone": "bad",
+            "label": "相對預設戰術的差額"
+          }
+        },
+        {
+          "name": "STA 消耗",
+          "description": "本次體力消耗",
+          "current": "1.01",
+          "reference": "0.84",
+          "delta": {
+            "text": "+0.17",
+            "tone": "bad",
+            "label": "相對預設戰術的差額"
+          }
+        },
+        {
+          "name": "REC 負擔",
+          "description": "還原負擔",
+          "current": "23",
+          "reference": "17",
+          "delta": {
+            "text": "+6",
+            "tone": "bad",
+            "label": "相對預設戰術的差額"
+          }
+        }
+      ],
+      "layout": {
+        "gaps": [
+          7,
+          7,
+          7
+        ],
+        "faces": [
+          44,
+          44
+        ],
+        "cards": [
+          {
+            "width": 123,
+            "height": 49,
+            "side": "48.5312px 72.7969px",
+            "overflow": false
+          },
+          {
+            "width": 123,
+            "height": 49,
+            "side": "48.5312px 72.7969px",
+            "overflow": false
+          },
+          {
+            "width": 123,
+            "height": 49,
+            "side": "48.5312px 72.8125px",
+            "overflow": false
+          },
+          {
+            "width": 123,
+            "height": 49,
+            "side": "48.5312px 72.7969px",
+            "overflow": false
+          },
+          {
+            "width": 123,
+            "height": 49,
+            "side": "48.5312px 72.7969px",
+            "overflow": false
+          },
+          {
+            "width": 123,
+            "height": 49,
+            "side": "48.5312px 72.8125px",
+            "overflow": false
+          }
+        ],
+        "scroll": 667,
+        "viewport": 667
+      },
+      "allServePages": [
+        {
+          "page": 0,
+          "count": 4,
+          "minHeight": 101,
+          "clipped": 0,
+          "deckHeight": 254,
+          "scroll": 667
+        },
+        {
+          "page": 1,
+          "count": 9,
+          "minHeight": 46,
+          "clipped": 0,
+          "deckHeight": 301,
+          "scroll": 667
+        },
+        {
+          "page": 2,
+          "count": 3,
+          "minHeight": 101,
+          "clipped": 0,
+          "deckHeight": 254,
+          "scroll": 667
+        },
+        {
+          "page": 3,
+          "count": 6,
+          "minHeight": 49,
+          "clipped": 0,
+          "deckHeight": 254,
+          "scroll": 667
+        },
+        {
+          "page": 4,
+          "count": 5,
+          "minHeight": 49,
+          "clipped": 0,
+          "deckHeight": 254,
+          "scroll": 667
+        }
+      ],
+      "modal": "威脅\n\n所選戰術預測值：77\n\n預設戰術值：69　差額：+8\n\n主數字已包含差額，不需再加減。比較時球員、來球及必殺技狀態相同。自訂發球以起始發球預設作基準。",
+      "backClosed": true,
+      "actionTitle": {
+        "hasSvg": true,
+        "bandHeight": 66.6875,
+        "svgHeight": 52.6875,
+        "glyphTop": 10.869966814159284,
+        "glyphBottom": 11.662610619469035,
+        "panels": [
+          true,
+          true
+        ]
+      },
+      "resultTitle": {
+        "hasSvg": true,
+        "bandHeight": 66.6875,
+        "svgHeight": 52.6875,
+        "glyphTop": 11.056471238938059,
+        "glyphBottom": 11.802488938053102,
+        "panels": [
+          true,
+          true
+        ]
+      },
+      "scoreRoll": {
+        "count": 1,
+        "phase": "score",
+        "transform": "matrix(1, 0, 0, 1, 0, -38.064)",
+        "windows": [
+          {
+            "height": 38,
+            "childHeight": 38,
+            "top": 14.3125,
+            "bottom": 14.3125
+          },
+          {
+            "height": 38,
+            "childHeight": 38,
+            "top": 14.3125,
+            "bottom": 14.3125
+          }
+        ]
+      },
+      "narrative": {
+        "tier": "2",
+        "banner": "none",
+        "frameHeight": 184
+      },
+      "errors": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "opponent": "lena",
+      "scoreOpticalErrors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hud": {
+        "rivalRight": 383,
+        "ownLeft": 7,
+        "nagiBottom": 111.609375,
+        "rivalTop": 130.609375,
+        "scroll": 844,
+        "viewport": 844
+      },
+      "quick": [
+        {
+          "name": "PWR",
+          "description": "威脅",
+          "current": "69",
+          "reference": "69",
+          "delta": {
+            "text": "0",
+            "tone": "neutral",
+            "label": "與預設相同"
+          }
+        },
+        {
+          "name": "ACC",
+          "description": "命中率",
+          "current": "90%",
+          "reference": "90%",
+          "delta": {
+            "text": "0",
+            "tone": "neutral",
+            "label": "與預設相同"
+          }
+        },
+        {
+          "name": "STA 消耗",
+          "description": "本次體力消耗",
+          "current": "0.84",
+          "reference": "0.84",
+          "delta": {
+            "text": "0",
+            "tone": "neutral",
+            "label": "與預設相同"
+          }
+        },
+        {
+          "name": "REC 負擔",
+          "description": "還原負擔",
+          "current": "17",
+          "reference": "17",
+          "delta": {
+            "text": "0",
+            "tone": "neutral",
+            "label": "與預設相同"
+          }
+        }
+      ],
+      "preview": 1,
+      "custom": [
+        {
+          "name": "PWR",
+          "description": "威脅",
+          "current": "77",
+          "reference": "69",
+          "delta": {
+            "text": "+8",
+            "tone": "good",
+            "label": "相對預設戰術的差額"
+          }
+        },
+        {
+          "name": "ACC",
+          "description": "命中率",
+          "current": "79%",
+          "reference": "90%",
+          "delta": {
+            "text": "−11pp",
+            "tone": "bad",
+            "label": "相對預設戰術的差額"
+          }
+        },
+        {
+          "name": "STA 消耗",
+          "description": "本次體力消耗",
+          "current": "1.01",
+          "reference": "0.84",
+          "delta": {
+            "text": "+0.17",
+            "tone": "bad",
+            "label": "相對預設戰術的差額"
+          }
+        },
+        {
+          "name": "REC 負擔",
+          "description": "還原負擔",
+          "current": "23",
+          "reference": "17",
+          "delta": {
+            "text": "+6",
+            "tone": "bad",
+            "label": "相對預設戰術的差額"
+          }
+        }
+      ],
+      "layout": {
+        "gaps": [
+          8,
+          8,
+          8
+        ],
+        "faces": [
+          44,
+          44
+        ],
+        "cards": [
+          {
+            "width": 123,
+            "height": 70,
+            "side": "48.25px 72.4062px",
+            "overflow": false
+          },
+          {
+            "width": 123,
+            "height": 70,
+            "side": "48.2656px 72.4062px",
+            "overflow": false
+          },
+          {
+            "width": 123,
+            "height": 70,
+            "side": "48.25px 72.4062px",
+            "overflow": false
+          },
+          {
+            "width": 123,
+            "height": 70,
+            "side": "48.25px 72.4062px",
+            "overflow": false
+          },
+          {
+            "width": 123,
+            "height": 70,
+            "side": "48.2656px 72.4062px",
+            "overflow": false
+          },
+          {
+            "width": 123,
+            "height": 70,
+            "side": "48.25px 72.4062px",
+            "overflow": false
+          }
+        ],
+        "scroll": 844,
+        "viewport": 844
+      },
+      "allServePages": [
+        {
+          "page": 0,
+          "count": 4,
+          "minHeight": 144,
+          "clipped": 0,
+          "deckHeight": 304,
+          "scroll": 844
+        },
+        {
+          "page": 1,
+          "count": 9,
+          "minHeight": 45,
+          "clipped": 0,
+          "deckHeight": 304,
+          "scroll": 844
+        },
+        {
+          "page": 2,
+          "count": 3,
+          "minHeight": 144,
+          "clipped": 0,
+          "deckHeight": 304,
+          "scroll": 844
+        },
+        {
+          "page": 3,
+          "count": 6,
+          "minHeight": 70,
+          "clipped": 0,
+          "deckHeight": 304,
+          "scroll": 844
+        },
+        {
+          "page": 4,
+          "count": 5,
+          "minHeight": 70,
+          "clipped": 0,
+          "deckHeight": 304,
+          "scroll": 844
+        }
+      ],
+      "modal": "威脅\n\n所選戰術預測值：77\n\n預設戰術值：69　差額：+8\n\n主數字已包含差額，不需再加減。比較時球員、來球及必殺技狀態相同。自訂發球以起始發球預設作基準。",
+      "backClosed": true,
+      "actionTitle": {
+        "hasSvg": true,
+        "bandHeight": 80,
+        "svgHeight": 66,
+        "glyphTop": 11.847787610619434,
+        "glyphBottom": 12.84070796460179,
+        "panels": [
+          true,
+          true
+        ]
+      },
+      "resultTitle": {
+        "hasSvg": true,
+        "bandHeight": 80,
+        "svgHeight": 66,
+        "glyphTop": 12.081415929203501,
+        "glyphBottom": 13.015929203539827,
+        "panels": [
+          true,
+          true
+        ]
+      },
+      "scoreRoll": {
+        "count": 1,
+        "phase": "score",
+        "transform": "matrix(1, 0, 0, 1, 0, -38.064)",
+        "windows": [
+          {
+            "height": 38,
+            "childHeight": 38,
+            "top": 20.96875,
+            "bottom": 20.96875
+          },
+          {
+            "height": 38,
+            "childHeight": 38,
+            "top": 20.96875,
+            "bottom": 20.96875
+          }
+        ]
+      },
+      "narrative": {
+        "tier": "2",
+        "banner": "none",
+        "frameHeight": 241
+      },
+      "errors": []
+    },
+    {
+      "viewport": [
+        375,
+        560
+      ],
+      "opponent": "linn",
+      "scoreOpticalErrors": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "hud": {
+        "rivalRight": 338,
+        "ownLeft": 5,
+        "nagiBottom": 92.59375,
+        "rivalTop": 115.59375,
+        "scroll": 560,
+        "viewport": 560
+      },
+      "quick": [
+        {
+          "name": "PWR",
+          "description": "威脅",
+          "current": "69",
+          "reference": "69",
+          "delta": {
+            "text": "0",
+            "tone": "neutral",
+            "label": "與預設相同"
+          }
+        },
+        {
+          "name": "ACC",
+          "description": "命中率",
+          "current": "90%",
+          "reference": "90%",
+          "delta": {
+            "text": "0",
+            "tone": "neutral",
+            "label": "與預設相同"
+          }
+        },
+        {
+          "name": "STA 消耗",
+          "description": "本次體力消耗",
+          "current": "0.84",
+          "reference": "0.84",
+          "delta": {
+            "text": "0",
+            "tone": "neutral",
+            "label": "與預設相同"
+          }
+        },
+        {
+          "name": "REC 負擔",
+          "description": "還原負擔",
+          "current": "17",
+          "reference": "17",
+          "delta": {
+            "text": "0",
+            "tone": "neutral",
+            "label": "與預設相同"
+          }
+        }
+      ],
+      "preview": 1,
+      "custom": [
+        {
+          "name": "PWR",
+          "description": "威脅",
+          "current": "77",
+          "reference": "69",
+          "delta": {
+            "text": "+8",
+            "tone": "good",
+            "label": "相對預設戰術的差額"
+          }
+        },
+        {
+          "name": "ACC",
+          "description": "命中率",
+          "current": "79%",
+          "reference": "90%",
+          "delta": {
+            "text": "−11pp",
+            "tone": "bad",
+            "label": "相對預設戰術的差額"
+          }
+        },
+        {
+          "name": "STA 消耗",
+          "description": "本次體力消耗",
+          "current": "1.01",
+          "reference": "0.84",
+          "delta": {
+            "text": "+0.17",
+            "tone": "bad",
+            "label": "相對預設戰術的差額"
+          }
+        },
+        {
+          "name": "REC 負擔",
+          "description": "還原負擔",
+          "current": "23",
+          "reference": "17",
+          "delta": {
+            "text": "+6",
+            "tone": "bad",
+            "label": "相對預設戰術的差額"
+          }
+        }
+      ],
+      "layout": {
+        "gaps": [
+          5,
+          5,
+          5
+        ],
+        "faces": [
+          44,
+          44
+        ],
+        "cards": [
+          {
+            "width": 119,
+            "height": 49,
+            "side": "46.7969px 70.2031px",
+            "overflow": false
+          },
+          {
+            "width": 119,
+            "height": 49,
+            "side": "46.7969px 70.2031px",
+            "overflow": false
+          },
+          {
+            "width": 119,
+            "height": 49,
+            "side": "46.7969px 70.2031px",
+            "overflow": false
+          },
+          {
+            "width": 119,
+            "height": 49,
+            "side": "46.7969px 70.2031px",
+            "overflow": false
+          },
+          {
+            "width": 119,
+            "height": 49,
+            "side": "46.7969px 70.2031px",
+            "overflow": false
+          },
+          {
+            "width": 119,
+            "height": 49,
+            "side": "46.7969px 70.2031px",
+            "overflow": false
+          }
+        ],
+        "scroll": 560,
+        "viewport": 560
+      },
+      "allServePages": [
+        {
+          "page": 0,
+          "count": 4,
+          "minHeight": 101,
+          "clipped": 0,
+          "deckHeight": 242,
+          "scroll": 560
+        },
+        {
+          "page": 1,
+          "count": 9,
+          "minHeight": 44,
+          "clipped": 0,
+          "deckHeight": 284,
+          "scroll": 560
+        },
+        {
+          "page": 2,
+          "count": 3,
+          "minHeight": 101,
+          "clipped": 0,
+          "deckHeight": 242,
+          "scroll": 560
+        },
+        {
+          "page": 3,
+          "count": 6,
+          "minHeight": 49,
+          "clipped": 0,
+          "deckHeight": 242,
+          "scroll": 560
+        },
+        {
+          "page": 4,
+          "count": 5,
+          "minHeight": 49,
+          "clipped": 0,
+          "deckHeight": 242,
+          "scroll": 560
+        }
+      ],
+      "modal": "威脅\n\n所選戰術預測值：77\n\n預設戰術值：69　差額：+8\n\n主數字已包含差額，不需再加減。比較時球員、來球及必殺技狀態相同。自訂發球以起始發球預設作基準。",
+      "backClosed": true,
+      "actionTitle": {
+        "hasSvg": true,
+        "bandHeight": 56,
+        "svgHeight": 46,
+        "glyphTop": 8.378761061946932,
+        "glyphBottom": 9.070796460177007,
+        "panels": [
+          true,
+          true
+        ]
+      },
+      "resultTitle": {
+        "hasSvg": true,
+        "bandHeight": 56,
+        "svgHeight": 46,
+        "glyphTop": 8.541592920353992,
+        "glyphBottom": 9.192920353982288,
+        "panels": [
+          true,
+          true
+        ]
+      },
+      "scoreRoll": {
+        "count": 1,
+        "phase": "score",
+        "transform": "matrix(1, 0, 0, 1, 0, -36.6)",
+        "windows": [
+          {
+            "height": 37,
+            "childHeight": 37,
+            "top": 9.703125,
+            "bottom": 9.703125
+          },
+          {
+            "height": 37,
+            "childHeight": 37,
+            "top": 9.703125,
+            "bottom": 9.703125
+          }
+        ]
+      },
+      "narrative": {
+        "tier": "2",
+        "banner": "none",
+        "frameHeight": 141
+      },
+      "linnFallback": {
+        "template": "single",
+        "imgs": 2,
+        "missing": 0
+      },
+      "errors": []
+    }
+  ]
+}

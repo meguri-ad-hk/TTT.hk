@@ -10,7 +10,8 @@ const MatchNarrative=(()=>{
  function describe(st,mode,points,games,armed){
   const ball=st.ball,detail=mode==='serve'?'旋轉 · 速度 · 落點':[ball?.spin,ball?.pos,ball?.depth,ball?.height].filter(Boolean).join(' · ');
   const own=points[0],opp=points[1];
-  if(st.us>=100)return {tone:'ready',text:'魂能已就緒！',detail};
+  if(mode!=='serve'&&ball&&nextScene(ball,st.sta)==='emergency')return {tone:'danger',text:'危險！先穩住。',detail};
+  if(st.us>=100)return {tone:'ready',text:armed?'魂能已選定！':'魂能已就緒！',detail};
   if(st.sta<25)return {tone:'warning',text:'留返體力，唔好急。',detail};
   if(own>=PlaytestRules.target-1&&own>opp)return {tone:'opportunity',text:games[0]===1?'決勝一分！':'仲差一分！',detail};
   if(opp>=PlaytestRules.target-1&&opp>own)return {tone:'warning',text:'頂住！穩住呢分。',detail};
@@ -25,7 +26,7 @@ const MatchNarrative=(()=>{
   if(scene==='counter')return {tone:'opportunity',text:'反擊機會！',detail};
   return {tone:'normal',text:'睇清球路。',detail};
  }
- function update(){const v=describe(runtime.st,mode,points,games,runtime.armed52),key=JSON.stringify(v),el=q('.advice');if(!q('.advice img').getAttribute('src'))q('.advice img').src=ART.nagiTransparent;if(key===last)return;last=key;el.dataset.tone=v.tone;q('.advice strong').textContent=v.text;q('.hint-full').textContent=v.detail;q('.hint-short').textContent=v.detail.replaceAll(' · ','・').replaceAll('正手位','正手').replaceAll('反手位','反手');el.removeAttribute('data-changed');void el.offsetWidth;el.dataset.changed='true';}
+ function update(){const v=describe(runtime.st,mode,points,games,runtime.armed52),key=JSON.stringify(v),el=q('.advice');if(!q('.advice img').getAttribute('src'))q('.advice img').src=ART.nagiTransparent;if(key===last)return;last=key;el.dataset.tone=v.tone;q('.advice strong').textContent=v.text;q('.hint-full').textContent=v.detail;q('.hint-short').textContent=v.detail.replaceAll(' · ','・').replaceAll('正手位','正手').replaceAll('反手位','反手');}
  return {describe,update};
 })();
 function renderNarrative(){MatchNarrative.update()}
