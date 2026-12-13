@@ -3,7 +3,7 @@
 Static GitHub Pages site. `index.html` is the only game shell. No equipment UI. No build or npm needed. All JS/CSS/assets are external files, loaded via relative paths.
 
 - Default: Haru vs Lena (`./` or `index.html`).
-- Internal character test: `index.html?opponent=linn`. **This is not access control.** Anyone with a public Pages URL can access the LINN test and its files. Use the public-only package if this character must stay private.
+- Internal character test: `index.html?opponent=linn`. **This is not access control.** Anyone with a public Pages URL can access the LINN test and its files. Do not publish this combined pack if LINN must stay private; no separate public-only package is included.
 - Local test: `python3 -m http.server 8000` in this directory, then open `http://localhost:8000/`. Do not double-click index.html; audio fetch requires HTTP(S).
 - 6 points, single game, 3 player shots charge US, attributes 70. Approved Beta2R battle calculation and match lifecycle retained.
 - BGM disabled by default, optional at opening/menu, default 25% gain; original locally available v0.64 files included, not the later user-uploaded GitHub track.
@@ -17,3 +17,6 @@ Static GitHub Pages site. `index.html` is the only game shell. No equipment UI. 
 - `tests/`: static integrity test and actual recorded offline browser QA.
 
 Do not delete old repository content until it is backed up and you have verified this candidate at the actual GitHub URL and Safari. No remote changes were made.
+
+## CRS 1.0
+30 approved transparent chapter portraits in `assets/characters/{id}/chapter/`, explicit story-event routing via `js/chapter-reaction-system.js`. The match screen does not use this library; no new story UI or battle changes. See `docs/CHAPTER_REACTIONS.md`.

@@ -1,5 +1,5 @@
 {
-  "version": "Master Combat 1.0 candidate",
+  "version": "Master Combat 1.0 + CRS 1.0",
   "baseline": "Beta2R",
   "public": "index.html",
   "internal": "index.html?opponent=linn",
@@ -26,6 +26,7 @@
     "rally-presentation.js",
     "cinematic-controller.js",
     "match-lifecycle.js",
+    "chapter-reaction-system.js",
     "bootstrap.js"
   ],
   "styles": [
@@ -44,5 +45,6 @@
     "narrative-layout.css",
     "layout-system.css"
   ],
-  "bgmDefault": false
+  "bgmDefault": false,
+  "chapterReactionSystem": "1.0"
 }

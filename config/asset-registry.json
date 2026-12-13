@@ -1355,6 +1355,126 @@
         950,
         1187
       ]
+    },
+    "assets/characters/haru/chapter/neutral.webp": {
+      "sha256": "3822930c80905df8e80fb1bfc66a4cf2cf96adc53a950d5ac8b9559d70225015",
+      "bytes": 89844
+    },
+    "assets/characters/haru/chapter/smile.webp": {
+      "sha256": "5990f809f9f6b8d6d5f1acfcccebfbc5f7d222d67fb47f576f83e95df3cf6bdb",
+      "bytes": 99228
+    },
+    "assets/characters/haru/chapter/determined.webp": {
+      "sha256": "a6547f70ae01d605f0b7de7eeb9b4070b68af94c06c4561ea5d3c39dd0ca0061",
+      "bytes": 100744
+    },
+    "assets/characters/haru/chapter/surprised.webp": {
+      "sha256": "d946d10d6485bc790480a3a4d8f82889bd0efad649012208bf2c4f4ceeaca8ca",
+      "bytes": 92282
+    },
+    "assets/characters/haru/chapter/angry.webp": {
+      "sha256": "9ee112122b2288f70fe1acd19f059f5e3930d1beddd8c49f934ced83103904a4",
+      "bytes": 101422
+    },
+    "assets/characters/haru/chapter/embarrassed.webp": {
+      "sha256": "87f3b78418da666dc070dfdff44dfb3d4a5b6286c8f593fc7f34954e74e81073",
+      "bytes": 93456
+    },
+    "assets/characters/haru/chapter/thinking.webp": {
+      "sha256": "7da67fde4107aaaf11369ab0eab3f54560458b2148046e5f6107a13e19857da6",
+      "bytes": 87094
+    },
+    "assets/characters/haru/chapter/sad.webp": {
+      "sha256": "c2b9997177ecc4a528f1e35bb141907a61b80f61fd793eb37fa44a2c15a3b96b",
+      "bytes": 86540
+    },
+    "assets/characters/haru/chapter/relieved.webp": {
+      "sha256": "8987bf23f879f62763b55c4f192bf957cc6dd15770f52864e19c9dc5d42bf7ac",
+      "bytes": 86880
+    },
+    "assets/characters/haru/chapter/victory.webp": {
+      "sha256": "a4e14102dc653822da79a2766e5105221c0f50577f331eaa6d6f2ec24b80cf1d",
+      "bytes": 113444
+    },
+    "assets/characters/lena/chapter/neutral.webp": {
+      "sha256": "9815207b6bf038fdcd5652b2b53fe6543d3f018b0129722f99f5eeb25d653386",
+      "bytes": 89132
+    },
+    "assets/characters/lena/chapter/smile.webp": {
+      "sha256": "4496d021f46392cd43a0de78ce7df872dbc4563a0e95a07d4ba710c800f0805c",
+      "bytes": 97638
+    },
+    "assets/characters/lena/chapter/determined.webp": {
+      "sha256": "ce4c836b53aab48711665a5f1b340f00b45b36536bd236ee26ebc9e7e0d77759",
+      "bytes": 97040
+    },
+    "assets/characters/lena/chapter/surprised.webp": {
+      "sha256": "df05ff8c63a64f2952a299380d9023ee5dcf8df81bef20bbc549d9a5fe82f952",
+      "bytes": 97022
+    },
+    "assets/characters/lena/chapter/angry.webp": {
+      "sha256": "6a23a6b8893668b2d40b30e6725814b89554b2dd48596521284adcae92d1da73",
+      "bytes": 101052
+    },
+    "assets/characters/lena/chapter/embarrassed.webp": {
+      "sha256": "692f2b323f0f8d954450ac75c44759ae52db9f2be2e017c1ec8944a3db458e05",
+      "bytes": 98016
+    },
+    "assets/characters/lena/chapter/thinking.webp": {
+      "sha256": "cff5d4e92abfc012a02b875daee3dcde20ed6b711ff5c8a47267c510ecad5a2f",
+      "bytes": 88054
+    },
+    "assets/characters/lena/chapter/sad.webp": {
+      "sha256": "ef22091fbd49858970f40ba289b4803a1385d6001f91a4adad8fe62b5119ea4b",
+      "bytes": 87378
+    },
+    "assets/characters/lena/chapter/relieved.webp": {
+      "sha256": "47eb1d3d8c25aacf1ddd87231926c1e42d89e6cd2f9eaf2823edd0d4187832ed",
+      "bytes": 95588
+    },
+    "assets/characters/lena/chapter/victory.webp": {
+      "sha256": "5113e59fa960618a0ed8e6f4334257cfed008fbeccf33e354c08d78c853a9473",
+      "bytes": 121096
+    },
+    "assets/characters/linn/chapter/neutral.webp": {
+      "sha256": "0cd8c332e52f8239f7f809f2109ee39c1419b727d376c205a69370701d424a0f",
+      "bytes": 90244
+    },
+    "assets/characters/linn/chapter/smile.webp": {
+      "sha256": "8e76272e063fc1671e5ef7d6e858d50d26984c52c3781a74ca74eb8231d2ce4e",
+      "bytes": 89264
+    },
+    "assets/characters/linn/chapter/determined.webp": {
+      "sha256": "7b5ea225e0042df4283580cabeaac579921165770d18bc2831b8fadb2029ec46",
+      "bytes": 98930
+    },
+    "assets/characters/linn/chapter/surprised.webp": {
+      "sha256": "f90b42ea11012b93ce968253637a44e2228da29687532a22ae2080810cec0dda",
+      "bytes": 92324
+    },
+    "assets/characters/linn/chapter/angry.webp": {
+      "sha256": "a4b7f8dd2438ef11349ef61edb5a8f189188cf2ca9a0129290983ac1f233c30a",
+      "bytes": 104130
+    },
+    "assets/characters/linn/chapter/thinking.webp": {
+      "sha256": "820a207026d3f728cfb39fb663ce21e5fba0200d5470d0954e5092578f8aaa0d",
+      "bytes": 84410
+    },
+    "assets/characters/linn/chapter/sad.webp": {
+      "sha256": "6fc993da9f9b9ae8b1d914629b2aee79775347d31f0b2ca152c6983f55f8480d",
+      "bytes": 90710
+    },
+    "assets/characters/linn/chapter/relieved.webp": {
+      "sha256": "0c6f7714a436e43c04901ffee885cc4cb12b6fb56a7d62ccaa24813736258a95",
+      "bytes": 91562
+    },
+    "assets/characters/linn/chapter/victory.webp": {
+      "sha256": "9193ab7b187d77ef2585f8123fa9e771fbf52757636c033e2fc231966620f4d3",
+      "bytes": 113664
+    },
+    "assets/characters/linn/chapter/impressed.webp": {
+      "sha256": "560abf514c957619354f882009670f8979260a5c5c5f52aeaaa46c9f6b249d58",
+      "bytes": 91288
     }
   },
   "legacyArtIds": {
@@ -1550,5 +1670,43 @@
     "lob": "assets/characters/haru/lob.webp",
     "save": "assets/characters/haru/save.webp",
     "smash": "assets/characters/haru/smash.webp"
+  },
+  "chapterReactions": {
+    "haru": {
+      "neutral": "assets/characters/haru/chapter/neutral.webp",
+      "smile": "assets/characters/haru/chapter/smile.webp",
+      "determined": "assets/characters/haru/chapter/determined.webp",
+      "surprised": "assets/characters/haru/chapter/surprised.webp",
+      "angry": "assets/characters/haru/chapter/angry.webp",
+      "embarrassed": "assets/characters/haru/chapter/embarrassed.webp",
+      "thinking": "assets/characters/haru/chapter/thinking.webp",
+      "sad": "assets/characters/haru/chapter/sad.webp",
+      "relieved": "assets/characters/haru/chapter/relieved.webp",
+      "victory": "assets/characters/haru/chapter/victory.webp"
+    },
+    "lena": {
+      "neutral": "assets/characters/lena/chapter/neutral.webp",
+      "smile": "assets/characters/lena/chapter/smile.webp",
+      "determined": "assets/characters/lena/chapter/determined.webp",
+      "surprised": "assets/characters/lena/chapter/surprised.webp",
+      "angry": "assets/characters/lena/chapter/angry.webp",
+      "embarrassed": "assets/characters/lena/chapter/embarrassed.webp",
+      "thinking": "assets/characters/lena/chapter/thinking.webp",
+      "sad": "assets/characters/lena/chapter/sad.webp",
+      "relieved": "assets/characters/lena/chapter/relieved.webp",
+      "victory": "assets/characters/lena/chapter/victory.webp"
+    },
+    "linn": {
+      "neutral": "assets/characters/linn/chapter/neutral.webp",
+      "smile": "assets/characters/linn/chapter/smile.webp",
+      "determined": "assets/characters/linn/chapter/determined.webp",
+      "surprised": "assets/characters/linn/chapter/surprised.webp",
+      "angry": "assets/characters/linn/chapter/angry.webp",
+      "thinking": "assets/characters/linn/chapter/thinking.webp",
+      "sad": "assets/characters/linn/chapter/sad.webp",
+      "relieved": "assets/characters/linn/chapter/relieved.webp",
+      "victory": "assets/characters/linn/chapter/victory.webp",
+      "impressed": "assets/characters/linn/chapter/impressed.webp"
+    }
   }
 }
