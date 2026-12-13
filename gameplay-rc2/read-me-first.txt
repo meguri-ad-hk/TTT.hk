@@ -1,0 +1,8 @@
+TTT UI 2.7 RC2 — INTEGRATED STAGING CANDIDATE
+Baseline: RC1 supplied archive, not live repository.
+1. Back up live RC1 (Git commit), including any user-updated BGM/config/host files.
+2. Put the complete contents of gameplay/ into a NEW isolated staging path, e.g. gameplay-rc2/ on a private/local branch or protected host. Do not overwrite live gameplay or the Beta root. GitHub Pages test URLs are public if exposed; do not upload private SCIS content to public pages.
+3. Open gameplay-rc2/index.html on iPhone Safari. Confirm Haru/Lena art, comparison, all custom steps, US/cut-ins, both match outcomes and audio. Check Safari Network requests and image decode. Compare screenshots under preview/.
+4. After actual acceptance and host integration, replace the old gameplay subtree as a unit; preserve current BGM if different, verify the changed hash intentionally, and confirm host references before migration. No manual deletion is required for new folder. Do not use RC1 legacy list again or blindly delete old paths from other folders.
+5. config/release.json contains exact migration map; config/system-owners.json and asset-roles.json list ownership and canonical paths. engineering/verify-files.py checks SHA-256 against the packed candidate. Read QA limitations before use.
+This is an integrated source candidate, not public-beta-ready. No changes made to live server.
