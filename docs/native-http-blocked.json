@@ -1,6 +1,0 @@
-{
-  "mode": "HTTP served native ES modules; Chromium mobile; real localStorage",
-  "checks": [],
-  "errors": [],
-  "failed_requests": []
-}
