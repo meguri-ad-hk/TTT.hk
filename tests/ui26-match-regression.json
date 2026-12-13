@@ -1,0 +1,308 @@
+{
+  "steps": 24,
+  "state": {
+    "points": [
+      5,
+      6
+    ],
+    "games": [
+      0,
+      1
+    ],
+    "us": 33,
+    "finished": true
+  },
+  "complete": true,
+  "endVisible": true,
+  "errors": [],
+  "trace": [
+    {
+      "points": [
+        0,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 33,
+      "finished": false
+    },
+    {
+      "points": [
+        1,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        1,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        1,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        1,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 100,
+      "finished": false
+    },
+    {
+      "points": [
+        1,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 0,
+      "finished": false
+    },
+    {
+      "points": [
+        1,
+        1
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 33,
+      "finished": false
+    },
+    {
+      "points": [
+        1,
+        1
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        1,
+        1
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 100,
+      "finished": false
+    },
+    {
+      "points": [
+        1,
+        1
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 0,
+      "finished": false
+    },
+    {
+      "points": [
+        1,
+        2
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 33,
+      "finished": false
+    },
+    {
+      "points": [
+        2,
+        2
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        2,
+        2
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        2,
+        2
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 100,
+      "finished": false
+    },
+    {
+      "points": [
+        3,
+        2
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 0,
+      "finished": false
+    },
+    {
+      "points": [
+        3,
+        3
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 33,
+      "finished": false
+    },
+    {
+      "points": [
+        4,
+        3
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        4,
+        4
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 100,
+      "finished": false
+    },
+    {
+      "points": [
+        4,
+        4
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 0,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        4
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 33,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        4
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        4
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 100,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        5
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 0,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        6
+      ],
+      "games": [
+        0,
+        1
+      ],
+      "us": 33,
+      "finished": true
+    }
+  ]
+}

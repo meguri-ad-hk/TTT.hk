@@ -1,0 +1,63 @@
+{
+  "release": "Master Combat + CRS1 + Gameplay UI 2.6 / Cinematic 2.3 RC",
+  "upgrade_from": "UI 2.5 / Cinematic 2.3",
+  "overwrite_or_add": [
+    {
+      "path": "index.html",
+      "sha256": "77d6741460b1db7e68e4bdf769af0ced7ffbb9f0206a829c81e9dff51ab67551",
+      "bytes": 4763
+    },
+    {
+      "path": "css/gameplay-base.css",
+      "sha256": "fe828dd3058b94bf0cf28adbebfe33777cbbec106cee784b04ce8e2445a63dc5",
+      "bytes": 14162
+    },
+    {
+      "path": "css/layout-system.css",
+      "sha256": "6d50ea359b1fd34c75624a763cc826d845ec727dbb9ae076bb17d0f9983fc64a",
+      "bytes": 16661
+    },
+    {
+      "path": "js/decision-ui-header.js",
+      "sha256": "e8f6bd00ba75cf14740a4a60a2ccfd1a4829df8d076762aa862fd323f3a4da11",
+      "bytes": 19081
+    },
+    {
+      "path": "js/character-hud-narrative.js",
+      "sha256": "4b0ee4ac5103492ad311096cacfd3b3dd8d731735b4e4e92766ceeebfbc72ba7",
+      "bytes": 4120
+    },
+    {
+      "path": "config/release.json",
+      "sha256": "8424b8a6c2e75a82da0f7224734d8497248f1f578463bd66c1149f64924cf3a7",
+      "bytes": 2182
+    },
+    {
+      "path": "config/ui26-delete-list.json",
+      "sha256": "b5c360a18c902e272201e0275a9ba1f0ae4858b1e8b4504c9539b433edb99497",
+      "bytes": 747
+    },
+    {
+      "path": "README_UI26.md",
+      "sha256": "4999474f3bfafbfad54c6a39c0f1db5b7aef0c5ed1325b4e87344084e253e738",
+      "bytes": 3504
+    },
+    {
+      "path": "tests/ui26-qa.json",
+      "sha256": "86ff850393e4aba665cfcc0da882bd024156c126a7f7304e21f6636121910762",
+      "bytes": 159445
+    },
+    {
+      "path": "tests/ui26-typography.json",
+      "sha256": "f7d3c2e452c6ef84f118cfb881ea804656457158fb3d95c130ff60cb38ee033f",
+      "bytes": 23549
+    },
+    {
+      "path": "tests/ui26-match-regression.json",
+      "sha256": "20e00ec9060dca865d510f22c254d1268bc38c576f7c32ebbc4427c46ff4a377",
+      "bytes": 3775
+    }
+  ],
+  "assets_unchanged": 237,
+  "required_delete": []
+}

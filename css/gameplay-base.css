@@ -33,7 +33,7 @@ button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
 .arena .near{z-index:0;}
 .tablefront{position:absolute;inset:0;background-size:100% 100%;background-position:center;clip-path:polygon(0 72%,7% 58%,7% 51%,23% 51%,27% 49%,73% 49%,77% 51%,93% 51%,93% 58%,100% 72%,100% 100%,0 100%);z-index:-1;}
 .ballpath{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;}
-@keyframes gauge-change{0%{opacity:0}15%,65%{opacity:1}100%{opacity:0}}
+@keyframes gauge-change{0%{opacity:0}8%,80%{opacity:1}100%{opacity:0}}
 @keyframes hint-arrival{from{opacity:.72}to{opacity:1}}
 .soul-energy{transform:translateY(var(--charge-to));animation:racket-charge 380ms cubic-bezier(.2,.75,.2,1) both;}
 .soul-shine{animation:racket-sweep 2.8s ease-in-out infinite;}
