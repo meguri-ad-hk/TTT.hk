@@ -4,7 +4,7 @@
 @media(max-height:740px){:root{--choice-row:45px;--metric-h:56px;--metric-value:21px;--metric-line:24px;--outer:6px}}
 @media(max-height:600px){:root{--choice-row:44px;--metric-h:49px;--forecast-h:36px;--metric-value:19px;--metric-line:20px;--group-line:10px;--group-gap:1px;--group-font:9px;--label-line:12px;--metric-label:10px;--option-label:11px;--forecast-value:14px;--forecast-line:16px;--forecast-track-gap:2px;--command-label:12px;--section:5px;--outer:5px;--card-caption:20px;--score-width:128px;--hud-gap:3px}}
 @media(max-width:350px){:root{--option-label:11px;--score-width:125px;--metric-value:19px;--metric-line:20px}}
-.screen{height:calc(100vh - var(--toolbar));height:calc(100svh - var(--toolbar));display:flex;flex-direction:column;overflow:hidden;position:relative;padding:0;gap:0;background:#122b36}
+.screen{height:100vh;height:100svh;display:flex;flex-direction:column;overflow:hidden;position:relative;padding:0;gap:0;background:#122b36}
 .matchscene{flex:1 1 0;min-height:0;position:relative;overflow:hidden;isolation:isolate;border:0;background:#192b35 center/100% 100% no-repeat}
 .panel{flex:0 0 var(--panel-height);min-height:0;position:relative;display:flex;flex-direction:column;overflow:hidden;padding:var(--outer) var(--outer) max(var(--outer),env(safe-area-inset-bottom));background:linear-gradient(160deg,#17414d,#102d38 90%);border-top:2px solid #c7ac73}
 .deck{flex:1;min-height:0;display:grid;grid-template-rows:var(--metric-h) var(--forecast-h) var(--choice-slot) var(--nav);gap:var(--section)}

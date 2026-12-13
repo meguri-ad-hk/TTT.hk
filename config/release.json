@@ -36,42 +36,13 @@
   ],
   "bgmDefault": false,
   "chapterReactionSystem": "1.0",
-  "version": "Master Combat + CRS1 + Gameplay UI 2.6 / Cinematic 2.3 RC",
-  "upgrade_from": "UI 2.5 / Cinematic 2.3",
+  "version": "Master Combat + CRS1 + Gameplay UI 2.6.1 / Cinematic 2.3 engineering RC",
+  "upgrade_from": "UI 2.6 / Cinematic 2.3",
   "combat_formula_changed": false,
   "qa": {
-    "viewports": [
-      [
-        390,
-        667
-      ],
-      [
-        390,
-        844
-      ],
-      [
-        375,
-        560
-      ],
-      [
-        320,
-        568
-      ]
-    ],
-    "match": {
-      "points": [
-        5,
-        6
-      ],
-      "games": [
-        0,
-        1
-      ],
-      "us": 33,
-      "finished": true
-    },
+    "current": "targeted Chromium inline QA; isolated CSP probe; deployed HTTP/Safari and full match pending",
     "safari_live": "pending",
-    "environment": "Chromium inline harness with data URL assets; reduced cinematic mode for match"
+    "runtime_report": "ENGINEERING/runtime-qa.json (local only)"
   },
   "systems": {
     "layout": "fixed per viewport",
