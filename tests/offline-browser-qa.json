@@ -1,0 +1,1427 @@
+{
+  "lena": {
+    "context": {
+      "opponent": "npc",
+      "level": 1,
+      "isSpecial": false,
+      "name": "Lena",
+      "style": "loop",
+      "profile": "balanced",
+      "hand": "right",
+      "us": false
+    },
+    "audio": {
+      "decoded": 18,
+      "expected": 18,
+      "context": "running",
+      "history": [],
+      "errors": []
+    },
+    "geometry": {
+      "gauge": {
+        "x": 320,
+        "y": 142.625,
+        "w": 52,
+        "h": 5,
+        "anchor": "fallback"
+      },
+      "adviceBottom": 131.640625,
+      "headTop": 142.2719268798828,
+      "court": 521,
+      "panel": 310,
+      "viewport": 844,
+      "score": [
+        [
+          "18px",
+          "500",
+          34.25
+        ],
+        [
+          "18px",
+          "500",
+          34.25
+        ],
+        [
+          "18px",
+          "500",
+          56.75
+        ],
+        [
+          "18px",
+          "500",
+          56.75
+        ]
+      ],
+      "noScroll": true
+    },
+    "resultFace": "lena_loss",
+    "steps": [
+      {
+        "chargeBefore": 0,
+        "points": [
+          0,
+          0
+        ],
+        "charge": 33,
+        "finished": false
+      },
+      {
+        "chargeBefore": 33,
+        "points": [
+          0,
+          1
+        ],
+        "charge": 67,
+        "finished": false
+      },
+      {
+        "chargeBefore": 67,
+        "points": [
+          0,
+          1
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          0,
+          1
+        ],
+        "charge": 0,
+        "finished": false
+      },
+      {
+        "chargeBefore": 0,
+        "points": [
+          0,
+          1
+        ],
+        "charge": 33,
+        "finished": false
+      },
+      {
+        "chargeBefore": 33,
+        "points": [
+          1,
+          1
+        ],
+        "charge": 67,
+        "finished": false
+      },
+      {
+        "chargeBefore": 67,
+        "points": [
+          2,
+          1
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          2,
+          1
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          2,
+          2
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          2,
+          2
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          2,
+          3
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          2,
+          3
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          3,
+          3
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          3,
+          3
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          3,
+          3
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          4,
+          4
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          4,
+          4
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          5,
+          4
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          5,
+          4
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          6,
+          4
+        ],
+        "charge": 100,
+        "finished": true
+      }
+    ],
+    "rainbow": "true",
+    "deducted": true,
+    "finished": true,
+    "resultVisible": true,
+    "audioAfter": {
+      "decoded": 18,
+      "expected": 18,
+      "context": "running",
+      "history": [
+        {
+          "kind": "win",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 6379.4000000003725
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 7818
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 7870
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 8020.199999999255
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 8262.599999999627
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 8420
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9049.599999999627
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9049.599999999627
+        },
+        {
+          "kind": "soul_ready",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9552.099999999627
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9796.400000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9853.5
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9986.300000000745
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 10228
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 10386.300000000745
+        },
+        {
+          "kind": "us_arm",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 10459
+        },
+        {
+          "kind": "us_commit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 11657.800000000745
+        },
+        {
+          "kind": "us_impact",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 11912.699999999255
+        },
+        {
+          "kind": "shout",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 11912.800000000745
+        },
+        {
+          "kind": "smash",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 11912.800000000745
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 12019.900000000373
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 12261.5
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 12419.400000000373
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 13012.300000000745
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 13012.300000000745
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 13120
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 13361.900000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 13502.900000000373
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 14093.400000000373
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 14093.400000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 14202.900000000373
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 14444.599999999627
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 14840.900000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 14903.099999999627
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 15019.400000000373
+        },
+        {
+          "kind": "soul_ready",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 15381.900000000373
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 15626
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 15626
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 15736.300000000745
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16038.400000000373
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16038.5
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16102.699999999255
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16204.599999999627
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16792.599999999627
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16792.699999999255
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16902.900000000373
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 17144.800000000745
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 17144.900000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 17270
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 17897.599999999627
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 17897.699999999255
+        },
+        {
+          "kind": "net",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 17969.599999999627
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 18611.599999999627
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 18669.400000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 18802.900000000373
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 19044.800000000745
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 19202.800000000745
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 19780.300000000745
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 19780.400000000373
+        },
+        {
+          "kind": "net",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 19852.699999999255
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 20493.699999999255
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 20552.800000000745
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 20686
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 20927.599999999627
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 21069.300000000745
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 21676.599999999627
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 21676.599999999627
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 21785.900000000373
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 22027.300000000745
+        },
+        {
+          "kind": "net",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 22119.5
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 22405.300000000745
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 22405.300000000745
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 22469.199999999255
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 22569.400000000373
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 23161.400000000373
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 23161.400000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 23286
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 23528.699999999255
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 23685.699999999255
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 24292.099999999627
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 24292.099999999627
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 24402.5
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 24644
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 24785.699999999255
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 25359.099999999627
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 25359.099999999627
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 25469.300000000745
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 25710.900000000373
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 26108.400000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 26169.199999999255
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 26303.199999999255
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 26992.900000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 27052.599999999627
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 27186
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 27427.900000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 27586.199999999255
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 28215.900000000373
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 28216
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 28336.099999999627
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 28993.400000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 29052.699999999255
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 29186.199999999255
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 29428
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 29553.599999999627
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 30162.900000000373
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 30162.900000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 30286.599999999627
+        }
+      ],
+      "errors": []
+    },
+    "compact": {
+      "noScroll": true,
+      "panel": 260,
+      "gauge": {
+        "x": 305,
+        "y": 121,
+        "width": 52,
+        "height": 5,
+        "top": 121,
+        "right": 357,
+        "bottom": 126,
+        "left": 305
+      },
+      "advice": {
+        "x": 27.5,
+        "y": 74.25,
+        "width": 320,
+        "height": 35.75,
+        "top": 74.25,
+        "right": 347.5,
+        "bottom": 110,
+        "left": 27.5
+      },
+      "opponent": {
+        "x": 137.25,
+        "y": 108.98553466796875,
+        "width": 100.484375,
+        "height": 140.74884033203125,
+        "top": 108.98553466796875,
+        "right": 237.734375,
+        "bottom": 249.734375,
+        "left": 137.25
+      }
+    },
+    "errors": [],
+    "missing": [],
+    "requests": 0
+  },
+  "linn": {
+    "context": {
+      "opponent": "linn",
+      "level": 2,
+      "isSpecial": true,
+      "name": "LINN",
+      "style": "fast",
+      "profile": "backhand",
+      "hand": "left",
+      "us": true
+    },
+    "audio": {
+      "decoded": 18,
+      "expected": 18,
+      "context": "running",
+      "history": [],
+      "errors": []
+    },
+    "geometry": {
+      "gauge": {
+        "x": 320,
+        "y": 142.625,
+        "w": 52,
+        "h": 5,
+        "anchor": "fallback"
+      },
+      "adviceBottom": 131.640625,
+      "headTop": 143.73193359375,
+      "court": 521,
+      "panel": 310,
+      "viewport": 844,
+      "score": [
+        [
+          "18px",
+          "500",
+          34.25
+        ],
+        [
+          "18px",
+          "500",
+          34.25
+        ],
+        [
+          "18px",
+          "500",
+          56.75
+        ],
+        [
+          "18px",
+          "500",
+          56.75
+        ]
+      ],
+      "noScroll": true
+    },
+    "resultFace": "linn_loss",
+    "steps": [
+      {
+        "chargeBefore": 0,
+        "points": [
+          0,
+          1
+        ],
+        "charge": 33,
+        "finished": false
+      },
+      {
+        "chargeBefore": 33,
+        "points": [
+          0,
+          1
+        ],
+        "charge": 67,
+        "finished": false
+      },
+      {
+        "chargeBefore": 67,
+        "points": [
+          0,
+          3
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          0,
+          4
+        ],
+        "charge": 0,
+        "finished": false
+      },
+      {
+        "chargeBefore": 0,
+        "points": [
+          0,
+          4
+        ],
+        "charge": 33,
+        "finished": false
+      },
+      {
+        "chargeBefore": 33,
+        "points": [
+          0,
+          4
+        ],
+        "charge": 67,
+        "finished": false
+      },
+      {
+        "chargeBefore": 67,
+        "points": [
+          1,
+          4
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          1,
+          5
+        ],
+        "charge": 100,
+        "finished": false
+      },
+      {
+        "chargeBefore": 100,
+        "points": [
+          1,
+          6
+        ],
+        "charge": 100,
+        "finished": true
+      }
+    ],
+    "rainbow": "true",
+    "deducted": true,
+    "finished": true,
+    "resultVisible": true,
+    "audioAfter": {
+      "decoded": 18,
+      "expected": 18,
+      "context": "running",
+      "history": [
+        {
+          "kind": "win",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 5414
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 6912.60000000149
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 6964
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 7114.10000000149
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 7357.4000000003725
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 7497
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 8192.400000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 8248.10000000149
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 8380.700000001118
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 8622.400000000373
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 8622.5
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 8747
+        },
+        {
+          "kind": "soul_ready",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9113.200000001118
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9360.10000000149
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9360.10000000149
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9744.800000000745
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9744.900000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9797.200000001118
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 9897.700000001118
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 10216.5
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 10216.5
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 10280.60000000149
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 10363.700000001118
+        },
+        {
+          "kind": "us_arm",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 10470.60000000149
+        },
+        {
+          "kind": "us_commit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 11673
+        },
+        {
+          "kind": "us_impact",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 11935.200000001118
+        },
+        {
+          "kind": "shout",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 11935.200000001118
+        },
+        {
+          "kind": "smash",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 11935.200000001118
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 12080.800000000745
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 12324.700000001118
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 12463.700000001118
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 13159.400000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 13214.10000000149
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 13346.900000000373
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 13588.900000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 13730.5
+        },
+        {
+          "kind": "effort",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 14358.200000001118
+        },
+        {
+          "kind": "hit",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 14358.200000001118
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 14480.60000000149
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 14726.800000000745
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 14863.900000000373
+        },
+        {
+          "kind": "soul_ready",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 15250.800000000745
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 15498.900000000373
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 15647
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16323.200000001118
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16381.5
+        },
+        {
+          "kind": "net",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16463.700000001118
+        },
+        {
+          "kind": "us_impact",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16768.5
+        },
+        {
+          "kind": "smash",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16768.5
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16830.700000001118
+        },
+        {
+          "kind": "table",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 16930.400000000373
+        },
+        {
+          "kind": "soft",
+          "transport": "web-audio",
+          "detail": "",
+          "time": 17524.400000000373
+        }
+      ],
+      "errors": []
+    },
+    "compact": {
+      "noScroll": true,
+      "panel": 260,
+      "gauge": {
+        "x": 305,
+        "y": 121,
+        "width": 52,
+        "height": 5,
+        "top": 121,
+        "right": 357,
+        "bottom": 126,
+        "left": 305
+      },
+      "advice": {
+        "x": 27.5,
+        "y": 74.25,
+        "width": 320,
+        "height": 35.75,
+        "top": 74.25,
+        "right": 347.5,
+        "bottom": 110,
+        "left": 27.5
+      },
+      "opponent": {
+        "x": 140.5,
+        "y": 109.82243347167969,
+        "width": 93.984375,
+        "height": 139.9119415283203,
+        "top": 109.82243347167969,
+        "right": 234.484375,
+        "bottom": 249.734375,
+        "left": 140.5
+      }
+    },
+    "errors": [],
+    "missing": [],
+    "requests": 0
+  }
+}

@@ -1,0 +1,19 @@
+# Table Tennis Tamashii — Master Combat 1.0 (migration candidate)
+
+Static GitHub Pages site. `index.html` is the only game shell. No equipment UI. No build or npm needed. All JS/CSS/assets are external files, loaded via relative paths.
+
+- Default: Haru vs Lena (`./` or `index.html`).
+- Internal character test: `index.html?opponent=linn`. **This is not access control.** Anyone with a public Pages URL can access the LINN test and its files. Use the public-only package if this character must stay private.
+- Local test: `python3 -m http.server 8000` in this directory, then open `http://localhost:8000/`. Do not double-click index.html; audio fetch requires HTTP(S).
+- 6 points, single game, 3 player shots charge US, attributes 70. Approved Beta2R battle calculation and match lifecycle retained.
+- BGM disabled by default, optional at opening/menu, default 25% gain; original locally available v0.64 files included, not the later user-uploaded GitHub track.
+
+## Directory contract
+- `js/`: source and runtime are identical files; no bundled copy.
+- `css/`: styles in load order in index.html; historical cascade preserved to avoid regression; layout-system.css defines new layout tokens.
+- `assets/`: images, icons, audio, character materials; SHA-256 registry in `config/asset-registry.json`.
+- `config/`: release and asset inventory; registry JSON is a generated audit record, JS registry provides runtime paths.
+- `docs/`: migration, material use and known limitations.
+- `tests/`: static integrity test and actual recorded offline browser QA.
+
+Do not delete old repository content until it is backed up and you have verified this candidate at the actual GitHub URL and Safari. No remote changes were made.

@@ -1,0 +1,1554 @@
+{
+  "assets": {
+    "assets/audio/bgm/battle-boss.m4a": {
+      "sha256": "9d57a8cb5cc5d007a24d955c5eba020ab365f6ba93f7fcdfb9eaff4e80e44bdd",
+      "bytes": 1074039
+    },
+    "assets/audio/bgm/battle-main.m4a": {
+      "sha256": "bee44598b1c8e2e07c057383a28054c0ca928182a86be380428af2aa527e30ee",
+      "bytes": 1234109
+    },
+    "assets/audio/sfx/cine_action.wav": {
+      "sha256": "6d46c62aa60dd7b7d3890dd7cba57ce6a8a340090fe0432b1c514cfa5f9d1363",
+      "bytes": 34442
+    },
+    "assets/audio/sfx/cine_focus.wav": {
+      "sha256": "216b16e7937874a578a3709503e334891ec9779ae1e8a45f1909d051a27f2b68",
+      "bytes": 27386
+    },
+    "assets/audio/sfx/cine_react.wav": {
+      "sha256": "6fe42cb20394db0634632e92f3f3dfc4d64c8ec8974b8bc02fcced95d7ff4477",
+      "bytes": 13274
+    },
+    "assets/audio/sfx/cine_wipe.wav": {
+      "sha256": "c6c8f964a6b8e83228ef04149f23715900615230d614e884796640ffd4bfb223",
+      "bytes": 17684
+    },
+    "assets/audio/sfx/effort.wav": {
+      "sha256": "34a67b5f98186a112f227f996fae53b750be75a83a000152157f47750dc392fc",
+      "bytes": 2690
+    },
+    "assets/audio/sfx/hit.wav": {
+      "sha256": "a16889e51c8f9865081ecf159c5d2801d76b5b6e8c50b3399c4a9028d754de89",
+      "bytes": 2028
+    },
+    "assets/audio/sfx/loss.wav": {
+      "sha256": "e9ca69323ac40da8da7135a60ac3157dbb87b69e0abd23ac816c747127aad389",
+      "bytes": 7100
+    },
+    "assets/audio/sfx/net.wav": {
+      "sha256": "1636f721caadff27928e4ecdcb4503f2dc525563bcfa95d4bf1fb77d556d93e9",
+      "bytes": 3572
+    },
+    "assets/audio/sfx/score_reveal.wav": {
+      "sha256": "a45ca0dab3a097ec69759fb58224de83641bb80391060a82297ac177274fcf48",
+      "bytes": 15038
+    },
+    "assets/audio/sfx/shout.wav": {
+      "sha256": "890669fdbcb5521a19f6f9a4cdae75a1c03443d896cefb35a163fae29dfe3bf7",
+      "bytes": 4012
+    },
+    "assets/audio/sfx/smash.wav": {
+      "sha256": "0ce6156ff3f48d78ebe7610ea40b97e5326cddcba99b01b74cce4702b2b1e801",
+      "bytes": 2910
+    },
+    "assets/audio/sfx/soft.wav": {
+      "sha256": "6ebb3996bad9fe3807f70fe4217511e7a57b15b0c1c5b43faafcf3c9dac326e4",
+      "bytes": 1808
+    },
+    "assets/audio/sfx/soul_ready.wav": {
+      "sha256": "ca3882490e524aff838de733649f1ce9b61f08ec05c49bbc995fcac9ad7a9ced",
+      "bytes": 25622
+    },
+    "assets/audio/sfx/table.wav": {
+      "sha256": "07a03532be87fcabacf153c1bad02080ae83d97d94c9fc07ea380c230b7e0701",
+      "bytes": 2468
+    },
+    "assets/audio/sfx/us_arm.wav": {
+      "sha256": "cb16931bcdbd8d95722f6aa717e7a1973fa985c08fa2839a61f66f3b8d98c7e5",
+      "bytes": 11564
+    },
+    "assets/audio/sfx/us_commit.wav": {
+      "sha256": "ec30489bbda633a2fc2a73a045fe1cfbb56a629ac184db4effdcc1328d7d4256",
+      "bytes": 18284
+    },
+    "assets/audio/sfx/us_impact.wav": {
+      "sha256": "3fd60b4d269d1da905c780167d5e9b715ab5e06e6946ffb45ce1292a7dc13ae0",
+      "bytes": 19888
+    },
+    "assets/audio/sfx/win.wav": {
+      "sha256": "1489b5bb4b9ab9d658194d6eea7474b533900be659842c29bf6b3c7db6bb5912",
+      "bytes": 7540
+    },
+    "assets/characters/haru/backhand.webp": {
+      "sha256": "95e77d6726ee0c19e57be13496cf214e74c9c4e22ff371d5ae7cebc00ba4942f",
+      "bytes": 229850,
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    "assets/characters/haru/block.webp": {
+      "sha256": "c5139c058ec6891db2b2030e1c1c03ce9e95ddd3e1cb5e96bde98f8651abe5a3",
+      "bytes": 27214,
+      "nativeDimensions": [
+        555,
+        312
+      ]
+    },
+    "assets/characters/haru/celebration.webp": {
+      "sha256": "549e2d197ffd75b531083d38d0f45e148b21c3d7a15fa6a3227c41b1e36fa65d",
+      "bytes": 33108,
+      "nativeDimensions": [
+        558,
+        314
+      ]
+    },
+    "assets/characters/haru/celebrationAlt.webp": {
+      "sha256": "ef7d9950e4708c950037b23a5c18b665e69cf31611513df58c6d29db1dfa04c1",
+      "bytes": 314536,
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    "assets/characters/haru/defeat.webp": {
+      "sha256": "e4107364a8b901bd88d63b965386a1d7b2076c41735a1062de578615b5a934b1",
+      "bytes": 116118,
+      "nativeDimensions": [
+        965,
+        539
+      ]
+    },
+    "assets/characters/haru/focus.webp": {
+      "sha256": "4531763a13ef727e36467425eea38ef01b8c34a506e2a448c2464533b5f83e69",
+      "bytes": 37766,
+      "nativeDimensions": [
+        558,
+        313
+      ]
+    },
+    "assets/characters/haru/forehand.webp": {
+      "sha256": "f14f9650e5a2aa7c9ce25db380c07ca620f123eda67ea77e5d6eae593cda49a0",
+      "bytes": 295230,
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    "assets/characters/haru/haru.webp": {
+      "sha256": "837b9ae146debd5fc3f0de1a61579e5f6d2fd171c1f1c94c3e14d3d8363be9d1",
+      "bytes": 22242,
+      "nativeDimensions": [
+        280,
+        255
+      ]
+    },
+    "assets/characters/haru/lob.webp": {
+      "sha256": "57060b342ba0180b72c8a169eaa3ded98293298ba2d399f19515bdd714eedfb2",
+      "bytes": 21792,
+      "nativeDimensions": [
+        555,
+        312
+      ]
+    },
+    "assets/characters/haru/move-0.webp": {
+      "sha256": "1faa3b8f41ce18a43a4e616b440d4b3926fbe62bc1a6a9b20de6de6a3bb1ce65",
+      "bytes": 37502,
+      "nativeDimensions": [
+        480,
+        270
+      ]
+    },
+    "assets/characters/haru/move-1.webp": {
+      "sha256": "ba2fa39c9c6e04ebf41b246a0c4660bec9017d5960a3c787bfd7c2cbaa107a6d",
+      "bytes": 32154,
+      "nativeDimensions": [
+        480,
+        270
+      ]
+    },
+    "assets/characters/haru/move-10.webp": {
+      "sha256": "ceae9e90c45e615b5c55fbfdb01ba77d76215e504cacc78de58e99db62b506b5",
+      "bytes": 17334,
+      "nativeDimensions": [
+        480,
+        270
+      ]
+    },
+    "assets/characters/haru/move-2.webp": {
+      "sha256": "bf2b9e4960520de6516656602710a293d01746d7fe3f03b7d08fca7163bf5624",
+      "bytes": 21538,
+      "nativeDimensions": [
+        480,
+        270
+      ]
+    },
+    "assets/characters/haru/move-3.webp": {
+      "sha256": "10040a43253f959668f7a7cdabcd779ae665000292ee0c08f2ac0accc5d89248",
+      "bytes": 40502,
+      "nativeDimensions": [
+        480,
+        270
+      ]
+    },
+    "assets/characters/haru/move-4.webp": {
+      "sha256": "8f1d97c08602a7adcd21fe652a35b01d34b911bd6a89e12876b02b2b701c3b35",
+      "bytes": 20092,
+      "nativeDimensions": [
+        480,
+        270
+      ]
+    },
+    "assets/characters/haru/move-9.webp": {
+      "sha256": "464cc785d1e2e7e95663039e42b656c4504c7e8726325e5293770ee0ea350747",
+      "bytes": 39986,
+      "nativeDimensions": [
+        480,
+        270
+      ]
+    },
+    "assets/characters/haru/near.webp": {
+      "sha256": "e6d539d89a14cde5ca6b1d6b8002d683fb401099267502ffa1dee49785cc1835",
+      "bytes": 57514,
+      "nativeDimensions": [
+        480,
+        512
+      ]
+    },
+    "assets/characters/haru/near2.webp": {
+      "sha256": "9919a7c24542aa14cfc6e615d8a23b13319b0d40682307836a7a9758e01cffe0",
+      "bytes": 66970,
+      "nativeDimensions": [
+        480,
+        512
+      ]
+    },
+    "assets/characters/haru/near3.webp": {
+      "sha256": "b80f799f1c3f4cfdfcd10f1ec4346faaa951ed31f5fd3110edbaa874b6344fbc",
+      "bytes": 68182,
+      "nativeDimensions": [
+        576,
+        512
+      ]
+    },
+    "assets/characters/haru/near4.webp": {
+      "sha256": "c01a124fe9e870d9b21f412017e92998a3d4da91b0f655adfcc061e559533a04",
+      "bytes": 60178,
+      "nativeDimensions": [
+        480,
+        512
+      ]
+    },
+    "assets/characters/haru/near5.webp": {
+      "sha256": "4a2f7e075e7cf74891f6faa424bda022e5676a86d45683f581eff52ab005f183",
+      "bytes": 59682,
+      "nativeDimensions": [
+        440,
+        512
+      ]
+    },
+    "assets/characters/haru/near6.webp": {
+      "sha256": "d580c81a08793832aed5feef76b03f54a1143c0ab9c9cd6cc8100d4e5454187a",
+      "bytes": 69038,
+      "nativeDimensions": [
+        616,
+        512
+      ]
+    },
+    "assets/characters/haru/poses/pose-1.webp": {
+      "sha256": "7829b7c8efe457da7cc4b44be39d8a46ccc505fa3437478e81184b1f92eb668c",
+      "bytes": 52502,
+      "nativeDimensions": [
+        317,
+        482
+      ]
+    },
+    "assets/characters/haru/poses/pose-2.webp": {
+      "sha256": "4261179c1b32bb0511a4a7f364ab040c44c61e0c2873bb349c0ad2a3438fe0f2",
+      "bytes": 63500,
+      "nativeDimensions": [
+        392,
+        475
+      ]
+    },
+    "assets/characters/haru/poses/pose-3.webp": {
+      "sha256": "4ebe202b4c41ba5c56b0917ae7b10803b8a5096782575e186a74d2e673a2137e",
+      "bytes": 84996,
+      "nativeDimensions": [
+        500,
+        472
+      ]
+    },
+    "assets/characters/haru/poses/pose-4.webp": {
+      "sha256": "fdf6623a00ae94b155204faf99434cfef0d6640193aab5f337b0f94b51de8533",
+      "bytes": 54882,
+      "nativeDimensions": [
+        321,
+        481
+      ]
+    },
+    "assets/characters/haru/poses/pose-5.webp": {
+      "sha256": "bcdf91985bac6889a32a5e5aa7d5794f63ea90ad0de1da86c259451bc2b3888f",
+      "bytes": 58652,
+      "nativeDimensions": [
+        416,
+        488
+      ]
+    },
+    "assets/characters/haru/poses/pose-6.webp": {
+      "sha256": "5c1677776a479208325d5ef34703865205ad8158857f14ef3a4b7f62a4c4333d",
+      "bytes": 66004,
+      "nativeDimensions": [
+        500,
+        344
+      ]
+    },
+    "assets/characters/haru/push.webp": {
+      "sha256": "6174847bd45c757e4999e5bddd4d6d13daadf476403af13775ec4200991f1775",
+      "bytes": 28558,
+      "nativeDimensions": [
+        556,
+        311
+      ]
+    },
+    "assets/characters/haru/quick-0.webp": {
+      "sha256": "01d3ef0742c0140941d9709faf448a7904ad22507b0908104521a6011d9f0f85",
+      "bytes": 8366,
+      "nativeDimensions": [
+        176,
+        141
+      ]
+    },
+    "assets/characters/haru/quick-1.webp": {
+      "sha256": "32fcf7b0070bc3e9af6e4a47639e54f77e649d1a7c83f98f0de0d6bf195308a0",
+      "bytes": 8232,
+      "nativeDimensions": [
+        176,
+        141
+      ]
+    },
+    "assets/characters/haru/quick-2.webp": {
+      "sha256": "3b09ad3dc5934bc24933d2ba510d7687914d17f170e864e6102dc0ae74764bc9",
+      "bytes": 7706,
+      "nativeDimensions": [
+        176,
+        141
+      ]
+    },
+    "assets/characters/haru/quick-3.webp": {
+      "sha256": "a68f63243c774e488dab9deaf134e5d70d62a5973ed8a7e6c5e0349d8f6155aa",
+      "bytes": 7636,
+      "nativeDimensions": [
+        176,
+        141
+      ]
+    },
+    "assets/characters/haru/quick-4.webp": {
+      "sha256": "f940c5e317dae89676e21efa5022a0465c669d0ede0691403e47e1dc9d3ff80e",
+      "bytes": 7744,
+      "nativeDimensions": [
+        176,
+        141
+      ]
+    },
+    "assets/characters/haru/quick-5.webp": {
+      "sha256": "dfdc67483784c33e15d981ca9dec1c2e98a3902259238dcd80dfc3126a5c5df6",
+      "bytes": 8254,
+      "nativeDimensions": [
+        176,
+        141
+      ]
+    },
+    "assets/characters/haru/quick-6.webp": {
+      "sha256": "0a0d7cebb2065f3cbc94505fd76f197064e7878037b5f7f10b0038ddaf00635e",
+      "bytes": 8256,
+      "nativeDimensions": [
+        176,
+        141
+      ]
+    },
+    "assets/characters/haru/quick-7.webp": {
+      "sha256": "06ec3466f82172f5abba01217cd29ac250055a22f55e417420418f280dd02074",
+      "bytes": 8542,
+      "nativeDimensions": [
+        176,
+        141
+      ]
+    },
+    "assets/characters/haru/quick-8.webp": {
+      "sha256": "3512c97d505c6410d9cfc34186d5afb795655e7f2f5f5b766402c097d30e72ef",
+      "bytes": 8584,
+      "nativeDimensions": [
+        176,
+        141
+      ]
+    },
+    "assets/characters/haru/reactions/legacy-determined.webp": {
+      "sha256": "85cbd1d5d1ccef4c3db5938b04cdc85bc74f79dd0dfdf283928fbb5c095f6b7f",
+      "bytes": 122688,
+      "nativeDimensions": [
+        719,
+        706
+      ]
+    },
+    "assets/characters/haru/reactions/legacy-focus.webp": {
+      "sha256": "345c8f7f09a215b6d378824cd4084dd8354b52ce8c672eeef2b61d4806ff917e",
+      "bytes": 34826,
+      "nativeDimensions": [
+        480,
+        307
+      ]
+    },
+    "assets/characters/haru/reactions/legacy-loss.webp": {
+      "sha256": "dece0924bd3e5881c5f29a9b55960fd752a3bac91ab568acd813ab3ff09958fd",
+      "bytes": 44990,
+      "nativeDimensions": [
+        318,
+        405
+      ]
+    },
+    "assets/characters/haru/reactions/legacy-save.webp": {
+      "sha256": "f2f742a1ccd4bbc593cea844cb3a9dd79fd362a74031c062b39e75f5d05e9868",
+      "bytes": 20864,
+      "nativeDimensions": [
+        283,
+        256
+      ]
+    },
+    "assets/characters/haru/reactions/legacy-shout.webp": {
+      "sha256": "dab4b50341a23dfb5d7e11c93b6e0224f84bdf0afd1e0aeed8ce9e97345e50ff",
+      "bytes": 134144,
+      "nativeDimensions": [
+        685,
+        706
+      ]
+    },
+    "assets/characters/haru/reactions/legacy-strain.webp": {
+      "sha256": "4ba45c79d999ae5ad2f25ec5c734e631efa6ce8c237a79480ee015cbf483c035",
+      "bytes": 21514,
+      "nativeDimensions": [
+        284,
+        264
+      ]
+    },
+    "assets/characters/haru/reactions/legacy-victory.webp": {
+      "sha256": "6da786cb59efb049fbb52d9ac6b088560bb0833b1beb4be819f5cc971952fd7c",
+      "bytes": 130492,
+      "nativeDimensions": [
+        687,
+        720
+      ]
+    },
+    "assets/characters/haru/save.webp": {
+      "sha256": "e0266f0b1fd7d878b3265856747484cb8642f0fd3d506b04276c91c68caca142",
+      "bytes": 36080,
+      "nativeDimensions": [
+        557,
+        313
+      ]
+    },
+    "assets/characters/haru/serve-backhand.webp": {
+      "sha256": "747a7338681cec2c3e2fed1e4f6c86f5bd4e82085dd8f7bedd0c3a2257dd6018",
+      "bytes": 20612,
+      "nativeDimensions": [
+        480,
+        270
+      ]
+    },
+    "assets/characters/haru/serve-forehand.webp": {
+      "sha256": "c05b898efbbd104c2bbe7daee974eaeea08a692ddeea8d2deb74e0eceb58fa5e",
+      "bytes": 32428,
+      "nativeDimensions": [
+        480,
+        270
+      ]
+    },
+    "assets/characters/haru/serve-hook.webp": {
+      "sha256": "7689fdb6bc73da685ed2bede786405e3e8895851966be3aac76a4058e97db3e8",
+      "bytes": 23158,
+      "nativeDimensions": [
+        480,
+        270
+      ]
+    },
+    "assets/characters/haru/serve-reverse.webp": {
+      "sha256": "34cdf75bab1a1664ec813d34dbd8955330e8fefc9d0416e4d337847a534e026b",
+      "bytes": 21328,
+      "nativeDimensions": [
+        480,
+        270
+      ]
+    },
+    "assets/characters/haru/serveBack.webp": {
+      "sha256": "d2fa3e65085894195259db9e81a8415756c3e9ca118057690ba12b6d0fa1ae8c",
+      "bytes": 32790,
+      "nativeDimensions": [
+        557,
+        314
+      ]
+    },
+    "assets/characters/haru/serveFore.webp": {
+      "sha256": "3ee5f53ce7c27a3408ad412b9142b39a60237019f5b72a5ee27ce83b5d46bd72",
+      "bytes": 244332,
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    "assets/characters/haru/serveHook.webp": {
+      "sha256": "011e435e2105a044cf5677c1b540f07466a01daaf8909bbe808ff59db296cdcd",
+      "bytes": 35058,
+      "nativeDimensions": [
+        557,
+        314
+      ]
+    },
+    "assets/characters/haru/serveReverse.webp": {
+      "sha256": "b6fc7bc0d6f3cd5f52a4eef668b52caa19d67c5eb71e604822f9c79f4b16697b",
+      "bytes": 33864,
+      "nativeDimensions": [
+        558,
+        314
+      ]
+    },
+    "assets/characters/haru/smash.webp": {
+      "sha256": "c0c564b1fb888a3a0a32c88f39f6cda49700c71397282f6c3f45cd9400150b54",
+      "bytes": 263830,
+      "nativeDimensions": [
+        1672,
+        941
+      ]
+    },
+    "assets/characters/haru/victory.webp": {
+      "sha256": "b72a2797678e555f6e000991daf98e74770035c081b97b66c96984c29154e529",
+      "bytes": 148612,
+      "nativeDimensions": [
+        965,
+        541
+      ]
+    },
+    "assets/characters/haru/vs.webp": {
+      "sha256": "1a1d8c2652855bddd32b55ee273b1fc0ac5a717276fdec4f3d960575140e383b",
+      "bytes": 50782,
+      "nativeDimensions": [
+        384,
+        384
+      ]
+    },
+    "assets/characters/lena/attack.webp": {
+      "sha256": "bf5c5b6173400ff832e0e6ae3cce36921363bc32a390519905c7e48106d7ba3d",
+      "bytes": 21216,
+      "nativeDimensions": [
+        257,
+        162
+      ]
+    },
+    "assets/characters/lena/determined.webp": {
+      "sha256": "55380fb7b036810d59d51e71aa22510fe9321744123150e2a3fb2d48c7ad64e2",
+      "bytes": 20678,
+      "nativeDimensions": [
+        248,
+        162
+      ]
+    },
+    "assets/characters/lena/focus.webp": {
+      "sha256": "1a5ce4a45ed37489e84beea535745de8ad2ad7b91651ba736c5d6067f72bf0fe",
+      "bytes": 14120,
+      "nativeDimensions": [
+        184,
+        165
+      ]
+    },
+    "assets/characters/lena/legacy/far2.webp": {
+      "sha256": "43cb6a9d463474c25dd81e3f3327a9a5a323eb7617b08f43b5168e38c781ca5b",
+      "bytes": 70352,
+      "nativeDimensions": [
+        512,
+        512
+      ]
+    },
+    "assets/characters/lena/legacy/far3.webp": {
+      "sha256": "96dd199c083a71ae438631795812e93f82d00387d48e9b29744641f1d833785a",
+      "bytes": 75762,
+      "nativeDimensions": [
+        512,
+        512
+      ]
+    },
+    "assets/characters/lena/legacy/far4.webp": {
+      "sha256": "7ac828631339e99c63abd80740d60418912ba8686d9874951d6a3a196af2578d",
+      "bytes": 67196,
+      "nativeDimensions": [
+        512,
+        512
+      ]
+    },
+    "assets/characters/lena/legacy/lena.webp": {
+      "sha256": "b5537dea47f5cd12742d9e7d85dbb7b52ce2d1c3b2b288541dfc525dd232df64",
+      "bytes": 62582,
+      "nativeDimensions": [
+        512,
+        512
+      ]
+    },
+    "assets/characters/lena/legacy/lenaPortrait.webp": {
+      "sha256": "5a9592fb6dda4d1576e5d1a6232f800a5f0c4ae4dee281f9400cf836c19d1a14",
+      "bytes": 31600,
+      "nativeDimensions": [
+        498,
+        275
+      ]
+    },
+    "assets/characters/lena/loss.webp": {
+      "sha256": "1226d9b60c26453f8fc57544aa0e2d570cea2dffc4a3e96fca5e3eae1a5adbcd",
+      "bytes": 17374,
+      "nativeDimensions": [
+        256,
+        166
+      ]
+    },
+    "assets/characters/lena/poses/pose-1.webp": {
+      "sha256": "c4dafa71449f43d0280d570d31ad1de8dc990de87ea358a7e5df15151861f82c",
+      "bytes": 59096,
+      "nativeDimensions": [
+        251,
+        480
+      ]
+    },
+    "assets/characters/lena/poses/pose-2.webp": {
+      "sha256": "e82b0f8f07c6b7bd3e3a8e2d18c3de9358ba3fcc372bfa205f2fc6270244cb04",
+      "bytes": 66422,
+      "nativeDimensions": [
+        340,
+        475
+      ]
+    },
+    "assets/characters/lena/poses/pose-3.webp": {
+      "sha256": "cf860315b0126d62bb6da4b2f9ff7dec87f88ca7aa3c1ba096f2bbc7fb57d027",
+      "bytes": 74972,
+      "nativeDimensions": [
+        453,
+        475
+      ]
+    },
+    "assets/characters/lena/poses/pose-4.webp": {
+      "sha256": "d3c82e047f5de36630da551ec117c39d4025972eecf09b8a326973e5d87fc90c",
+      "bytes": 67678,
+      "nativeDimensions": [
+        373,
+        482
+      ]
+    },
+    "assets/characters/lena/reactions/legacy-focus.webp": {
+      "sha256": "72e3db9b1312221abf4dfbbc19817dcbca5516bac9e0f5312f1209eabcec0e86",
+      "bytes": 78978,
+      "nativeDimensions": [
+        470,
+        275
+      ]
+    },
+    "assets/characters/lena/reactions/legacy-strain.webp": {
+      "sha256": "d742090b81501ccfd3f83b9ef41097c1e6cd4efdd4fd378a918d03b2e4f3d70e",
+      "bytes": 70672,
+      "nativeDimensions": [
+        317,
+        214
+      ]
+    },
+    "assets/characters/lena/save.webp": {
+      "sha256": "77b19f03d28b2eb374232e5e119e2c454815c72712028463637659a777e1db3e",
+      "bytes": 18480,
+      "nativeDimensions": [
+        257,
+        152
+      ]
+    },
+    "assets/characters/lena/serve.webp": {
+      "sha256": "d64991fece18310b5eaea8f93a1d7aa72b0d7e29422c0961dd7ecaf1cce87c0b",
+      "bytes": 18120,
+      "nativeDimensions": [
+        248,
+        165
+      ]
+    },
+    "assets/characters/lena/strain.webp": {
+      "sha256": "7726493481e2e45e8c49da6d9ab10caff6d637db03b334cb3413ae4ac59bfe15",
+      "bytes": 17648,
+      "nativeDimensions": [
+        249,
+        151
+      ]
+    },
+    "assets/characters/lena/victory.webp": {
+      "sha256": "dc209f96086b92ab35b68aa549b3ed91a08a3a02322d8fe2590e0691d16bc8c5",
+      "bytes": 21042,
+      "nativeDimensions": [
+        249,
+        166
+      ]
+    },
+    "assets/characters/lena/vs.webp": {
+      "sha256": "afe971738f4e11f77d51f3616be6c892a8243fb37ba906c533523095fe3c854a",
+      "bytes": 32726,
+      "nativeDimensions": [
+        384,
+        384
+      ]
+    },
+    "assets/characters/linn/poses/linn_block.webp": {
+      "sha256": "7d6210b24284e3e19824db7d6f34121fb3e7033a83fb3cbc21eb778df83966c5",
+      "bytes": 42946,
+      "nativeDimensions": [
+        380,
+        487
+      ]
+    },
+    "assets/characters/linn/poses/linn_forehand.webp": {
+      "sha256": "39b7290d99ecb05b5c024ebdca50b270fca21f2db168bbd68fea7e750159e207",
+      "bytes": 42608,
+      "nativeDimensions": [
+        460,
+        486
+      ]
+    },
+    "assets/characters/linn/poses/linn_ready.webp": {
+      "sha256": "a9195b09f91c127f47195e4d5306e1400789cd282c44a189de2a7d02195d3a58",
+      "bytes": 39474,
+      "nativeDimensions": [
+        326,
+        487
+      ]
+    },
+    "assets/characters/linn/poses/linn_recovery.webp": {
+      "sha256": "73fb1ec586ff0cdd2e1686eb0f0374e27bca6ec0727f2450826cc258dafce506",
+      "bytes": 40918,
+      "nativeDimensions": [
+        395,
+        486
+      ]
+    },
+    "assets/characters/linn/reactions/calm.webp": {
+      "sha256": "dc3305db640c874e8a73ca7922aa6cb9768469b84ac6e67db8048f91bb7f0b62",
+      "bytes": 19448,
+      "nativeDimensions": [
+        251,
+        236
+      ]
+    },
+    "assets/characters/linn/reactions/master.webp": {
+      "sha256": "85d85d6175a50e32dacfe99d51a1031034645f08cfcdaf2008d7419e2c881467",
+      "bytes": 18362,
+      "nativeDimensions": [
+        240,
+        226
+      ]
+    },
+    "assets/characters/linn/reactions/shout.webp": {
+      "sha256": "3e7a410dfb6ff88431cd1e5085262cf905783aa43326460ff945537418aa3ea8",
+      "bytes": 19658,
+      "nativeDimensions": [
+        227,
+        233
+      ]
+    },
+    "assets/characters/linn/reactions/strain.webp": {
+      "sha256": "48c929bbf466b4cf846b74f4ad284b0ce98d048d83c54d5cac3c66e24c3a9a90",
+      "bytes": 19190,
+      "nativeDimensions": [
+        240,
+        233
+      ]
+    },
+    "assets/characters/nagi/nagi.webp": {
+      "sha256": "b92fc85561548e29444b9b728ba26d05efa4e63fc07a8ba6ccddb2a606d5eec1",
+      "bytes": 17470,
+      "nativeDimensions": [
+        228,
+        256
+      ]
+    },
+    "assets/characters/nagi/nagiTransparent.webp": {
+      "sha256": "27e41c34e3c528151712f58c5da3fa8bc9855a39ce3c09f5b0ecdb32d6d1fa27",
+      "bytes": 19184,
+      "nativeDimensions": [
+        228,
+        256
+      ]
+    },
+    "assets/icons/01f05c7ad56c1bbb.svg": {
+      "sha256": "01f05c7ad56c1bbb94f228ec0d98dbe6689ed0409199d3e8c6686ee05a98efe5",
+      "bytes": 1180
+    },
+    "assets/icons/0639e3cd5264e7ab.svg": {
+      "sha256": "0639e3cd5264e7abedc02b8b2d761c5e6b6d14995f6fb2a9fe83c139780fc224",
+      "bytes": 1342
+    },
+    "assets/icons/0b9cdb35974b6da1.svg": {
+      "sha256": "0b9cdb35974b6da19b0fa8d50073393872d042c19e62ed978f4541087c66236e",
+      "bytes": 1235
+    },
+    "assets/icons/0c82937f86e8a3b3.svg": {
+      "sha256": "0c82937f86e8a3b360e9c4b5727193dbc8f8983acfc66da41d90e1c1671d1556",
+      "bytes": 379
+    },
+    "assets/icons/1716f833a09db191.svg": {
+      "sha256": "1716f833a09db191dd7d926081336d32a05b9b261ae7a085b69213f2d7b6b59a",
+      "bytes": 1001
+    },
+    "assets/icons/195619ba8e6d910b.svg": {
+      "sha256": "195619ba8e6d910bf2b93bf91c224776d3232ab2c3d62cc4d5c7cd1a16cf471a",
+      "bytes": 2894
+    },
+    "assets/icons/219dcecba2bc8669.svg": {
+      "sha256": "219dcecba2bc866996b1e87671f574c2cf2680bb6151825e106d0891639d7226",
+      "bytes": 1180
+    },
+    "assets/icons/22e3145b48338ffd.svg": {
+      "sha256": "22e3145b48338ffd4ced045db4e2f70f5ae69aa7f92b6a9ca798d7838814debd",
+      "bytes": 727
+    },
+    "assets/icons/2c343daf24d36599.svg": {
+      "sha256": "2c343daf24d365991bb18e93d17622b3a0d9e7c41a6475b065b322b55bedebc3",
+      "bytes": 2894
+    },
+    "assets/icons/3297686a432d7ac2.svg": {
+      "sha256": "3297686a432d7ac2a6b2f77c96a1e33ec42220741304ded1349ad88b8bcc4cad",
+      "bytes": 425
+    },
+    "assets/icons/34402498b0def695.svg": {
+      "sha256": "34402498b0def69586698a24a2b34fdfa084849995e449b7219974ccfb375407",
+      "bytes": 413
+    },
+    "assets/icons/4b334aea3628e840.svg": {
+      "sha256": "4b334aea3628e8401ea9a8e3e68f7be6603251ce547b32f890b200bb0244c636",
+      "bytes": 3277
+    },
+    "assets/icons/5015609232beec8f.svg": {
+      "sha256": "5015609232beec8f48e2cfcf7b42686414e42c471ac67d6a5af55a8e53c455db",
+      "bytes": 335
+    },
+    "assets/icons/51bac7d9deefe1d3.svg": {
+      "sha256": "51bac7d9deefe1d3bb5d522265a7abef1eb42a627435d83eb09f81194c3e47f0",
+      "bytes": 1181
+    },
+    "assets/icons/614edbadc2a5ab3b.svg": {
+      "sha256": "614edbadc2a5ab3b9635f868a51651f91b0111beb79371d9b2fc391d3b087571",
+      "bytes": 776
+    },
+    "assets/icons/62062bba81e93a09.svg": {
+      "sha256": "62062bba81e93a0954b4bfa6dd47cbe914adcf96db8d88b23ccfae437328eece",
+      "bytes": 1180
+    },
+    "assets/icons/63980a5297b297ca.svg": {
+      "sha256": "63980a5297b297ca915227d585db2333bd0f68f61de367b90752a8b7d3daaa2a",
+      "bytes": 277
+    },
+    "assets/icons/63ddd9f2f56b1114.svg": {
+      "sha256": "63ddd9f2f56b1114b68b67db83c23fb8943a465a694f19f724f014a76b1808dc",
+      "bytes": 334
+    },
+    "assets/icons/66c597150a846537.svg": {
+      "sha256": "66c597150a8465377e211d666a6e130142dcf1328431b415704d790e73c4f5ff",
+      "bytes": 1159
+    },
+    "assets/icons/69f781225c33ccbb.svg": {
+      "sha256": "69f781225c33ccbb8e6bac44d92e87c548aee78c8fc5c96687f4594e9755f9c0",
+      "bytes": 727
+    },
+    "assets/icons/6a063665352c0f19.svg": {
+      "sha256": "6a063665352c0f19c460f2008474edde16c776701d9bcb4ea95ab5dc7311c5c5",
+      "bytes": 727
+    },
+    "assets/icons/6a86a9d64ad51caa.svg": {
+      "sha256": "6a86a9d64ad51caa30ef986a78dbeb95336c20ac80baf230c92ea5afd7463b4b",
+      "bytes": 3277
+    },
+    "assets/icons/6cfa7b28cedbdcc0.svg": {
+      "sha256": "6cfa7b28cedbdcc016e71a054ee7530b9bf7c3aa093a7ee66b9672fc035d3c7b",
+      "bytes": 850
+    },
+    "assets/icons/76ea40a89d2a0c7d.svg": {
+      "sha256": "76ea40a89d2a0c7dc30a7a0e324ab5a25f9d297b9b65e5d66b00544e86efb857",
+      "bytes": 426
+    },
+    "assets/icons/7b9637a60b861888.svg": {
+      "sha256": "7b9637a60b861888539643ce3874a7b73b5013a7d4fe969993fd4900b276bfed",
+      "bytes": 372
+    },
+    "assets/icons/7de6fe048ca1caa0.svg": {
+      "sha256": "7de6fe048ca1caa0378bdccbc849e262dadd816588fd008f35b1a9d6f32103a7",
+      "bytes": 1162
+    },
+    "assets/icons/8243added838403b.svg": {
+      "sha256": "8243added838403b792beef345e0834a9478f28db2f16083af9556dc6fbd0189",
+      "bytes": 1045
+    },
+    "assets/icons/85bb1c2b910a4963.svg": {
+      "sha256": "85bb1c2b910a496353c74c72cc9a881c18c19824e89ab8087b2f14da3d55dca6",
+      "bytes": 372
+    },
+    "assets/icons/87b3484e4f2b370f.svg": {
+      "sha256": "87b3484e4f2b370fed8b238b363869db61fe3b7621a20e418c46e2707c0eb7c8",
+      "bytes": 335
+    },
+    "assets/icons/89cfe0461b6af14b.svg": {
+      "sha256": "89cfe0461b6af14b1e9b97826be102d875dcdcc4e2a2995d5aac984bf39a22fb",
+      "bytes": 291
+    },
+    "assets/icons/8edc8f971c2e40cf.svg": {
+      "sha256": "8edc8f971c2e40cf22ffdb7ae1000d6d99e2250ca7487d7cabaeab40322f6e65",
+      "bytes": 1179
+    },
+    "assets/icons/91f319d1b5421ece.svg": {
+      "sha256": "91f319d1b5421ece8b5e43df05bdd2ee2e6d2a92522ebead15c20dec30f6ce6f",
+      "bytes": 1162
+    },
+    "assets/icons/949462de7afc3986.svg": {
+      "sha256": "949462de7afc398625c2dbf14683d197cea1e682c11cc72ddb3c1fc46896134f",
+      "bytes": 776
+    },
+    "assets/icons/962e78b16c9869db.svg": {
+      "sha256": "962e78b16c9869db4e5b2671253367231564e94d66197aca01942663a246ec86",
+      "bytes": 1162
+    },
+    "assets/icons/97d27602c390aba4.svg": {
+      "sha256": "97d27602c390aba4200d7a8539d8b0b404209bbbc33a24f96f971e14f3b8a7f1",
+      "bytes": 1411
+    },
+    "assets/icons/9b317f8e5f67787c.svg": {
+      "sha256": "9b317f8e5f67787c3b75d65db5d2fad6aeb72eaa3b201f5ae4a9512d4a985735",
+      "bytes": 335
+    },
+    "assets/icons/9bd9f5151198476d.svg": {
+      "sha256": "9bd9f5151198476d242aa5bd2d89771c0c5bc363ec45ccf78fdd7b22dc831d8a",
+      "bytes": 1342
+    },
+    "assets/icons/a03aed45ba8ad50f.svg": {
+      "sha256": "a03aed45ba8ad50fb8fb3d8c755e1f476da4761b70f0ff8b42cf692e3946489b",
+      "bytes": 1159
+    },
+    "assets/icons/a2f198138f870eb2.svg": {
+      "sha256": "a2f198138f870eb2e4ca528564119295641066753e53186387c6ca15671e2e2d",
+      "bytes": 334
+    },
+    "assets/icons/a32776c3dcde446f.svg": {
+      "sha256": "a32776c3dcde446f5cbd7753764bb8d6455d75611b931071ba3f24cd58e0666e",
+      "bytes": 970
+    },
+    "assets/icons/a5a54cab417743e3.svg": {
+      "sha256": "a5a54cab417743e3d32fc5adb194949a5766b513d2e4214ea3ec8138483bd35d",
+      "bytes": 321
+    },
+    "assets/icons/ac8dcc2d7df0da7d.svg": {
+      "sha256": "ac8dcc2d7df0da7d90171faa43f072c4b0826478f543b4a36b4363056c1d77fe",
+      "bytes": 1007
+    },
+    "assets/icons/bd6e64e9552c50a3.svg": {
+      "sha256": "bd6e64e9552c50a32ff0780f51258a8235897952633c259d4778de2133712a51",
+      "bytes": 563
+    },
+    "assets/icons/c2bc5c4a51c662e7.svg": {
+      "sha256": "c2bc5c4a51c662e70c2163851779b5fcf548d9e33db75541ac3fd417ccffc2fd",
+      "bytes": 1159
+    },
+    "assets/icons/cef745ac7abe29d0.svg": {
+      "sha256": "cef745ac7abe29d01aafa9149ba63fd0ee937927af88eedadb0450c7292f4d2f",
+      "bytes": 1204
+    },
+    "assets/icons/d0a72e33fb35b3ae.svg": {
+      "sha256": "d0a72e33fb35b3ae49f0a01023289c245958d2cdcdfdd5ed0eca5fa96e6fd782",
+      "bytes": 340
+    },
+    "assets/icons/d3464887b8542756.svg": {
+      "sha256": "d3464887b85427565b82e859ad0f423fd51dde4a812622eb74a7033b88d97f42",
+      "bytes": 372
+    },
+    "assets/icons/d37a2fad9aefbce6.svg": {
+      "sha256": "d37a2fad9aefbce6f1e9cf227556d07e6f38057217951b0da3489203e057412a",
+      "bytes": 1105
+    },
+    "assets/icons/d84caa0de752cf79.svg": {
+      "sha256": "d84caa0de752cf798e90cd6de469f48f64d7741c7bfc8abd30d05798801ca73d",
+      "bytes": 1055
+    },
+    "assets/icons/e7162e28c66c8815.svg": {
+      "sha256": "e7162e28c66c8815b4158fc784e3fa3e72e238d13858fcebc6cd09aa51245182",
+      "bytes": 1225
+    },
+    "assets/icons/eeaa3e4ce7863493.svg": {
+      "sha256": "eeaa3e4ce7863493c6146acd3d2364cf9e2d6708cc17cdd861d0b75f05e38b40",
+      "bytes": 1233
+    },
+    "assets/icons/f6cb6895e2f7313d.svg": {
+      "sha256": "f6cb6895e2f7313d31528d306a2f7d44b7ab79178998c7a648e335da805cc367",
+      "bytes": 425
+    },
+    "assets/icons/f6ccdd037490d943.svg": {
+      "sha256": "f6ccdd037490d943dde31d7cc42c18e7e36a0f604a37716e6e9d7888b15aba36",
+      "bytes": 312
+    },
+    "assets/icons/fd6cb0663f76a1c4.svg": {
+      "sha256": "fd6cb0663f76a1c4e31afea12c356a8dbbfa689024eb42ce9188ca5e3c6e1921",
+      "bytes": 341
+    },
+    "assets/icons/ff9f57e115bdc8d4.svg": {
+      "sha256": "ff9f57e115bdc8d4111afe6c27f0728a9fcbe926ff4b722683f7c1cd6366a995",
+      "bytes": 426
+    },
+    "assets/images/047e67fc5d1f81dc.webp": {
+      "sha256": "828c51598d70e5ff5c0783bb4b5f4f2fd8e46e6bede874a8ccacf565a6f3b18b",
+      "bytes": 2354,
+      "nativeDimensions": [
+        290,
+        174
+      ]
+    },
+    "assets/images/0af2c20a813809c4.webp": {
+      "sha256": "2e2006826128adb418b549d8d28ca05b976d3eb6a4778aab5e23385be0aecd27",
+      "bytes": 3380,
+      "nativeDimensions": [
+        300,
+        167
+      ]
+    },
+    "assets/images/1142231c514376e7.webp": {
+      "sha256": "d2dd5ce65daa7d79a7cdd62355b1f1d2c784435098367054252393c9d1f9f3d4",
+      "bytes": 3314,
+      "nativeDimensions": [
+        300,
+        173
+      ]
+    },
+    "assets/images/1478613ef82e10d9.webp": {
+      "sha256": "a2f9379d6a91a590c86eeb8d083830a84e61b2869b4c7754dda333098a2b8f11",
+      "bytes": 6958,
+      "nativeDimensions": [
+        148,
+        242
+      ]
+    },
+    "assets/images/19d1aea15a211791.webp": {
+      "sha256": "8d8c13e2d922722de9df3798ee35e111ea93e003aaa4b2e1582d9c41bedb1f54",
+      "bytes": 2374,
+      "nativeDimensions": [
+        290,
+        174
+      ]
+    },
+    "assets/images/1bf93988005602b3.webp": {
+      "sha256": "daafc185bf43f093f49558956426413b3f256a9bc27cfb16b945ddc6986c8524",
+      "bytes": 2368,
+      "nativeDimensions": [
+        290,
+        174
+      ]
+    },
+    "assets/images/1d23f7cab964f921.webp": {
+      "sha256": "ab439c962f2a63d148bf6f0ebe719af3292ecbebe0be9d9b1c2cbcd3ed476334",
+      "bytes": 23514,
+      "nativeDimensions": [
+        240,
+        270
+      ]
+    },
+    "assets/images/27235c91c6ddb390.webp": {
+      "sha256": "5380e731afa01f1174c43408a787bf4ba01cca64392ae4c40073f162ec5bf829",
+      "bytes": 16776,
+      "nativeDimensions": [
+        240,
+        270
+      ]
+    },
+    "assets/images/291b0b0355fdc877.webp": {
+      "sha256": "0a9790b2e02752fcf0279f4acf73545fe0cd7ab7fb28bdd183d400a71e4d5d40",
+      "bytes": 7426,
+      "nativeDimensions": [
+        125,
+        141
+      ]
+    },
+    "assets/images/29be46f859e9b0b9.webp": {
+      "sha256": "0c63ee0596539de64f4c5fa268e34fe7652d425561905b7adc46308f72090fc2",
+      "bytes": 7170,
+      "nativeDimensions": [
+        125,
+        141
+      ]
+    },
+    "assets/images/341fd91129ed5a2a.webp": {
+      "sha256": "88fee4fe362ca65ebdeefc87b3ecb944d5601028ba8e6c29f04f35ccb6b1cf8a",
+      "bytes": 18966,
+      "nativeDimensions": [
+        240,
+        270
+      ]
+    },
+    "assets/images/366ea6e25eae6d5a.webp": {
+      "sha256": "07c2955a901dbf580706bbbf574a0556de4b92a1d447d578d6ae7f250f1df6ba",
+      "bytes": 2358,
+      "nativeDimensions": [
+        290,
+        174
+      ]
+    },
+    "assets/images/3f6eb4d3e888edd2.webp": {
+      "sha256": "1fb5902ede99352e59becfb9aa7898ef8e9a4a6d49af79e3fc47cc323fa32fa9",
+      "bytes": 2922,
+      "nativeDimensions": [
+        201,
+        94
+      ]
+    },
+    "assets/images/4329614a465691e2.webp": {
+      "sha256": "4d85786299f2e7dfa3f47a5f2effd989c36b33e0c6719c0ad37b6a99314b88a7",
+      "bytes": 6886,
+      "nativeDimensions": [
+        125,
+        141
+      ]
+    },
+    "assets/images/4a9231376e4a8f33.webp": {
+      "sha256": "375dd90610ab14c98f441a79fdc86b183c82e099cc815ee85524b5731d4fcfa3",
+      "bytes": 6700,
+      "nativeDimensions": [
+        205,
+        190
+      ]
+    },
+    "assets/images/4e27234df750fe78.webp": {
+      "sha256": "74cc1e20c14134d4dec3efc6b36ee642b52ea56b5d80b491426e92ec81489a09",
+      "bytes": 4086,
+      "nativeDimensions": [
+        133,
+        106
+      ]
+    },
+    "assets/images/528477c8e8006569.webp": {
+      "sha256": "beabc77ee9217ff74f12bf275ebb1354e8bb60b1fc37e5e74544d1c660a9326f",
+      "bytes": 21276,
+      "nativeDimensions": [
+        240,
+        270
+      ]
+    },
+    "assets/images/5c818bc8051beaa3.webp": {
+      "sha256": "2ed179e74762d38ce93b066717a19d57e91c14e4b5b52b84f68a14669fbaee66",
+      "bytes": 19922,
+      "nativeDimensions": [
+        240,
+        270
+      ]
+    },
+    "assets/images/604ad994986f1446.webp": {
+      "sha256": "0c6b3854974a4cce7ef13cfe67d9f2953104714153618d633a93ed71b0453f49",
+      "bytes": 7272,
+      "nativeDimensions": [
+        125,
+        141
+      ]
+    },
+    "assets/images/6a80e4ed1855043a.webp": {
+      "sha256": "9818f5d27b531a1a15fbaf65fbc82c05c0699ec2f512c7505b82f30a938c5fed",
+      "bytes": 4624,
+      "nativeDimensions": [
+        270,
+        133
+      ]
+    },
+    "assets/images/6f89f9043be37cbd.webp": {
+      "sha256": "2f56f60ce19e075d26365c4cf94e8a950c38accfb1f6c571404a1faf7f3a9466",
+      "bytes": 8082,
+      "nativeDimensions": [
+        210,
+        165
+      ]
+    },
+    "assets/images/7b08e2fd38efc2c3.webp": {
+      "sha256": "0aefd6b41c58681003e717ff72ce71e8e74eaa3e978770317e919baea69996c1",
+      "bytes": 3494,
+      "nativeDimensions": [
+        270,
+        133
+      ]
+    },
+    "assets/images/87576f59f1e653c0.webp": {
+      "sha256": "e51da69e7bc12ef970b72268d365d764f25c7906e20740ba9971e16e3eda339b",
+      "bytes": 6814,
+      "nativeDimensions": [
+        205,
+        190
+      ]
+    },
+    "assets/images/8df127583f02a30d.webp": {
+      "sha256": "73cc234555868ee8f99f2f032288d3e595a7b6bdd738ccf7e4d9418fc5f064f4",
+      "bytes": 23724,
+      "nativeDimensions": [
+        240,
+        270
+      ]
+    },
+    "assets/images/91363d611551910d.webp": {
+      "sha256": "a9e19019568eef3ec422371958c3e48c0719aba6a81c8fc2d85b0efe359cbcf3",
+      "bytes": 4554,
+      "nativeDimensions": [
+        270,
+        133
+      ]
+    },
+    "assets/images/91aad0af028d23e5.webp": {
+      "sha256": "c1d746260424a048c1ee536d8e0db2cd80acd6984a296da2c329d0a56dad1eaf",
+      "bytes": 7124,
+      "nativeDimensions": [
+        125,
+        141
+      ]
+    },
+    "assets/images/9244423f2e1b0116.webp": {
+      "sha256": "40904273cc827812bf776e4ee99b9dbff487440df6290905b2e7d0a41b0f72d4",
+      "bytes": 17536,
+      "nativeDimensions": [
+        240,
+        270
+      ]
+    },
+    "assets/images/9766f252355ac457.webp": {
+      "sha256": "9efba0cf72d52399d1ed7192420c8be7f8cb194bc3f9099289f710ed26b86f6e",
+      "bytes": 11930,
+      "nativeDimensions": [
+        240,
+        270
+      ]
+    },
+    "assets/images/9a8c7422cb1702d8.webp": {
+      "sha256": "f458123bd99629beef17bba7e365a362afa04a1410fb3628ca963c69970b3a02",
+      "bytes": 6916,
+      "nativeDimensions": [
+        125,
+        141
+      ]
+    },
+    "assets/images/a4e68b04928d781e.webp": {
+      "sha256": "165bafc1a2febacc69010d215cd3af2def81a4700dcacfbc15c469711ba3c398",
+      "bytes": 6780,
+      "nativeDimensions": [
+        148,
+        242
+      ]
+    },
+    "assets/images/a4e840f1dd450266.webp": {
+      "sha256": "5f060b739515a256221d535b8b090302e64360d983801f80f3890b11bdaca3ae",
+      "bytes": 7066,
+      "nativeDimensions": [
+        125,
+        141
+      ]
+    },
+    "assets/images/b6c6a0891c2ef51d.webp": {
+      "sha256": "b315ee3cbed4916cf6420451923b881a0de4325c3b127560b8d5d47ea8c9edbb",
+      "bytes": 27568,
+      "nativeDimensions": [
+        240,
+        270
+      ]
+    },
+    "assets/images/bc422d54c07679fc.webp": {
+      "sha256": "7647cd2aa56faed47268177f697391e7a7e709121644b7447ae61dcbda460ac1",
+      "bytes": 4562,
+      "nativeDimensions": [
+        261,
+        94
+      ]
+    },
+    "assets/images/c01485632114e5ba.webp": {
+      "sha256": "706ff095bab2347e8b24f3751422cba7f613ae81dbca2485a56ea81c15c064c5",
+      "bytes": 18280,
+      "nativeDimensions": [
+        240,
+        270
+      ]
+    },
+    "assets/images/c3e7dca7b6956434.webp": {
+      "sha256": "ddca442c75b59c2a6160373bd33584a6646e9b7f262a1fd73d39bf19e69851e2",
+      "bytes": 12394,
+      "nativeDimensions": [
+        252,
+        180
+      ]
+    },
+    "assets/images/c477dca14d7b2be5.webp": {
+      "sha256": "cf94e5b76c631b792fd3b2241900b55a3e6dc4f27c4b7b4a72000f6faefe6181",
+      "bytes": 4944,
+      "nativeDimensions": [
+        162,
+        159
+      ]
+    },
+    "assets/images/c9e98fef33e395ee.webp": {
+      "sha256": "84da857899d0119eb9c093ac3c0b0db693da3038802654937efa28dfc2c16ce4",
+      "bytes": 3738,
+      "nativeDimensions": [
+        231,
+        94
+      ]
+    },
+    "assets/images/cae899f59f5863d3.webp": {
+      "sha256": "0d5cee3f4e97af7d76d999f2e94a1f35e9633272834b296880811703a3277c73",
+      "bytes": 7752,
+      "nativeDimensions": [
+        125,
+        141
+      ]
+    },
+    "assets/images/cd8589f4e65fb45a.webp": {
+      "sha256": "134f084ee90c6b2da7bff933805727641b41c0aa0f552521f65c5233edbe2a03",
+      "bytes": 27826,
+      "nativeDimensions": [
+        317,
+        214
+      ]
+    },
+    "assets/images/d6a7de9964a8ffe0.webp": {
+      "sha256": "6b3cf449509ac261a63207a06b154f007596e45afc38e8f45855384b3d60e5c6",
+      "bytes": 6334,
+      "nativeDimensions": [
+        243,
+        173
+      ]
+    },
+    "assets/images/d6e8b61ae96a17cb.webp": {
+      "sha256": "36249dd444f20d733e1c17ce9bcc49af64b4b7185c5a476bb642138bcb66fc41",
+      "bytes": 27742,
+      "nativeDimensions": [
+        240,
+        270
+      ]
+    },
+    "assets/images/dd13f1eb61569022.webp": {
+      "sha256": "cda715463cf6b6fe4529c5b50eb4e13beb53a343402cde393712bb74cf13a80f",
+      "bytes": 2336,
+      "nativeDimensions": [
+        290,
+        174
+      ]
+    },
+    "assets/images/ef5b8eb3f1ded5bb.webp": {
+      "sha256": "d8f3d1959a83811a792f61f66737a050b8cafe48b0bf106ae70c726c44a93c69",
+      "bytes": 2390,
+      "nativeDimensions": [
+        290,
+        174
+      ]
+    },
+    "assets/images/fcdbdc1baeecbc59.webp": {
+      "sha256": "6dfecca95ed877e26b47a74e18d5fa70da8a722fffede5d35cf7f1fc578fa5e1",
+      "bytes": 7390,
+      "nativeDimensions": [
+        125,
+        141
+      ]
+    },
+    "assets/venue/gym-main.webp": {
+      "sha256": "e00ee5c74341989080af5a22079a960859e8d424888826503f1cd0c976f3d19b",
+      "bytes": 194786,
+      "nativeDimensions": [
+        950,
+        1187
+      ]
+    }
+  },
+  "legacyArtIds": {
+    "0029d4a62d75dd9a": "assets/characters/haru/serveReverse.webp",
+    "026158a5f232db89": "assets/characters/haru/victory.webp",
+    "02a298f9a455186d": "assets/characters/haru/defeat.webp",
+    "031f2c7b48fa869a": "assets/characters/haru/near3.webp",
+    "047e67fc5d1f81dc": "assets/images/047e67fc5d1f81dc.webp",
+    "0a68dc594e569e5f": "assets/characters/haru/near6.webp",
+    "0af2c20a813809c4": "assets/images/0af2c20a813809c4.webp",
+    "0cb5899090a3cebd": "assets/characters/lena/poses/pose-4.webp",
+    "1142231c514376e7": "assets/images/1142231c514376e7.webp",
+    "1478613ef82e10d9": "assets/images/1478613ef82e10d9.webp",
+    "18c9bd8974e46f84": "assets/characters/haru/block.webp",
+    "193d423523e11d3b": "assets/characters/haru/move-0.webp",
+    "19d1aea15a211791": "assets/images/19d1aea15a211791.webp",
+    "1bf93988005602b3": "assets/images/1bf93988005602b3.webp",
+    "1c48b9c250772c6f": "assets/characters/haru/backhand.webp",
+    "1d23f7cab964f921": "assets/images/1d23f7cab964f921.webp",
+    "20266547129278b5": "assets/characters/lena/legacy/far2.webp",
+    "27235c91c6ddb390": "assets/images/27235c91c6ddb390.webp",
+    "28b18ef3d68832a0": "assets/characters/haru/save.webp",
+    "291b0b0355fdc877": "assets/images/291b0b0355fdc877.webp",
+    "29be46f859e9b0b9": "assets/images/29be46f859e9b0b9.webp",
+    "2f3c7290279b6823": "assets/characters/haru/serve-hook.webp",
+    "341fd91129ed5a2a": "assets/images/341fd91129ed5a2a.webp",
+    "366ea6e25eae6d5a": "assets/images/366ea6e25eae6d5a.webp",
+    "3ca96f7c1cfa1e45": "assets/characters/lena/legacy/lena.webp",
+    "3ce5ffe98746ec76": "assets/characters/haru/poses/pose-2.webp",
+    "3ef446aeec4b7c21": "assets/characters/haru/quick-0.webp",
+    "3f6eb4d3e888edd2": "assets/images/3f6eb4d3e888edd2.webp",
+    "42eba3c0802325d2": "assets/characters/haru/quick-7.webp",
+    "4329614a465691e2": "assets/images/4329614a465691e2.webp",
+    "465a8aa7a79c21e5": "assets/characters/lena/legacy/lenaPortrait.webp",
+    "46c23afea4a2bee8": "assets/characters/haru/quick-4.webp",
+    "4a9231376e4a8f33": "assets/images/4a9231376e4a8f33.webp",
+    "4e27234df750fe78": "assets/images/4e27234df750fe78.webp",
+    "5112c4f60ed912ad": "assets/characters/haru/near5.webp",
+    "52838c9da9b0626f": "assets/characters/haru/poses/pose-1.webp",
+    "528477c8e8006569": "assets/images/528477c8e8006569.webp",
+    "546bc1c1ecde04d8": "assets/characters/haru/quick-2.webp",
+    "550df58e0b38b2f7": "assets/characters/haru/quick-6.webp",
+    "5bd4a6058f20dbcc": "assets/characters/haru/focus.webp",
+    "5c818bc8051beaa3": "assets/images/5c818bc8051beaa3.webp",
+    "5faea9a56650849e": "assets/characters/haru/serveBack.webp",
+    "604ad994986f1446": "assets/images/604ad994986f1446.webp",
+    "6525857a1c444c18": "assets/characters/haru/serve-reverse.webp",
+    "6a80e4ed1855043a": "assets/images/6a80e4ed1855043a.webp",
+    "6f89f9043be37cbd": "assets/images/6f89f9043be37cbd.webp",
+    "7affb342a7b84209": "assets/characters/haru/celebrationAlt.webp",
+    "7b08e2fd38efc2c3": "assets/images/7b08e2fd38efc2c3.webp",
+    "7cdbbfad8ccae07f": "assets/characters/haru/serve-forehand.webp",
+    "846f5a791a3f0164": "assets/characters/lena/poses/pose-1.webp",
+    "84c31875afc5edfd": "assets/characters/haru/serveFore.webp",
+    "86efc0364379e85c": "assets/characters/haru/push.webp",
+    "87576f59f1e653c0": "assets/images/87576f59f1e653c0.webp",
+    "875f0dc5be29722a": "assets/characters/haru/haru.webp",
+    "884052cb5d8f78fb": "assets/characters/lena/legacy/far4.webp",
+    "8df127583f02a30d": "assets/images/8df127583f02a30d.webp",
+    "8e190ba1490d1e38": "assets/characters/haru/move-2.webp",
+    "90d51c7ae5bcc4b1": "assets/characters/haru/move-9.webp",
+    "91363d611551910d": "assets/images/91363d611551910d.webp",
+    "91aad0af028d23e5": "assets/images/91aad0af028d23e5.webp",
+    "9244423f2e1b0116": "assets/images/9244423f2e1b0116.webp",
+    "9766f252355ac457": "assets/images/9766f252355ac457.webp",
+    "9998c45e91dbca45": "assets/characters/haru/celebration.webp",
+    "9a8c7422cb1702d8": "assets/images/9a8c7422cb1702d8.webp",
+    "9e2f71e8f55948f4": "assets/characters/haru/poses/pose-3.webp",
+    "a04ad56781d00ae4": "assets/characters/haru/poses/pose-6.webp",
+    "a4e68b04928d781e": "assets/images/a4e68b04928d781e.webp",
+    "a4e840f1dd450266": "assets/images/a4e840f1dd450266.webp",
+    "aed84c8b0ca0b995": "assets/characters/haru/forehand.webp",
+    "b23489d98d8e6e26": "assets/characters/haru/move-1.webp",
+    "b3625900c7911e2f": "assets/characters/haru/quick-1.webp",
+    "b6c6a0891c2ef51d": "assets/images/b6c6a0891c2ef51d.webp",
+    "b79380525179dee2": "assets/characters/haru/near2.webp",
+    "bc422d54c07679fc": "assets/images/bc422d54c07679fc.webp",
+    "be6d166f75a00036": "assets/characters/haru/poses/pose-5.webp",
+    "bffaf04ac8fb9bef": "assets/characters/haru/serveHook.webp",
+    "c01485632114e5ba": "assets/images/c01485632114e5ba.webp",
+    "c3e7dca7b6956434": "assets/images/c3e7dca7b6956434.webp",
+    "c477dca14d7b2be5": "assets/images/c477dca14d7b2be5.webp",
+    "c8eb84dd77ac6c96": "assets/characters/haru/lob.webp",
+    "c9e98fef33e395ee": "assets/images/c9e98fef33e395ee.webp",
+    "cae899f59f5863d3": "assets/images/cae899f59f5863d3.webp",
+    "cc2e3dd8d8776b78": "assets/characters/lena/legacy/far3.webp",
+    "cd8589f4e65fb45a": "assets/images/cd8589f4e65fb45a.webp",
+    "cea936abed01505f": "assets/characters/haru/serve-backhand.webp",
+    "d29f60ebb84cde5b": "assets/characters/haru/quick-5.webp",
+    "d3462f1c0855d8f3": "assets/characters/haru/move-4.webp",
+    "d3f3340cb07653ec": "assets/characters/haru/move-3.webp",
+    "d46593bbd87bd2db": "assets/characters/nagi/nagi.webp",
+    "d5f4f5146ba1b1e8": "assets/characters/haru/quick-8.webp",
+    "d6a7de9964a8ffe0": "assets/images/d6a7de9964a8ffe0.webp",
+    "d6e8b61ae96a17cb": "assets/images/d6e8b61ae96a17cb.webp",
+    "db67b4042aeb4f68": "assets/characters/nagi/nagiTransparent.webp",
+    "dc9386c3e3e65c15": "assets/characters/haru/quick-3.webp",
+    "dcd639aff627a54d": "assets/venue/gym-main.webp",
+    "dd13f1eb61569022": "assets/images/dd13f1eb61569022.webp",
+    "de0e9c29e04dafcf": "assets/characters/haru/move-10.webp",
+    "e80ceee4781c7e06": "assets/characters/haru/near.webp",
+    "ec70304256c44349": "assets/characters/haru/poses/pose-4.webp",
+    "eee15657341bc70c": "assets/characters/haru/near4.webp",
+    "ef5b8eb3f1ded5bb": "assets/images/ef5b8eb3f1ded5bb.webp",
+    "f0d5f04b46827f06": "assets/characters/haru/smash.webp",
+    "f62bbe3dd6b14bc3": "assets/characters/lena/poses/pose-3.webp",
+    "f8d317c43ab7b8e5": "assets/characters/lena/poses/pose-2.webp",
+    "fcdbdc1baeecbc59": "assets/images/fcdbdc1baeecbc59.webp"
+  },
+  "audio": {
+    "us_commit": "assets/audio/sfx/us_commit.wav",
+    "us_arm": "assets/audio/sfx/us_arm.wav",
+    "cine_focus": "assets/audio/sfx/cine_focus.wav",
+    "cine_wipe": "assets/audio/sfx/cine_wipe.wav",
+    "cine_action": "assets/audio/sfx/cine_action.wav",
+    "us_impact": "assets/audio/sfx/us_impact.wav",
+    "score_reveal": "assets/audio/sfx/score_reveal.wav",
+    "cine_react": "assets/audio/sfx/cine_react.wav",
+    "soul_ready": "assets/audio/sfx/soul_ready.wav",
+    "hit": "assets/audio/sfx/hit.wav",
+    "table": "assets/audio/sfx/table.wav",
+    "smash": "assets/audio/sfx/smash.wav",
+    "soft": "assets/audio/sfx/soft.wav",
+    "net": "assets/audio/sfx/net.wav",
+    "effort": "assets/audio/sfx/effort.wav",
+    "shout": "assets/audio/sfx/shout.wav",
+    "win": "assets/audio/sfx/win.wav",
+    "loss": "assets/audio/sfx/loss.wav"
+  },
+  "lenaExpressions": {
+    "focus": "assets/characters/lena/focus.webp",
+    "serve": "assets/characters/lena/serve.webp",
+    "attack": "assets/characters/lena/attack.webp",
+    "determined": "assets/characters/lena/determined.webp",
+    "save": "assets/characters/lena/save.webp",
+    "strain": "assets/characters/lena/strain.webp",
+    "loss": "assets/characters/lena/loss.webp",
+    "victory": "assets/characters/lena/victory.webp"
+  },
+  "semanticAliases": {
+    "move-10": "assets/characters/haru/move-10.webp",
+    "serve-hook": "assets/characters/haru/serve-hook.webp",
+    "serve-backhand": "assets/characters/haru/serve-backhand.webp",
+    "move-9": "assets/characters/haru/move-9.webp",
+    "move-4": "assets/characters/haru/move-4.webp",
+    "move-3": "assets/characters/haru/move-3.webp",
+    "serve-forehand": "assets/characters/haru/serve-forehand.webp",
+    "serve-reverse": "assets/characters/haru/serve-reverse.webp",
+    "move-1": "assets/characters/haru/move-1.webp",
+    "move-0": "assets/characters/haru/move-0.webp",
+    "move-2": "assets/characters/haru/move-2.webp",
+    "haru": "assets/characters/haru/haru.webp",
+    "lena": "assets/characters/lena/legacy/lena.webp",
+    "venue": "assets/venue/gym-main.webp",
+    "quick-0": "assets/characters/haru/quick-0.webp",
+    "quick-1": "assets/characters/haru/quick-1.webp",
+    "quick-2": "assets/characters/haru/quick-2.webp",
+    "quick-3": "assets/characters/haru/quick-3.webp",
+    "quick-4": "assets/characters/haru/quick-4.webp",
+    "quick-5": "assets/characters/haru/quick-5.webp",
+    "quick-6": "assets/characters/haru/quick-6.webp",
+    "quick-7": "assets/characters/haru/quick-7.webp",
+    "quick-8": "assets/characters/haru/quick-8.webp",
+    "quick-9": "assets/characters/haru/quick-4.webp",
+    "quick-10": "assets/characters/haru/quick-4.webp",
+    "near": "assets/characters/haru/near.webp",
+    "nagi": "assets/characters/nagi/nagi.webp",
+    "lenaPortrait": "assets/characters/lena/legacy/lenaPortrait.webp",
+    "nagiTransparent": "assets/characters/nagi/nagiTransparent.webp",
+    "celebration": "assets/characters/haru/celebration.webp",
+    "celebrationAlt": "assets/characters/haru/celebrationAlt.webp",
+    "victory": "assets/characters/haru/victory.webp",
+    "defeat": "assets/characters/haru/defeat.webp",
+    "focus": "assets/characters/haru/focus.webp",
+    "near1": "assets/characters/haru/near.webp",
+    "near2": "assets/characters/haru/near2.webp",
+    "near3": "assets/characters/haru/near3.webp",
+    "near4": "assets/characters/haru/near4.webp",
+    "near5": "assets/characters/haru/near5.webp",
+    "near6": "assets/characters/haru/near6.webp",
+    "far1": "assets/characters/lena/legacy/lena.webp",
+    "far2": "assets/characters/lena/legacy/far2.webp",
+    "far3": "assets/characters/lena/legacy/far3.webp",
+    "far4": "assets/characters/lena/legacy/far4.webp",
+    "serveFore": "assets/characters/haru/serveFore.webp",
+    "serveBack": "assets/characters/haru/serveBack.webp",
+    "serveReverse": "assets/characters/haru/serveReverse.webp",
+    "serveHook": "assets/characters/haru/serveHook.webp",
+    "forehand": "assets/characters/haru/forehand.webp",
+    "backhand": "assets/characters/haru/backhand.webp",
+    "push": "assets/characters/haru/push.webp",
+    "block": "assets/characters/haru/block.webp",
+    "lob": "assets/characters/haru/lob.webp",
+    "save": "assets/characters/haru/save.webp",
+    "smash": "assets/characters/haru/smash.webp"
+  }
+}
