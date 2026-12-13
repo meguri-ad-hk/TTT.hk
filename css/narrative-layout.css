@@ -4,13 +4,13 @@
 .cps.narrative31[data-kind=scenario] .cps-banner,.cps.narrative31[data-kind=scenario] .cps-art,.cps.narrative31[data-kind=scenario] .cps-aura,.cps.narrative31[data-kind=scenario] .cps-sub,.cps.narrative31[data-kind=scenario]::before,.bpe2-reaction.narrative31::before,.bpe2-reaction.narrative31::after{display:none!important;}
 .narrative-frame{position:absolute;left:0;right:0;top:27%;height:46%;overflow:hidden;isolation:isolate;clip-path:polygon(0 5%,100% 0,100% 94%,0 100%);background:linear-gradient(108deg,#151c30 0%,#282639e8 38%,#20273dd9 69%,#151c3066 100%);animation:narrativeArrival 240ms ease-out both;}
 .narrative-frame[data-tier="3"]{top:22%;height:56%;}
-.narrative-frame[data-tier="1"]{left:58%;right:4%;top:32%;height:18%;clip-path:polygon(5% 9%,100% 0,96% 92%,0 100%);background:linear-gradient(110deg,#17223480,#172234d6 35%,#172234a6);}
+
 .narrative-frame:before{content:'';position:absolute;inset:0;background:linear-gradient(153deg,transparent 66%,var(--narrative-accent) 66.5% 67%,transparent 67.5% 89%,var(--narrative-accent) 89.5% 90%,transparent 90.5%);opacity:.48;z-index:1;pointer-events:none}
-.narrative-frame[data-tier="1"]:before{opacity:.26}
+
 .narrative-frame .narrative-portrait{position:absolute!important;left:0!important;top:0!important;bottom:auto!important;right:auto!important;width:52%!important;height:100%!important;object-fit:cover!important;object-position:50% 42%!important;clip-path:polygon(0 0,100% 0,81% 100%,0 100%)!important;mask-image:linear-gradient(90deg,#000 80%,transparent)!important;border:0!important;transform:none!important;z-index:0!important;}
 .narrative-frame[data-tier="3"] .narrative-portrait{width:62%!important}
 .narrative-frame .narrative-title{position:absolute!important;display:flex!important;align-items:center;justify-content:center;left:53%!important;right:3%!important;top:50%!important;bottom:auto!important;width:44%!important;height:36%!important;max-width:none!important;max-height:none!important;overflow:visible!important;transform:translateY(-50%) rotate(-3deg)!important;z-index:2!important;margin:0!important;padding:0!important;background:none!important;}
-.narrative-frame[data-tier="1"] .narrative-title{left:9%!important;right:9%!important;width:82%!important;height:58%!important;transform:translateY(-50%) rotate(-2deg)!important;}
+
 .narrative-frame .narrative-title:after{content:'';position:absolute;left:8%;right:8%;bottom:-7%;height:3px;background:var(--narrative-accent);clip-path:polygon(0 70%,100% 0,91% 90%,4% 100%);opacity:.9;}
 .narrative-frame .narrative-title .manga-glyph-title{display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;overflow:visible!important;transform:none!important;filter:drop-shadow(1px 2px 0 #101826)!important;}
 .narrative-frame .narrative-title .manga-glyph-title path{fill:#fff9ed!important;stroke:#231e31!important;stroke-width:45!important;paint-order:stroke fill!important;}
@@ -20,3 +20,6 @@
 .selection :is(.quickcards,.tiles) .thumbnail.character .card-media img{object-fit:cover;object-position:50% 39%;}
 @keyframes narrativeArrival{from{opacity:0;transform:translateX(-2%)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.narrative-frame,.narrative-frame .manga-glyph-title g{animation:none!important}}
+
+/* Phase and tactical indicators are not dramatic cut-ins. */
+.narrative-frame[data-tier="1"]{left:auto;right:8px;top:42%;bottom:auto;height:auto;width:auto;min-width:0;padding:5px 10px;clip-path:none;background:#152d3de8;border-left:2px solid var(--narrative-accent);animation:narrativeArrival 180ms ease-out both}.narrative-frame[data-tier="1"]::before,.narrative-frame[data-tier="1"] .narrative-title::after{display:none}.narrative-frame[data-tier="1"] .narrative-title{position:static!important;width:auto!important;height:auto!important;transform:none!important;font:500 13px/1.2 var(--text);letter-spacing:.05em;color:#fff4dc}.narrative-frame[data-tier="1"] .narrative-title svg{display:none!important}.narrative-frame .narrative-title{left:55%!important;right:5%!important;width:40%!important;height:33%!important}.narrative-frame[data-tier="1"] .narrative-title{width:auto!important;height:auto!important}.narrative-frame .manga-glyph-title{max-width:100%!important}

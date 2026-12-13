@@ -1,0 +1,10 @@
+{
+  "baseline": "TTT_Master_Repository_Final_CRS1.zip",
+  "protected_files_byte_identical": 247,
+  "asset_integrity": "237/237",
+  "javascript_syntax": "all JS checked",
+  "full_match_regression": "Earlier same-logic UI2 revision, Skip Profile: Lena 6:3, LINN 1:6",
+  "final_focused_QA": "Lena 390x667 quick US armed, animated confirm, custom opening layout, score roll, no page errors; result visuals tested after dedicated composition change",
+  "limitations": "Offline Chromium inline test harness only (external file path integrity checked separately). HTTP navigation blocked in test environment. No actual GitHub Pages or iPhone Safari verification; no full match with all cinematics after final visual adjustments. Story UI not in this combat build. No asset or audio file modifications.",
+  "scope": "Canonical owner for changed layout rules, not a complete rewrite of every unrelated cinematic CSS selector."
+}

@@ -5,6 +5,6 @@ const NarrativePresentation=(()=>{
  function apply(el,key,face,label){const p=profiles[key]||profiles.continue;const text=label||p[0];const tier=p[3]===1||!face?.src?1:p[3];el.classList.add('narrative31');el.dataset.narrative=key;el.dataset.energy=tier;el.dataset.narrativeTone=p[1];el.dataset.hasFace=String(tier>1);el.style.setProperty('--narrative-accent',colors[p[1]]);
  const frame=document.createElement('div');frame.className='narrative-frame';frame.dataset.tier=tier;frame.style.setProperty('--narrative-accent',colors[p[1]]);
  if(tier>1){const img=document.createElement('img');img.className='narrative-portrait';img.alt='';img.src=face.src;frame.append(img)}
- const title=document.createElement('strong');title.className='narrative-title';title.textContent=text;frame.append(title);MangaType.paint(title,text);el.append(frame);return p;}
+ const title=document.createElement('strong');title.className='narrative-title';title.textContent=text;frame.append(title);if(tier>1)MangaType.paint(title,text);el.append(frame);return p;}
  function clear(el){if(!el)return;el.querySelectorAll('.narrative-frame').forEach(n=>n.remove());el.classList.remove('narrative31');for(const k of ['narrative','narrativeTone','energy','hasFace'])delete el.dataset[k];el.style.removeProperty('--narrative-accent');}
  return Object.freeze({profiles,apply,clear});})();

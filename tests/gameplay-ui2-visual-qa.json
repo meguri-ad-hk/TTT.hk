@@ -1,0 +1,136 @@
+{
+  "checks": {
+    "lena-390x667": {
+      "geometry": {
+        "panel": {
+          "x": 0,
+          "y": 411,
+          "w": 390,
+          "h": 256,
+          "bottom": 667,
+          "radius": "0px",
+          "animation": "none",
+          "font": "16px"
+        },
+        "court": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 411,
+          "bottom": 411,
+          "radius": "0px",
+          "animation": "none",
+          "font": "16px"
+        },
+        "forecast": {
+          "x": 6,
+          "y": 489,
+          "w": 74,
+          "h": 15,
+          "bottom": 504,
+          "radius": "0px",
+          "animation": "none",
+          "font": "14px"
+        },
+        "card": {
+          "x": 6,
+          "y": 514,
+          "w": 90.75,
+          "h": 97,
+          "bottom": 611,
+          "radius": "3px",
+          "animation": "ttt-select-breathe",
+          "font": "16px"
+        },
+        "btn": {
+          "x": 197.5,
+          "y": 617,
+          "w": 186.5,
+          "h": 41,
+          "bottom": 658,
+          "radius": "3px",
+          "animation": "ttt-idle-sweep",
+          "font": "14px"
+        },
+        "name": {
+          "x": 10,
+          "y": 25,
+          "w": 36.0625,
+          "h": 13,
+          "bottom": 38,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "g": {
+          "x": 89,
+          "y": 22,
+          "w": 22,
+          "h": 19,
+          "bottom": 41,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "pts": {
+          "x": 112,
+          "y": 22,
+          "w": 26,
+          "h": 19,
+          "bottom": 41,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "nagi": {
+          "x": 35,
+          "y": 66,
+          "w": 320,
+          "h": 31.6875,
+          "bottom": 97.6875,
+          "radius": "2px",
+          "animation": "none",
+          "font": "16px"
+        },
+        "far": {
+          "x": 315,
+          "y": 110.6875,
+          "w": 66,
+          "h": 5,
+          "bottom": 115.6875,
+          "radius": "0px",
+          "animation": "none",
+          "font": "10px"
+        },
+        "near": {
+          "x": 315,
+          "y": 366,
+          "w": 66,
+          "h": 5,
+          "bottom": 371,
+          "radius": "0px",
+          "animation": "none",
+          "font": "10px"
+        },
+        "scroll": false,
+        "labels": [
+          "LENA STA",
+          "HARU STA"
+        ],
+        "decode": []
+      },
+      "scoreReveal": {
+        "oldLine": false,
+        "text": "3\n4\n:\n1",
+        "rolled": "3\n4",
+        "phase": "score",
+        "banner": "hidden",
+        "face": "lena_loss",
+        "errors": []
+      }
+    }
+  },
+  "pageErrors": [],
+  "missingRequests": [],
+  "scope": "Chromium offline inline test harness using exact local assets; deployed files remain external; no HTTP or Safari verification"
+}
