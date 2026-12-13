@@ -36,11 +36,11 @@
   ],
   "bgmDefault": false,
   "chapterReactionSystem": "1.0",
-  "version": "Master Combat + CRS1 + Gameplay UI 2.6.1 / Cinematic 2.3 engineering RC",
-  "upgrade_from": "UI 2.6 / Cinematic 2.3",
+  "version": "Master Combat + CRS1 + Gameplay UI 2.6.2 / Cinematic 2.3 RC",
+  "upgrade_from": "UI 2.6.1 / Cinematic 2.3",
   "combat_formula_changed": false,
   "qa": {
-    "current": "targeted Chromium inline QA; isolated CSP probe; deployed HTTP/Safari and full match pending",
+    "current": "Targeted Chromium inline checks; live HTTP/Safari and full match pending",
     "safari_live": "pending",
     "runtime_report": "ENGINEERING/runtime-qa.json (local only)"
   },
@@ -48,9 +48,9 @@
     "layout": "fixed per viewport",
     "metric_reference": "quick neutral; custom entry preset index, same current match and US state",
     "narrative": "qualified portrait-only overlays; ordinary prompts Nagi; no compact text fallback",
-    "metric_layout": "Directional Headers: PERFORMANCE up / COST down",
-    "probability": "WIN deep teal; ADV light mint; fixed order and seams",
-    "scoreboard": "single raster ink-bound row renderer, no per-cell offsets",
+    "metric_layout": "PRF / COST dual background, no header arrows; actual change arrows unchanged",
+    "probability": "WIN deep teal; ADV light mint; fixed order and seams; muted outcome-specific label hue",
+    "scoreboard": "single raster ink-bound row renderer; full-width row separators; no per-cell offsets",
     "stamina_feedback": "same label row, 1500ms"
   }
 }
