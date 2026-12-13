@@ -1,0 +1,84 @@
+{
+  "release": "Master Combat + CRS1 + Gameplay UI 2.4 / Cinematic 2.2 RC",
+  "base": "UI 2.3 / Cinematic 2.1",
+  "overwrite_or_add": [
+    {
+      "path": "config/release.json",
+      "sha256": "4191c04e7f624ddb98b043a8039a77c986730b165847ff384b5a3288274b5862",
+      "bytes": 3275
+    },
+    {
+      "path": "config/ui24-delete-list.json",
+      "sha256": "714f697db34ca2b581059ed09c5b7152d4983cea0a1fbcb7c396c2d1cecebe6f",
+      "bytes": 783
+    },
+    {
+      "path": "css/cinematic-system.css",
+      "sha256": "d0ab413ac2232b037edbed94c8ab066aa41da4919ae80d44350695f9b3b9ddf5",
+      "bytes": 6477
+    },
+    {
+      "path": "css/layout-system.css",
+      "sha256": "3503e3943f45df0ca387c52ef1a05177d0ea36d6034531d6695596b7fb8e33e5",
+      "bytes": 15022
+    },
+    {
+      "path": "css/narrative-layout.css",
+      "sha256": "24c749a87e6149bc34605c0995e52cbb9c2c4ec4e0951066f5583dce721be7fb",
+      "bytes": 3405
+    },
+    {
+      "path": "index.html",
+      "sha256": "9d3e743151eb70b70cb2f60da34f456fa5ee90a12a9633900052c02ff4f9de48",
+      "bytes": 4799
+    },
+    {
+      "path": "js/battle-presentation.js",
+      "sha256": "e330b3234e87cb7ec3c6d82b99d137fb8e3ef338586a51d3031725348b84c4d0",
+      "bytes": 11235
+    },
+    {
+      "path": "js/bootstrap.js",
+      "sha256": "848eaa08647dd4048a3504ad477a1e287bf32b9b784fa49c7cafdeb2e783b3b1",
+      "bytes": 1112
+    },
+    {
+      "path": "js/character-hud-narrative.js",
+      "sha256": "8d85c887be7848a333dc95aa652fd261e1e561ba508c2f15c83ade768da300da",
+      "bytes": 4138
+    },
+    {
+      "path": "js/cinematic-assets.js",
+      "sha256": "b663e055e1a70258e4a8242fb6f8be92decb0415dfa0dfc226f1514c8fa67af7",
+      "bytes": 4930
+    },
+    {
+      "path": "js/decision-ui-header.js",
+      "sha256": "fb8e795ee889771db07ceb1bab8d6ffcc510eda6126c94d5471626a5e5364ab0",
+      "bytes": 16460
+    },
+    {
+      "path": "tests/ui24-extra-qa.json",
+      "sha256": "af4867069c150ec168fb7701ec7a14fa4a7f3ea2c2589ea049c2559526c750ca",
+      "bytes": 1341
+    },
+    {
+      "path": "tests/ui24-match-regression.json",
+      "sha256": "e8173978323ad8c5180db0bf9542658d84870895d1b57100b5c5ddff0fd8e136",
+      "bytes": 3332
+    },
+    {
+      "path": "tests/ui24-qa.json",
+      "sha256": "17eefafa27d1f94e942fc79f2681858ddedef4aacc45875e162c839673f1a3c6",
+      "bytes": 19667
+    },
+    {
+      "path": "README_UI24.md",
+      "sha256": "3fbba41e16cec4885b66c4c0b2b7c0a3cbda99074032e5874653706660f382a3",
+      "bytes": 4270
+    }
+  ],
+  "unchanged_asset_count": 237,
+  "new_required_delete": [],
+  "manifest_note": "Manifest excludes its own self-hash."
+}

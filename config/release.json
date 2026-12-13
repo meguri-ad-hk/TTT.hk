@@ -1,5 +1,5 @@
 {
-  "version": "Master Combat + CRS1 + Gameplay UI 2.3 / Cinematic 2.1 RC",
+  "version": "Master Combat + CRS1 + Gameplay UI 2.4 / Cinematic 2.2 RC",
   "baseline": "Beta2R",
   "public": "index.html",
   "internal": "index.html?opponent=linn",
@@ -97,5 +97,23 @@
       "match_steps": 18,
       "safari_live": "pending"
     }
+  },
+  "refactor24": {
+    "baseline": "UI 2.3 / Cinematic 2.1",
+    "metric_display": "final value only with semantic color; detail on demand; same fixed reference",
+    "probability_labels": [
+      "WIN",
+      "ADV",
+      "EQL",
+      "DIS",
+      "LOSE"
+    ],
+    "sta": "compact inline label; mirrored placement",
+    "cards": "explicit normal/selected/summary/disabled state; artwork unaffected",
+    "cinematic": "actual image validation, role-safe alternatives, atomic stage commit, single/typography fallback, shared outline",
+    "asset_hashes_unchanged": 237,
+    "combat_formula_changed": false,
+    "additional_server_deletes": [],
+    "qa": "see tests/ui24-*.json; live Safari pending"
   }
 }

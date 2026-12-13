@@ -1,0 +1,26 @@
+{
+  "required_delete": [],
+  "if_still_present_delete": [
+    "js/cinematic-materials.js",
+    "css/cutin-comic-lettering.css",
+    "css/00-style.css",
+    "css/01-style.css",
+    "css/02-style.css",
+    "css/03-style.css",
+    "css/04-style.css",
+    "css/05-style.css",
+    "css/06-style.css",
+    "css/07-style.css",
+    "css/08-style.css",
+    "css/09-style.css",
+    "css/10-style.css"
+  ],
+  "retain": [
+    "assets/",
+    "config/asset-registry.json",
+    "config/chapter-reaction-registry.json",
+    "js/chapter-reaction-system.js",
+    ".nojekyll"
+  ],
+  "note": "No additional runtime deletion from UI 2.3. If prior 13 deprecated files remain, remove only listed files from this game root. Historical QA/docs are not runtime and may be archived, not required to delete."
+}

@@ -1,0 +1,63 @@
+{
+  "responseCards": [
+    {
+      "text": "正常",
+      "state": "selected",
+      "media": "rgb(16, 40, 51)",
+      "label": "linear-gradient(105deg, rgb(249, 223, 160), rgb(229, 181, 88))",
+      "h": 55
+    },
+    {
+      "text": "加力",
+      "state": "normal",
+      "media": "rgb(16, 40, 51)",
+      "label": "none",
+      "h": 55
+    },
+    {
+      "text": "正常站位",
+      "state": "selected",
+      "media": "rgb(16, 40, 51)",
+      "label": "linear-gradient(105deg, rgb(249, 223, 160), rgb(229, 181, 88))",
+      "h": 55
+    }
+  ],
+  "responseSummary": [
+    {
+      "text": "扣殺",
+      "state": "summary",
+      "bg": "rgb(23, 62, 74)",
+      "gradient": "none"
+    },
+    {
+      "text": "正常",
+      "state": "summary",
+      "bg": "rgb(23, 62, 74)",
+      "gradient": "none"
+    },
+    {
+      "text": "正常站位",
+      "state": "summary",
+      "bg": "rgb(23, 62, 74)",
+      "gradient": "none"
+    },
+    {
+      "text": "中路長球",
+      "state": "summary",
+      "bg": "rgb(23, 62, 74)",
+      "gradient": "none"
+    }
+  ],
+  "timeoutSimulation": {
+    "elapsed": 2201,
+    "src": "assets/characters/haru/celebrationAlt.webp",
+    "decoded": true,
+    "diagnostics": [
+      {
+        "src": "assets/characters/haru/celebration.webp",
+        "reason": "timeout"
+      }
+    ]
+  },
+  "errors": []
+}

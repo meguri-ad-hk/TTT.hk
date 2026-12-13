@@ -28,21 +28,27 @@ const BPE=(()=>{
  async function cut(el,kind,ms,descriptor){clearCut();const serial=cutSerial;const banner=el.querySelector('.cps-banner'),title=banner.querySelector('.cps-title');const label=title.textContent;
   if(kind==='scenario'){const key=Object.keys(NarrativePresentation.profiles).find(k=>NarrativePresentation.profiles[k][0]===label)||'serve';const p=NarrativePresentation.profiles[key];NarrativePresentation.apply(el,key,p[3]>=2?faceRole('haru',p[2]):null);await CinematicAssets.ready(el);return;}
   if(!descriptor){await CinematicAssets.ready(el);return;}
-  const result=['result','celebration','game','match'].includes(kind),ultimate=kind==='ultimate';const stage=document.createElement('div');stage.className='cinematic-stage';stage.dataset.template=result?'result':'action';stage.dataset.kind=kind;el.dataset.composition=stage.dataset.template;
-  const panel=(src,role,actor)=>{const p=document.createElement('div');p.className='cinematic-panel';p.dataset.role=role;p.dataset.actor=actor;if(src){p.style.setProperty('--panel-art',`url("${src}")`);const im=document.createElement('img');im.alt='';im.src=src;p.append(im);}else p.dataset.missing='true';const fallback=document.createElement('span');fallback.className='cinematic-fallback';fallback.textContent=actor==='haru'?playerName:MatchContext.name;p.append(fallback);return p;};
-  const actor=descriptor.enemy?OpponentMaterial.id:'haru';const opp=OpponentMaterial.id;let top,bottom;
-  if(result){const win=descriptor.winner===0;top=panel(CinematicAssets.reaction(opp,!win,descriptor.level),'reaction',opp);bottom=panel(CinematicAssets.reaction('haru',win,descriptor.level,descriptor.index),'reaction','haru');}
-  else{top=panel(CinematicAssets.face(actor,ultimate?'shout':'determined').src,'face',actor);bottom=panel(CinematicAssets.action(actor,descriptor.i,descriptor.m),'action',actor);}
-  const band=document.createElement('div');band.className='cinematic-band';const heading=document.createElement('strong');heading.className='cinematic-heading';heading.textContent=label;band.append(heading);stage.append(top,band,bottom);el.append(stage);MangaType.paint(heading,label);
-  let anticipation=null;if(ultimate){anticipation=panel(CinematicAssets.face(actor,'focus').src,'anticipation',actor);anticipation.classList.add('cinematic-anticipation');stage.append(anticipation)}
-  await CinematicAssets.ready(el);if(serial!==cutSerial||el.hidden)return;
-  // If the requested action is unavailable, use a complete single-face layout, not a thumbnail or empty second panel.
-  if(!result&&bottom.dataset.missing==='true'){bottom.remove();stage.dataset.template='single';}else if(result&&(top.dataset.missing==='true'||bottom.dataset.missing==='true')){stage.dataset.fallback='true'}
+  const result=['result','celebration','game','match'].includes(kind),ultimate=kind==='ultimate';
+  const actor=descriptor.enemy?OpponentMaterial.id:'haru',opp=OpponentMaterial.id;
+  const stage=document.createElement('div');stage.className='cinematic-stage';stage.dataset.kind=kind;
+  const panel=(asset,role,id)=>{if(!asset)return null;const p=document.createElement('div');p.className='cinematic-panel';p.dataset.role=role;p.dataset.actor=id;p.dataset.asset=asset.src;p.style.setProperty('--panel-art',`url("${asset.src}")`);p.append(asset.im);return p;};
+  const win=descriptor.winner===0;
+  const topSources=result?CinematicAssets.reactionCandidates(opp,!win,descriptor.level):[CinematicAssets.face(actor,ultimate?'shout':'determined').src];
+  const bottomSources=result?CinematicAssets.reactionCandidates('haru',win,descriptor.level,descriptor.index):[CinematicAssets.action(actor,descriptor.i,descriptor.m)];
+  const [a,b,focus]=await Promise.all([CinematicAssets.resolve(topSources),CinematicAssets.resolve(bottomSources),ultimate?CinematicAssets.resolve([CinematicAssets.face(actor,'focus').src]):Promise.resolve(null)]);
+  if(serial!==cutSerial||el.hidden)return;
+  const top=panel(a,result?'reaction':'face',result?opp:actor),bottom=panel(b,result?'reaction':'action',result?'haru':actor);
+  const band=document.createElement('div');band.className='cinematic-band';const heading=document.createElement('strong');heading.className='cinematic-heading';heading.textContent=label;band.append(heading);
+  // Commit only complete compositions: no placeholder names, empty panels or sprite substitutions.
+  stage.dataset.template=top&&bottom?(result?'result':'action'):top||bottom?'single':'typography';
+  if(top&&bottom)stage.append(top,band,bottom);else if(top||bottom)stage.append(top||bottom,band);else stage.append(band);
+  el.dataset.composition=stage.dataset.template;el.append(stage);MangaType.paint(heading,label);
+  let anticipation=null;if(ultimate&&focus&&!reduced.matches){anticipation=panel(focus,'anticipation',actor);anticipation.classList.add('cinematic-anticipation');stage.append(anticipation)}
   const cue=(name,at,gain)=>{cueTimers.push(setTimeout(()=>BattleAudio.play(name,gain),at))};
   if(result&&ScorePresentation.current)ScoreHeroView.mount(band,ScorePresentation.current,ms,{cue,schedule:t=>cueTimers.push(t),reveal:()=>ScorePresentation.reveal()});
   if(!result){cue('cine_focus',0,.55);cue('cine_action',ultimate?timing.ultimate.focus+timing.ultimate.transition:420,.65);}
-  if(anticipation){if(anticipation.dataset.missing==='true'||reduced.matches)anticipation.remove();else{const a=timing.ultimate.focus/ms,z=(timing.ultimate.focus+timing.ultimate.transition)/ms;cue('cine_wipe',timing.ultimate.focus,.65);cutAnimations.push(anticipation.animate([{opacity:1},{opacity:1,offset:a},{opacity:0,offset:z},{opacity:0}],{duration:ms,fill:'both'}));}}
-  trace('cut',{kind,duration:ms,actor,composition:stage.dataset.template,top:top.querySelector('img')?.getAttribute('src'),bottom:bottom.querySelector('img')?.getAttribute('src')});
+  if(anticipation){const a=timing.ultimate.focus/ms,z=(timing.ultimate.focus+timing.ultimate.transition)/ms;cue('cine_wipe',timing.ultimate.focus,.65);cutAnimations.push(anticipation.animate([{opacity:1},{opacity:1,offset:a},{opacity:0,offset:z},{opacity:0}],{duration:ms,fill:'both'}));}
+  trace('cut',{kind,duration:ms,actor,composition:stage.dataset.template,top:a?.src||null,bottom:b?.src||null});
  }
  return Object.freeze({timing,duration:(kind)=>kind==='command'&&current?.tier>=2?3300:kind==='ultimate'&&current?.enemy&&MatchContext.isSpecial?7050:timing[kind].ms,begin,prepare,contact,flight,mark,reaction,reset,cut,clearCut,diagnostics:()=>log.slice(),get current(){return current}})
 })();

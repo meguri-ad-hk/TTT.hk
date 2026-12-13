@@ -1,0 +1,272 @@
+{
+  "steps": 21,
+  "state": {
+    "points": [
+      6,
+      4
+    ],
+    "games": [
+      1,
+      0
+    ],
+    "us": 100,
+    "finished": true
+  },
+  "complete": true,
+  "endVisible": true,
+  "errors": [],
+  "trace": [
+    {
+      "points": [
+        0,
+        0
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 33,
+      "finished": false
+    },
+    {
+      "points": [
+        0,
+        1
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        0,
+        1
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 100,
+      "finished": false
+    },
+    {
+      "points": [
+        0,
+        1
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 0,
+      "finished": false
+    },
+    {
+      "points": [
+        1,
+        1
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 33,
+      "finished": false
+    },
+    {
+      "points": [
+        2,
+        1
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        2,
+        2
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 100,
+      "finished": false
+    },
+    {
+      "points": [
+        3,
+        2
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 0,
+      "finished": false
+    },
+    {
+      "points": [
+        4,
+        3
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 33,
+      "finished": false
+    },
+    {
+      "points": [
+        4,
+        3
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        4,
+        3
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 100,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        3
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 0,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        3
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 0,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        3
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 33,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        3
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        3
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 100,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        3
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 0,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        3
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 33,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        4
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        5,
+        4
+      ],
+      "games": [
+        0,
+        0
+      ],
+      "us": 67,
+      "finished": false
+    },
+    {
+      "points": [
+        6,
+        4
+      ],
+      "games": [
+        1,
+        0
+      ],
+      "us": 100,
+      "finished": true
+    }
+  ]
+}

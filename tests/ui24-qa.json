@@ -1,0 +1,800 @@
+{
+  "environment": "Chromium inline harness, production JS/CSS, assets remapped to data URLs; simulated image decode errors via invalid data URLs; HTTP navigation blocked by environment; not live Safari",
+  "results": [
+    {
+      "viewport": [
+        390,
+        667
+      ],
+      "opponent": "lena",
+      "quick": {
+        "labels": [
+          "WIN",
+          "ADV",
+          "EQL",
+          "DIS",
+          "LOSE"
+        ],
+        "metrics": [
+          {
+            "text": "PWR\n69",
+            "tone": "neutral",
+            "color": "rgb(255, 247, 230)"
+          },
+          {
+            "text": "ACC\n90%",
+            "tone": "neutral",
+            "color": "rgb(255, 247, 230)"
+          },
+          {
+            "text": "STA\n0.84",
+            "tone": "neutral",
+            "color": "rgb(255, 247, 230)"
+          },
+          {
+            "text": "REC\n17",
+            "tone": "neutral",
+            "color": "rgb(255, 247, 230)"
+          }
+        ],
+        "gauge": [
+          {
+            "label": "STA",
+            "width": 88
+          },
+          {
+            "label": "STA",
+            "width": 88
+          }
+        ],
+        "scroll": 667,
+        "viewport": 667
+      },
+      "custom": {
+        "metrics": [
+          {
+            "name": "PWR",
+            "description": "威脅",
+            "current": "77",
+            "reference": "69",
+            "delta": {
+              "text": "+8",
+              "tone": "good",
+              "label": "相對預設戰術的差額"
+            }
+          },
+          {
+            "name": "ACC",
+            "description": "命中率",
+            "current": "84%",
+            "reference": "90%",
+            "delta": {
+              "text": "−6pp",
+              "tone": "bad",
+              "label": "相對預設戰術的差額"
+            }
+          },
+          {
+            "name": "STA",
+            "description": "本次體力消耗",
+            "current": "0.94",
+            "reference": "0.84",
+            "delta": {
+              "text": "+0.10",
+              "tone": "bad",
+              "label": "相對預設戰術的差額"
+            }
+          },
+          {
+            "name": "REC",
+            "description": "還原負擔",
+            "current": "20",
+            "reference": "17",
+            "delta": {
+              "text": "+3",
+              "tone": "bad",
+              "label": "相對預設戰術的差額"
+            }
+          }
+        ],
+        "tones": [
+          {
+            "tone": "good",
+            "color": "rgb(128, 217, 186)"
+          },
+          {
+            "tone": "bad",
+            "color": "rgb(239, 146, 158)"
+          },
+          {
+            "tone": "bad",
+            "color": "rgb(239, 146, 158)"
+          },
+          {
+            "tone": "bad",
+            "color": "rgb(239, 146, 158)"
+          }
+        ],
+        "cards": [
+          {
+            "state": "selected",
+            "media": "rgb(16, 40, 51)",
+            "label": "linear-gradient(105deg, rgb(249, 223, 160), rgb(229, 181, 88))",
+            "h": 50
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 50
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 50
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 50
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 50
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 50
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 52
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 52
+          },
+          {
+            "state": "selected",
+            "media": "rgb(16, 40, 51)",
+            "label": "linear-gradient(105deg, rgb(249, 223, 160), rgb(229, 181, 88))",
+            "h": 52
+          }
+        ]
+      },
+      "placement": [
+        {
+          "height": 55,
+          "cols": "48.5312px 72.7969px",
+          "clipped": false
+        },
+        {
+          "height": 55,
+          "cols": "48.5312px 72.7969px",
+          "clipped": false
+        },
+        {
+          "height": 55,
+          "cols": "48.5312px 72.8125px",
+          "clipped": false
+        },
+        {
+          "height": 55,
+          "cols": "48.5312px 72.7969px",
+          "clipped": false
+        },
+        {
+          "height": 55,
+          "cols": "48.5312px 72.7969px",
+          "clipped": false
+        },
+        {
+          "height": 55,
+          "cols": "48.5312px 72.8125px",
+          "clipped": false
+        }
+      ],
+      "summary": [
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        },
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        },
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        },
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        },
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        }
+      ],
+      "modal": "威脅\n\n所選戰術預測值：77\n\n預設戰術值：69　差額：+8\n\n主數字已包含差額，不需再加減。比較時球員、來球及必殺技狀態相同。自訂發球以起始發球預設作基準。",
+      "normal": {
+        "template": "result",
+        "assets": [
+          {
+            "src": "assets/characters/lena/loss.webp",
+            "ok": true
+          },
+          {
+            "src": "assets/characters/haru/celebration.webp",
+            "ok": true
+          }
+        ],
+        "outline": "rgb(8, 12, 19)",
+        "placeholders": 0
+      },
+      "roll": true,
+      "alternate": {
+        "template": "result",
+        "assets": [
+          {
+            "src": "assets/characters/lena/loss.webp",
+            "ok": true
+          },
+          {
+            "src": "assets/characters/haru/reactions/legacy-victory.webp",
+            "ok": true
+          }
+        ],
+        "outline": "rgb(8, 12, 19)",
+        "placeholders": 0
+      },
+      "single": {
+        "template": "single",
+        "assets": [
+          {
+            "src": "assets/characters/lena/loss.webp",
+            "ok": true
+          }
+        ],
+        "outline": "rgb(8, 12, 19)",
+        "placeholders": 0
+      },
+      "allFailed": {
+        "template": "typography",
+        "assets": [],
+        "outline": "rgb(8, 12, 19)",
+        "placeholders": 0
+      },
+      "allFailedScore": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "opponent": "lena",
+      "quick": {
+        "labels": [
+          "WIN",
+          "ADV",
+          "EQL",
+          "DIS",
+          "LOSE"
+        ],
+        "metrics": [
+          {
+            "text": "PWR\n69",
+            "tone": "neutral",
+            "color": "rgb(255, 247, 230)"
+          },
+          {
+            "text": "ACC\n90%",
+            "tone": "neutral",
+            "color": "rgb(255, 247, 230)"
+          },
+          {
+            "text": "STA\n0.84",
+            "tone": "neutral",
+            "color": "rgb(255, 247, 230)"
+          },
+          {
+            "text": "REC\n17",
+            "tone": "neutral",
+            "color": "rgb(255, 247, 230)"
+          }
+        ],
+        "gauge": [
+          {
+            "label": "STA",
+            "width": 88
+          },
+          {
+            "label": "STA",
+            "width": 88
+          }
+        ],
+        "scroll": 844,
+        "viewport": 844
+      },
+      "custom": {
+        "metrics": [
+          {
+            "name": "PWR",
+            "description": "威脅",
+            "current": "77",
+            "reference": "69",
+            "delta": {
+              "text": "+8",
+              "tone": "good",
+              "label": "相對預設戰術的差額"
+            }
+          },
+          {
+            "name": "ACC",
+            "description": "命中率",
+            "current": "84%",
+            "reference": "90%",
+            "delta": {
+              "text": "−6pp",
+              "tone": "bad",
+              "label": "相對預設戰術的差額"
+            }
+          },
+          {
+            "name": "STA",
+            "description": "本次體力消耗",
+            "current": "0.94",
+            "reference": "0.84",
+            "delta": {
+              "text": "+0.10",
+              "tone": "bad",
+              "label": "相對預設戰術的差額"
+            }
+          },
+          {
+            "name": "REC",
+            "description": "還原負擔",
+            "current": "20",
+            "reference": "17",
+            "delta": {
+              "text": "+3",
+              "tone": "bad",
+              "label": "相對預設戰術的差額"
+            }
+          }
+        ],
+        "tones": [
+          {
+            "tone": "good",
+            "color": "rgb(128, 217, 186)"
+          },
+          {
+            "tone": "bad",
+            "color": "rgb(239, 146, 158)"
+          },
+          {
+            "tone": "bad",
+            "color": "rgb(239, 146, 158)"
+          },
+          {
+            "tone": "bad",
+            "color": "rgb(239, 146, 158)"
+          }
+        ],
+        "cards": [
+          {
+            "state": "selected",
+            "media": "rgb(16, 40, 51)",
+            "label": "linear-gradient(105deg, rgb(249, 223, 160), rgb(229, 181, 88))",
+            "h": 49
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 49
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 49
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 49
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 49
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 49
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 51
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 51
+          },
+          {
+            "state": "selected",
+            "media": "rgb(16, 40, 51)",
+            "label": "linear-gradient(105deg, rgb(249, 223, 160), rgb(229, 181, 88))",
+            "h": 51
+          }
+        ]
+      },
+      "placement": [
+        {
+          "height": 77,
+          "cols": "48.25px 72.4062px",
+          "clipped": false
+        },
+        {
+          "height": 77,
+          "cols": "48.2656px 72.4062px",
+          "clipped": false
+        },
+        {
+          "height": 77,
+          "cols": "48.25px 72.4062px",
+          "clipped": false
+        },
+        {
+          "height": 77,
+          "cols": "48.25px 72.4062px",
+          "clipped": false
+        },
+        {
+          "height": 77,
+          "cols": "48.2656px 72.4062px",
+          "clipped": false
+        },
+        {
+          "height": 77,
+          "cols": "48.25px 72.4062px",
+          "clipped": false
+        }
+      ],
+      "summary": [
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        },
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        },
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        },
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        },
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        }
+      ],
+      "modal": "威脅\n\n所選戰術預測值：77\n\n預設戰術值：69　差額：+8\n\n主數字已包含差額，不需再加減。比較時球員、來球及必殺技狀態相同。自訂發球以起始發球預設作基準。",
+      "normal": {
+        "template": "result",
+        "assets": [
+          {
+            "src": "assets/characters/lena/loss.webp",
+            "ok": true
+          },
+          {
+            "src": "assets/characters/haru/celebration.webp",
+            "ok": true
+          }
+        ],
+        "outline": "rgb(8, 12, 19)",
+        "placeholders": 0
+      },
+      "roll": true,
+      "errors": []
+    },
+    {
+      "viewport": [
+        375,
+        560
+      ],
+      "opponent": "linn",
+      "quick": {
+        "labels": [
+          "WIN",
+          "ADV",
+          "EQL",
+          "DIS",
+          "LOSE"
+        ],
+        "metrics": [
+          {
+            "text": "PWR\n69",
+            "tone": "neutral",
+            "color": "rgb(255, 247, 230)"
+          },
+          {
+            "text": "ACC\n90%",
+            "tone": "neutral",
+            "color": "rgb(255, 247, 230)"
+          },
+          {
+            "text": "STA\n0.84",
+            "tone": "neutral",
+            "color": "rgb(255, 247, 230)"
+          },
+          {
+            "text": "REC\n17",
+            "tone": "neutral",
+            "color": "rgb(255, 247, 230)"
+          }
+        ],
+        "gauge": [
+          {
+            "label": "STA",
+            "width": 85
+          },
+          {
+            "label": "STA",
+            "width": 85
+          }
+        ],
+        "scroll": 560,
+        "viewport": 560
+      },
+      "custom": {
+        "metrics": [
+          {
+            "name": "PWR",
+            "description": "威脅",
+            "current": "77",
+            "reference": "69",
+            "delta": {
+              "text": "+8",
+              "tone": "good",
+              "label": "相對預設戰術的差額"
+            }
+          },
+          {
+            "name": "ACC",
+            "description": "命中率",
+            "current": "84%",
+            "reference": "90%",
+            "delta": {
+              "text": "−6pp",
+              "tone": "bad",
+              "label": "相對預設戰術的差額"
+            }
+          },
+          {
+            "name": "STA",
+            "description": "本次體力消耗",
+            "current": "0.94",
+            "reference": "0.84",
+            "delta": {
+              "text": "+0.10",
+              "tone": "bad",
+              "label": "相對預設戰術的差額"
+            }
+          },
+          {
+            "name": "REC",
+            "description": "還原負擔",
+            "current": "20",
+            "reference": "17",
+            "delta": {
+              "text": "+3",
+              "tone": "bad",
+              "label": "相對預設戰術的差額"
+            }
+          }
+        ],
+        "tones": [
+          {
+            "tone": "good",
+            "color": "rgb(128, 217, 186)"
+          },
+          {
+            "tone": "bad",
+            "color": "rgb(239, 146, 158)"
+          },
+          {
+            "tone": "bad",
+            "color": "rgb(239, 146, 158)"
+          },
+          {
+            "tone": "bad",
+            "color": "rgb(239, 146, 158)"
+          }
+        ],
+        "cards": [
+          {
+            "state": "selected",
+            "media": "rgb(16, 40, 51)",
+            "label": "linear-gradient(105deg, rgb(249, 223, 160), rgb(229, 181, 88))",
+            "h": 48
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 48
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 48
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 48
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 48
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 48
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 50
+          },
+          {
+            "state": "normal",
+            "media": "rgb(16, 40, 51)",
+            "label": "none",
+            "h": 50
+          },
+          {
+            "state": "selected",
+            "media": "rgb(16, 40, 51)",
+            "label": "linear-gradient(105deg, rgb(249, 223, 160), rgb(229, 181, 88))",
+            "h": 50
+          }
+        ]
+      },
+      "placement": [
+        {
+          "height": 54,
+          "cols": "46.7969px 70.2031px",
+          "clipped": false
+        },
+        {
+          "height": 54,
+          "cols": "46.7969px 70.2031px",
+          "clipped": false
+        },
+        {
+          "height": 54,
+          "cols": "46.7969px 70.2031px",
+          "clipped": false
+        },
+        {
+          "height": 54,
+          "cols": "46.7969px 70.2031px",
+          "clipped": false
+        },
+        {
+          "height": 54,
+          "cols": "46.7969px 70.2031px",
+          "clipped": false
+        },
+        {
+          "height": 54,
+          "cols": "46.7969px 70.2031px",
+          "clipped": false
+        }
+      ],
+      "summary": [
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        },
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        },
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        },
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        },
+        {
+          "state": "summary",
+          "color": "rgb(23, 62, 74)",
+          "bg": "none",
+          "clip": false
+        }
+      ],
+      "modal": "威脅\n\n所選戰術預測值：77\n\n預設戰術值：69　差額：+8\n\n主數字已包含差額，不需再加減。比較時球員、來球及必殺技狀態相同。自訂發球以起始發球預設作基準。",
+      "normal": {
+        "template": "result",
+        "assets": [
+          {
+            "src": "assets/characters/linn/reactions/calm.webp",
+            "ok": true
+          },
+          {
+            "src": "assets/characters/haru/celebration.webp",
+            "ok": true
+          }
+        ],
+        "outline": "rgb(8, 12, 19)",
+        "placeholders": 0
+      },
+      "roll": true,
+      "errors": []
+    }
+  ]
+}
