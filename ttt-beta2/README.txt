@@ -1,8 +1,0 @@
-TTT — Combat Beta 2 (approved BPE v3.1)
-Upload the entire ttt-beta2 directory to the publishing root of your existing GitHub Pages repository. Entry: /ttt-beta2/index.html (or /ttt-beta2/). Keep ttt-beta (Beta 1) intact. Do not upload the separate source archive.
-
-Public flow: equipment → battle → result / local feedback. Haru vs Lena. Six points, one game; three eligible player shots charge the soul gauge. Free UR provides +10 to each of the five attributes. Full presentation and audio default on. New isolated local save key: ttt.public.combat.v2. Beta 1 saves are not migrated or changed. Feedback is copied locally, not automatically uploaded.
-
-Presentation: approved BPE v3.1 comic title design, translucent support, narrative cut-ins, US state and audio, top-layer score reveal. Public opponent uses the established Beta 1 artwork and right-handed motion; LINN prototype and internal review UI are excluded. Some public opponent expression roles reuse existing art. Original v0.64 music files remain byte-identical, volume 100%, no ducking. The browser may require a tap inside the battle frame for sound.
-
-QA: static package check; Chromium inlined-resource integration (including parent/iframe result messages), complete match with skip profile, independent full-length cut-ins, US and score tests. Direct HTTP navigation was blocked in the test environment, so actual GitHub hosting, browser localStorage persistence, and Safari real-device audio/layout remain to be verified after upload. Experimental balancing; no claim of production calibration. Check art and audio usage rights before public distribution.
