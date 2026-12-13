@@ -1,0 +1,1072 @@
+{
+  "assets": {
+    "assets/audio/bgm/battle-boss.m4a": {
+      "sha256": "9d57a8cb5cc5d007a24d955c5eba020ab365f6ba93f7fcdfb9eaff4e80e44bdd",
+      "bytes": 1074039
+    },
+    "assets/audio/bgm/battle-main.m4a": {
+      "sha256": "bee44598b1c8e2e07c057383a28054c0ca928182a86be380428af2aa527e30ee",
+      "bytes": 1234109
+    },
+    "assets/audio/sfx/cine_action.wav": {
+      "sha256": "6d46c62aa60dd7b7d3890dd7cba57ce6a8a340090fe0432b1c514cfa5f9d1363",
+      "bytes": 34442
+    },
+    "assets/audio/sfx/cine_focus.wav": {
+      "sha256": "216b16e7937874a578a3709503e334891ec9779ae1e8a45f1909d051a27f2b68",
+      "bytes": 27386
+    },
+    "assets/audio/sfx/cine_react.wav": {
+      "sha256": "6fe42cb20394db0634632e92f3f3dfc4d64c8ec8974b8bc02fcced95d7ff4477",
+      "bytes": 13274
+    },
+    "assets/audio/sfx/cine_wipe.wav": {
+      "sha256": "c6c8f964a6b8e83228ef04149f23715900615230d614e884796640ffd4bfb223",
+      "bytes": 17684
+    },
+    "assets/audio/sfx/effort.wav": {
+      "sha256": "34a67b5f98186a112f227f996fae53b750be75a83a000152157f47750dc392fc",
+      "bytes": 2690
+    },
+    "assets/audio/sfx/hit.wav": {
+      "sha256": "a16889e51c8f9865081ecf159c5d2801d76b5b6e8c50b3399c4a9028d754de89",
+      "bytes": 2028
+    },
+    "assets/audio/sfx/loss.wav": {
+      "sha256": "e9ca69323ac40da8da7135a60ac3157dbb87b69e0abd23ac816c747127aad389",
+      "bytes": 7100
+    },
+    "assets/audio/sfx/net.wav": {
+      "sha256": "1636f721caadff27928e4ecdcb4503f2dc525563bcfa95d4bf1fb77d556d93e9",
+      "bytes": 3572
+    },
+    "assets/audio/sfx/score_reveal.wav": {
+      "sha256": "a45ca0dab3a097ec69759fb58224de83641bb80391060a82297ac177274fcf48",
+      "bytes": 15038
+    },
+    "assets/audio/sfx/shout.wav": {
+      "sha256": "890669fdbcb5521a19f6f9a4cdae75a1c03443d896cefb35a163fae29dfe3bf7",
+      "bytes": 4012
+    },
+    "assets/audio/sfx/smash.wav": {
+      "sha256": "0ce6156ff3f48d78ebe7610ea40b97e5326cddcba99b01b74cce4702b2b1e801",
+      "bytes": 2910
+    },
+    "assets/audio/sfx/soft.wav": {
+      "sha256": "6ebb3996bad9fe3807f70fe4217511e7a57b15b0c1c5b43faafcf3c9dac326e4",
+      "bytes": 1808
+    },
+    "assets/audio/sfx/soul_ready.wav": {
+      "sha256": "ca3882490e524aff838de733649f1ce9b61f08ec05c49bbc995fcac9ad7a9ced",
+      "bytes": 25622
+    },
+    "assets/audio/sfx/table.wav": {
+      "sha256": "07a03532be87fcabacf153c1bad02080ae83d97d94c9fc07ea380c230b7e0701",
+      "bytes": 2468
+    },
+    "assets/audio/sfx/us_arm.wav": {
+      "sha256": "cb16931bcdbd8d95722f6aa717e7a1973fa985c08fa2839a61f66f3b8d98c7e5",
+      "bytes": 11564
+    },
+    "assets/audio/sfx/us_commit.wav": {
+      "sha256": "ec30489bbda633a2fc2a73a045fe1cfbb56a629ac184db4effdcc1328d7d4256",
+      "bytes": 18284
+    },
+    "assets/audio/sfx/us_impact.wav": {
+      "sha256": "3fd60b4d269d1da905c780167d5e9b715ab5e06e6946ffb45ce1292a7dc13ae0",
+      "bytes": 19888
+    },
+    "assets/audio/sfx/win.wav": {
+      "sha256": "1489b5bb4b9ab9d658194d6eea7474b533900be659842c29bf6b3c7db6bb5912",
+      "bytes": 7540
+    },
+    "assets/characters/haru/backhand.webp": {
+      "sha256": "95e77d6726ee0c19e57be13496cf214e74c9c4e22ff371d5ae7cebc00ba4942f",
+      "bytes": 229850
+    },
+    "assets/characters/haru/block.webp": {
+      "sha256": "c5139c058ec6891db2b2030e1c1c03ce9e95ddd3e1cb5e96bde98f8651abe5a3",
+      "bytes": 27214
+    },
+    "assets/characters/haru/celebration.webp": {
+      "sha256": "549e2d197ffd75b531083d38d0f45e148b21c3d7a15fa6a3227c41b1e36fa65d",
+      "bytes": 33108
+    },
+    "assets/characters/haru/celebrationAlt.webp": {
+      "sha256": "ef7d9950e4708c950037b23a5c18b665e69cf31611513df58c6d29db1dfa04c1",
+      "bytes": 314536
+    },
+    "assets/characters/haru/chapter/angry.webp": {
+      "sha256": "9ee112122b2288f70fe1acd19f059f5e3930d1beddd8c49f934ced83103904a4",
+      "bytes": 101422
+    },
+    "assets/characters/haru/chapter/determined.webp": {
+      "sha256": "a6547f70ae01d605f0b7de7eeb9b4070b68af94c06c4561ea5d3c39dd0ca0061",
+      "bytes": 100744
+    },
+    "assets/characters/haru/chapter/embarrassed.webp": {
+      "sha256": "87f3b78418da666dc070dfdff44dfb3d4a5b6286c8f593fc7f34954e74e81073",
+      "bytes": 93456
+    },
+    "assets/characters/haru/chapter/neutral.webp": {
+      "sha256": "3822930c80905df8e80fb1bfc66a4cf2cf96adc53a950d5ac8b9559d70225015",
+      "bytes": 89844
+    },
+    "assets/characters/haru/chapter/relieved.webp": {
+      "sha256": "8987bf23f879f62763b55c4f192bf957cc6dd15770f52864e19c9dc5d42bf7ac",
+      "bytes": 86880
+    },
+    "assets/characters/haru/chapter/sad.webp": {
+      "sha256": "c2b9997177ecc4a528f1e35bb141907a61b80f61fd793eb37fa44a2c15a3b96b",
+      "bytes": 86540
+    },
+    "assets/characters/haru/chapter/smile.webp": {
+      "sha256": "5990f809f9f6b8d6d5f1acfcccebfbc5f7d222d67fb47f576f83e95df3cf6bdb",
+      "bytes": 99228
+    },
+    "assets/characters/haru/chapter/surprised.webp": {
+      "sha256": "d946d10d6485bc790480a3a4d8f82889bd0efad649012208bf2c4f4ceeaca8ca",
+      "bytes": 92282
+    },
+    "assets/characters/haru/chapter/thinking.webp": {
+      "sha256": "7da67fde4107aaaf11369ab0eab3f54560458b2148046e5f6107a13e19857da6",
+      "bytes": 87094
+    },
+    "assets/characters/haru/chapter/victory.webp": {
+      "sha256": "a4e14102dc653822da79a2766e5105221c0f50577f331eaa6d6f2ec24b80cf1d",
+      "bytes": 113444
+    },
+    "assets/characters/haru/defeat.webp": {
+      "sha256": "e4107364a8b901bd88d63b965386a1d7b2076c41735a1062de578615b5a934b1",
+      "bytes": 116118
+    },
+    "assets/characters/haru/focus.webp": {
+      "sha256": "4531763a13ef727e36467425eea38ef01b8c34a506e2a448c2464533b5f83e69",
+      "bytes": 37766
+    },
+    "assets/characters/haru/forehand.webp": {
+      "sha256": "f14f9650e5a2aa7c9ce25db380c07ca620f123eda67ea77e5d6eae593cda49a0",
+      "bytes": 295230
+    },
+    "assets/characters/haru/haru.webp": {
+      "sha256": "837b9ae146debd5fc3f0de1a61579e5f6d2fd171c1f1c94c3e14d3d8363be9d1",
+      "bytes": 22242
+    },
+    "assets/characters/haru/lob.webp": {
+      "sha256": "57060b342ba0180b72c8a169eaa3ded98293298ba2d399f19515bdd714eedfb2",
+      "bytes": 21792
+    },
+    "assets/characters/haru/move-0.webp": {
+      "sha256": "1faa3b8f41ce18a43a4e616b440d4b3926fbe62bc1a6a9b20de6de6a3bb1ce65",
+      "bytes": 37502
+    },
+    "assets/characters/haru/move-1.webp": {
+      "sha256": "ba2fa39c9c6e04ebf41b246a0c4660bec9017d5960a3c787bfd7c2cbaa107a6d",
+      "bytes": 32154
+    },
+    "assets/characters/haru/move-10.webp": {
+      "sha256": "ceae9e90c45e615b5c55fbfdb01ba77d76215e504cacc78de58e99db62b506b5",
+      "bytes": 17334
+    },
+    "assets/characters/haru/move-2.webp": {
+      "sha256": "bf2b9e4960520de6516656602710a293d01746d7fe3f03b7d08fca7163bf5624",
+      "bytes": 21538
+    },
+    "assets/characters/haru/move-3.webp": {
+      "sha256": "10040a43253f959668f7a7cdabcd779ae665000292ee0c08f2ac0accc5d89248",
+      "bytes": 40502
+    },
+    "assets/characters/haru/move-4.webp": {
+      "sha256": "8f1d97c08602a7adcd21fe652a35b01d34b911bd6a89e12876b02b2b701c3b35",
+      "bytes": 20092
+    },
+    "assets/characters/haru/move-9.webp": {
+      "sha256": "464cc785d1e2e7e95663039e42b656c4504c7e8726325e5293770ee0ea350747",
+      "bytes": 39986
+    },
+    "assets/characters/haru/narrative-bust/angry.webp": {
+      "sha256": "a8acb813b90f5466091bd4a57a059e5c9e756cb2b48c9ed6e1c5bcd8c69933f2",
+      "bytes": 102348
+    },
+    "assets/characters/haru/narrative-bust/determined.webp": {
+      "sha256": "a1ec47037f2fc1d3398e6044cb6c6e4512b1c9a51ed825a9d01a5d7cdc0449da",
+      "bytes": 101776
+    },
+    "assets/characters/haru/narrative-bust/embarrassed.webp": {
+      "sha256": "11e425405bc14bac1bdac36a9c61e33d3fd9ced73f1d002a9fcfd15c5e3bbb9a",
+      "bytes": 93882
+    },
+    "assets/characters/haru/narrative-bust/neutral.webp": {
+      "sha256": "6fb82a6db8f0b8a0180b777b737953e0cd6e833abeb543fc477451cfd602b09f",
+      "bytes": 91624
+    },
+    "assets/characters/haru/narrative-bust/relieved.webp": {
+      "sha256": "98046456d8e3ef5db314e6eb890210e3356fcc181463987d2eb22785b8209129",
+      "bytes": 87954
+    },
+    "assets/characters/haru/narrative-bust/sad.webp": {
+      "sha256": "1d69eccf5b71a376fac814b28fee314a59ab96d6978b5073105929f769bb08b3",
+      "bytes": 86954
+    },
+    "assets/characters/haru/narrative-bust/smile.webp": {
+      "sha256": "2d28cc18e2c00f3c328323ca771ad373eb43a7651b5f6eb6d2c2e9bc746a1de3",
+      "bytes": 99734
+    },
+    "assets/characters/haru/narrative-bust/surprised.webp": {
+      "sha256": "5a2ab8a804194fc5e43ff2c3a81e43458a6268713187f45ed2b2c554c7f462eb",
+      "bytes": 93824
+    },
+    "assets/characters/haru/narrative-bust/thinking.webp": {
+      "sha256": "cf2ca240c2469a291c76823ae4c14bd6ba86cd778724b313a6abc4ee99f33bdb",
+      "bytes": 88112
+    },
+    "assets/characters/haru/narrative-bust/victory.webp": {
+      "sha256": "125b45130674892e21ed96ce6ed96ec5a53223e3ff0a5a6229d7c769794e21c6",
+      "bytes": 115256
+    },
+    "assets/characters/haru/near.webp": {
+      "sha256": "e6d539d89a14cde5ca6b1d6b8002d683fb401099267502ffa1dee49785cc1835",
+      "bytes": 57514
+    },
+    "assets/characters/haru/near2.webp": {
+      "sha256": "9919a7c24542aa14cfc6e615d8a23b13319b0d40682307836a7a9758e01cffe0",
+      "bytes": 66970
+    },
+    "assets/characters/haru/near3.webp": {
+      "sha256": "b80f799f1c3f4cfdfcd10f1ec4346faaa951ed31f5fd3110edbaa874b6344fbc",
+      "bytes": 68182
+    },
+    "assets/characters/haru/near4.webp": {
+      "sha256": "c01a124fe9e870d9b21f412017e92998a3d4da91b0f655adfcc061e559533a04",
+      "bytes": 60178
+    },
+    "assets/characters/haru/near5.webp": {
+      "sha256": "4a2f7e075e7cf74891f6faa424bda022e5676a86d45683f581eff52ab005f183",
+      "bytes": 59682
+    },
+    "assets/characters/haru/near6.webp": {
+      "sha256": "d580c81a08793832aed5feef76b03f54a1143c0ab9c9cd6cc8100d4e5454187a",
+      "bytes": 69038
+    },
+    "assets/characters/haru/poses/pose-1.webp": {
+      "sha256": "7829b7c8efe457da7cc4b44be39d8a46ccc505fa3437478e81184b1f92eb668c",
+      "bytes": 52502
+    },
+    "assets/characters/haru/poses/pose-2.webp": {
+      "sha256": "4261179c1b32bb0511a4a7f364ab040c44c61e0c2873bb349c0ad2a3438fe0f2",
+      "bytes": 63500
+    },
+    "assets/characters/haru/poses/pose-3.webp": {
+      "sha256": "4ebe202b4c41ba5c56b0917ae7b10803b8a5096782575e186a74d2e673a2137e",
+      "bytes": 84996
+    },
+    "assets/characters/haru/poses/pose-4.webp": {
+      "sha256": "fdf6623a00ae94b155204faf99434cfef0d6640193aab5f337b0f94b51de8533",
+      "bytes": 54882
+    },
+    "assets/characters/haru/poses/pose-5.webp": {
+      "sha256": "bcdf91985bac6889a32a5e5aa7d5794f63ea90ad0de1da86c259451bc2b3888f",
+      "bytes": 58652
+    },
+    "assets/characters/haru/poses/pose-6.webp": {
+      "sha256": "5c1677776a479208325d5ef34703865205ad8158857f14ef3a4b7f62a4c4333d",
+      "bytes": 66004
+    },
+    "assets/characters/haru/push.webp": {
+      "sha256": "6174847bd45c757e4999e5bddd4d6d13daadf476403af13775ec4200991f1775",
+      "bytes": 28558
+    },
+    "assets/characters/haru/quick-0.webp": {
+      "sha256": "01d3ef0742c0140941d9709faf448a7904ad22507b0908104521a6011d9f0f85",
+      "bytes": 8366
+    },
+    "assets/characters/haru/quick-1.webp": {
+      "sha256": "32fcf7b0070bc3e9af6e4a47639e54f77e649d1a7c83f98f0de0d6bf195308a0",
+      "bytes": 8232
+    },
+    "assets/characters/haru/quick-2.webp": {
+      "sha256": "3b09ad3dc5934bc24933d2ba510d7687914d17f170e864e6102dc0ae74764bc9",
+      "bytes": 7706
+    },
+    "assets/characters/haru/quick-3.webp": {
+      "sha256": "a68f63243c774e488dab9deaf134e5d70d62a5973ed8a7e6c5e0349d8f6155aa",
+      "bytes": 7636
+    },
+    "assets/characters/haru/quick-4.webp": {
+      "sha256": "f940c5e317dae89676e21efa5022a0465c669d0ede0691403e47e1dc9d3ff80e",
+      "bytes": 7744
+    },
+    "assets/characters/haru/quick-5.webp": {
+      "sha256": "dfdc67483784c33e15d981ca9dec1c2e98a3902259238dcd80dfc3126a5c5df6",
+      "bytes": 8254
+    },
+    "assets/characters/haru/quick-6.webp": {
+      "sha256": "0a0d7cebb2065f3cbc94505fd76f197064e7878037b5f7f10b0038ddaf00635e",
+      "bytes": 8256
+    },
+    "assets/characters/haru/quick-7.webp": {
+      "sha256": "06ec3466f82172f5abba01217cd29ac250055a22f55e417420418f280dd02074",
+      "bytes": 8542
+    },
+    "assets/characters/haru/quick-8.webp": {
+      "sha256": "3512c97d505c6410d9cfc34186d5afb795655e7f2f5f5b766402c097d30e72ef",
+      "bytes": 8584
+    },
+    "assets/characters/haru/reactions/legacy-determined.webp": {
+      "sha256": "85cbd1d5d1ccef4c3db5938b04cdc85bc74f79dd0dfdf283928fbb5c095f6b7f",
+      "bytes": 122688
+    },
+    "assets/characters/haru/reactions/legacy-focus.webp": {
+      "sha256": "345c8f7f09a215b6d378824cd4084dd8354b52ce8c672eeef2b61d4806ff917e",
+      "bytes": 34826
+    },
+    "assets/characters/haru/reactions/legacy-loss.webp": {
+      "sha256": "dece0924bd3e5881c5f29a9b55960fd752a3bac91ab568acd813ab3ff09958fd",
+      "bytes": 44990
+    },
+    "assets/characters/haru/reactions/legacy-save.webp": {
+      "sha256": "f2f742a1ccd4bbc593cea844cb3a9dd79fd362a74031c062b39e75f5d05e9868",
+      "bytes": 20864
+    },
+    "assets/characters/haru/reactions/legacy-shout.webp": {
+      "sha256": "dab4b50341a23dfb5d7e11c93b6e0224f84bdf0afd1e0aeed8ce9e97345e50ff",
+      "bytes": 134144
+    },
+    "assets/characters/haru/reactions/legacy-strain.webp": {
+      "sha256": "4ba45c79d999ae5ad2f25ec5c734e631efa6ce8c237a79480ee015cbf483c035",
+      "bytes": 21514
+    },
+    "assets/characters/haru/reactions/legacy-victory.webp": {
+      "sha256": "6da786cb59efb049fbb52d9ac6b088560bb0833b1beb4be819f5cc971952fd7c",
+      "bytes": 130492
+    },
+    "assets/characters/haru/save.webp": {
+      "sha256": "e0266f0b1fd7d878b3265856747484cb8642f0fd3d506b04276c91c68caca142",
+      "bytes": 36080
+    },
+    "assets/characters/haru/serve-backhand.webp": {
+      "sha256": "747a7338681cec2c3e2fed1e4f6c86f5bd4e82085dd8f7bedd0c3a2257dd6018",
+      "bytes": 20612
+    },
+    "assets/characters/haru/serve-forehand.webp": {
+      "sha256": "c05b898efbbd104c2bbe7daee974eaeea08a692ddeea8d2deb74e0eceb58fa5e",
+      "bytes": 32428
+    },
+    "assets/characters/haru/serve-hook.webp": {
+      "sha256": "7689fdb6bc73da685ed2bede786405e3e8895851966be3aac76a4058e97db3e8",
+      "bytes": 23158
+    },
+    "assets/characters/haru/serve-reverse.webp": {
+      "sha256": "34cdf75bab1a1664ec813d34dbd8955330e8fefc9d0416e4d337847a534e026b",
+      "bytes": 21328
+    },
+    "assets/characters/haru/serveBack.webp": {
+      "sha256": "d2fa3e65085894195259db9e81a8415756c3e9ca118057690ba12b6d0fa1ae8c",
+      "bytes": 32790
+    },
+    "assets/characters/haru/serveFore.webp": {
+      "sha256": "3ee5f53ce7c27a3408ad412b9142b39a60237019f5b72a5ee27ce83b5d46bd72",
+      "bytes": 244332
+    },
+    "assets/characters/haru/serveHook.webp": {
+      "sha256": "011e435e2105a044cf5677c1b540f07466a01daaf8909bbe808ff59db296cdcd",
+      "bytes": 35058
+    },
+    "assets/characters/haru/serveReverse.webp": {
+      "sha256": "b6fc7bc0d6f3cd5f52a4eef668b52caa19d67c5eb71e604822f9c79f4b16697b",
+      "bytes": 33864
+    },
+    "assets/characters/haru/smash.webp": {
+      "sha256": "c0c564b1fb888a3a0a32c88f39f6cda49700c71397282f6c3f45cd9400150b54",
+      "bytes": 263830
+    },
+    "assets/characters/haru/victory.webp": {
+      "sha256": "b72a2797678e555f6e000991daf98e74770035c081b97b66c96984c29154e529",
+      "bytes": 148612
+    },
+    "assets/characters/haru/vs.webp": {
+      "sha256": "1a1d8c2652855bddd32b55ee273b1fc0ac5a717276fdec4f3d960575140e383b",
+      "bytes": 50782
+    },
+    "assets/characters/lena/attack.webp": {
+      "sha256": "bf5c5b6173400ff832e0e6ae3cce36921363bc32a390519905c7e48106d7ba3d",
+      "bytes": 21216
+    },
+    "assets/characters/lena/chapter/angry.webp": {
+      "sha256": "6a23a6b8893668b2d40b30e6725814b89554b2dd48596521284adcae92d1da73",
+      "bytes": 101052
+    },
+    "assets/characters/lena/chapter/determined.webp": {
+      "sha256": "ce4c836b53aab48711665a5f1b340f00b45b36536bd236ee26ebc9e7e0d77759",
+      "bytes": 97040
+    },
+    "assets/characters/lena/chapter/embarrassed.webp": {
+      "sha256": "692f2b323f0f8d954450ac75c44759ae52db9f2be2e017c1ec8944a3db458e05",
+      "bytes": 98016
+    },
+    "assets/characters/lena/chapter/neutral.webp": {
+      "sha256": "9815207b6bf038fdcd5652b2b53fe6543d3f018b0129722f99f5eeb25d653386",
+      "bytes": 89132
+    },
+    "assets/characters/lena/chapter/relieved.webp": {
+      "sha256": "47eb1d3d8c25aacf1ddd87231926c1e42d89e6cd2f9eaf2823edd0d4187832ed",
+      "bytes": 95588
+    },
+    "assets/characters/lena/chapter/sad.webp": {
+      "sha256": "ef22091fbd49858970f40ba289b4803a1385d6001f91a4adad8fe62b5119ea4b",
+      "bytes": 87378
+    },
+    "assets/characters/lena/chapter/smile.webp": {
+      "sha256": "4496d021f46392cd43a0de78ce7df872dbc4563a0e95a07d4ba710c800f0805c",
+      "bytes": 97638
+    },
+    "assets/characters/lena/chapter/surprised.webp": {
+      "sha256": "df05ff8c63a64f2952a299380d9023ee5dcf8df81bef20bbc549d9a5fe82f952",
+      "bytes": 97022
+    },
+    "assets/characters/lena/chapter/thinking.webp": {
+      "sha256": "cff5d4e92abfc012a02b875daee3dcde20ed6b711ff5c8a47267c510ecad5a2f",
+      "bytes": 88054
+    },
+    "assets/characters/lena/chapter/victory.webp": {
+      "sha256": "5113e59fa960618a0ed8e6f4334257cfed008fbeccf33e354c08d78c853a9473",
+      "bytes": 121096
+    },
+    "assets/characters/lena/determined.webp": {
+      "sha256": "55380fb7b036810d59d51e71aa22510fe9321744123150e2a3fb2d48c7ad64e2",
+      "bytes": 20678
+    },
+    "assets/characters/lena/focus.webp": {
+      "sha256": "1a5ce4a45ed37489e84beea535745de8ad2ad7b91651ba736c5d6067f72bf0fe",
+      "bytes": 14120
+    },
+    "assets/characters/lena/legacy/far2.webp": {
+      "sha256": "43cb6a9d463474c25dd81e3f3327a9a5a323eb7617b08f43b5168e38c781ca5b",
+      "bytes": 70352
+    },
+    "assets/characters/lena/legacy/far3.webp": {
+      "sha256": "96dd199c083a71ae438631795812e93f82d00387d48e9b29744641f1d833785a",
+      "bytes": 75762
+    },
+    "assets/characters/lena/legacy/far4.webp": {
+      "sha256": "7ac828631339e99c63abd80740d60418912ba8686d9874951d6a3a196af2578d",
+      "bytes": 67196
+    },
+    "assets/characters/lena/legacy/lena.webp": {
+      "sha256": "b5537dea47f5cd12742d9e7d85dbb7b52ce2d1c3b2b288541dfc525dd232df64",
+      "bytes": 62582
+    },
+    "assets/characters/lena/legacy/lenaPortrait.webp": {
+      "sha256": "5a9592fb6dda4d1576e5d1a6232f800a5f0c4ae4dee281f9400cf836c19d1a14",
+      "bytes": 31600
+    },
+    "assets/characters/lena/loss.webp": {
+      "sha256": "1226d9b60c26453f8fc57544aa0e2d570cea2dffc4a3e96fca5e3eae1a5adbcd",
+      "bytes": 17374
+    },
+    "assets/characters/lena/narrative-bust/angry.webp": {
+      "sha256": "2626350aeb33ac1248d7c3971aa12d5de49e764db85ad9acc2cf992ff4579a52",
+      "bytes": 101710
+    },
+    "assets/characters/lena/narrative-bust/determined.webp": {
+      "sha256": "7b6a5a57e567b7bc787533e4fa58f2ec7522b8b6ce735ce6e978eac641b9fc9c",
+      "bytes": 98116
+    },
+    "assets/characters/lena/narrative-bust/embarrassed.webp": {
+      "sha256": "ebe06c6dee860f9e3c7d13c1b3396aae34893af074ee8e5e86beda2a7b5ffef0",
+      "bytes": 98618
+    },
+    "assets/characters/lena/narrative-bust/neutral.webp": {
+      "sha256": "4a5377cb3fef3d0ebbfafb8e63c6e2290fcdf6184e267819ccf502689c1be189",
+      "bytes": 90614
+    },
+    "assets/characters/lena/narrative-bust/relieved.webp": {
+      "sha256": "6c08e964501d17da136a3705f2a8ef84003c243b804ea896f65c01a84dba1de0",
+      "bytes": 96372
+    },
+    "assets/characters/lena/narrative-bust/sad.webp": {
+      "sha256": "52b9ebc316e4b7d0b34d18cc9310c915584d183063bdf04887e6a6af7febcae0",
+      "bytes": 88646
+    },
+    "assets/characters/lena/narrative-bust/smile.webp": {
+      "sha256": "1521673204f7384bae75443a849e4cbef642855bdd5d75a7c1ca90cf0bb5336d",
+      "bytes": 98632
+    },
+    "assets/characters/lena/narrative-bust/surprised.webp": {
+      "sha256": "1bbd22ff61e300d995402d5dab327728f048131569c5cabf5aa4daf68684f608",
+      "bytes": 97742
+    },
+    "assets/characters/lena/narrative-bust/thinking.webp": {
+      "sha256": "239968f14dd538845b368e60f12fa33d1327d05aa54c9b36e565dd6be5a5622b",
+      "bytes": 89012
+    },
+    "assets/characters/lena/narrative-bust/victory.webp": {
+      "sha256": "0ad5bf38acb0a90504aecc2c584e310cb6bdd0f448ea4664a8a5297f2f221f02",
+      "bytes": 121714
+    },
+    "assets/characters/lena/poses/pose-1.webp": {
+      "sha256": "c4dafa71449f43d0280d570d31ad1de8dc990de87ea358a7e5df15151861f82c",
+      "bytes": 59096
+    },
+    "assets/characters/lena/poses/pose-2.webp": {
+      "sha256": "e82b0f8f07c6b7bd3e3a8e2d18c3de9358ba3fcc372bfa205f2fc6270244cb04",
+      "bytes": 66422
+    },
+    "assets/characters/lena/poses/pose-3.webp": {
+      "sha256": "cf860315b0126d62bb6da4b2f9ff7dec87f88ca7aa3c1ba096f2bbc7fb57d027",
+      "bytes": 74972
+    },
+    "assets/characters/lena/poses/pose-4.webp": {
+      "sha256": "d3c82e047f5de36630da551ec117c39d4025972eecf09b8a326973e5d87fc90c",
+      "bytes": 67678
+    },
+    "assets/characters/lena/reactions/legacy-focus.webp": {
+      "sha256": "72e3db9b1312221abf4dfbbc19817dcbca5516bac9e0f5312f1209eabcec0e86",
+      "bytes": 78978
+    },
+    "assets/characters/lena/reactions/legacy-strain.webp": {
+      "sha256": "d742090b81501ccfd3f83b9ef41097c1e6cd4efdd4fd378a918d03b2e4f3d70e",
+      "bytes": 70672
+    },
+    "assets/characters/lena/save.webp": {
+      "sha256": "77b19f03d28b2eb374232e5e119e2c454815c72712028463637659a777e1db3e",
+      "bytes": 18480
+    },
+    "assets/characters/lena/serve.webp": {
+      "sha256": "d64991fece18310b5eaea8f93a1d7aa72b0d7e29422c0961dd7ecaf1cce87c0b",
+      "bytes": 18120
+    },
+    "assets/characters/lena/strain.webp": {
+      "sha256": "7726493481e2e45e8c49da6d9ab10caff6d637db03b334cb3413ae4ac59bfe15",
+      "bytes": 17648
+    },
+    "assets/characters/lena/victory.webp": {
+      "sha256": "dc209f96086b92ab35b68aa549b3ed91a08a3a02322d8fe2590e0691d16bc8c5",
+      "bytes": 21042
+    },
+    "assets/characters/lena/vs.webp": {
+      "sha256": "afe971738f4e11f77d51f3616be6c892a8243fb37ba906c533523095fe3c854a",
+      "bytes": 32726
+    },
+    "assets/characters/linn/chapter/angry.webp": {
+      "sha256": "a4b7f8dd2438ef11349ef61edb5a8f189188cf2ca9a0129290983ac1f233c30a",
+      "bytes": 104130
+    },
+    "assets/characters/linn/chapter/determined.webp": {
+      "sha256": "7b5ea225e0042df4283580cabeaac579921165770d18bc2831b8fadb2029ec46",
+      "bytes": 98930
+    },
+    "assets/characters/linn/chapter/impressed.webp": {
+      "sha256": "560abf514c957619354f882009670f8979260a5c5c5f52aeaaa46c9f6b249d58",
+      "bytes": 91288
+    },
+    "assets/characters/linn/chapter/neutral.webp": {
+      "sha256": "0cd8c332e52f8239f7f809f2109ee39c1419b727d376c205a69370701d424a0f",
+      "bytes": 90244
+    },
+    "assets/characters/linn/chapter/relieved.webp": {
+      "sha256": "0c6f7714a436e43c04901ffee885cc4cb12b6fb56a7d62ccaa24813736258a95",
+      "bytes": 91562
+    },
+    "assets/characters/linn/chapter/sad.webp": {
+      "sha256": "6fc993da9f9b9ae8b1d914629b2aee79775347d31f0b2ca152c6983f55f8480d",
+      "bytes": 90710
+    },
+    "assets/characters/linn/chapter/smile.webp": {
+      "sha256": "8e76272e063fc1671e5ef7d6e858d50d26984c52c3781a74ca74eb8231d2ce4e",
+      "bytes": 89264
+    },
+    "assets/characters/linn/chapter/surprised.webp": {
+      "sha256": "f90b42ea11012b93ce968253637a44e2228da29687532a22ae2080810cec0dda",
+      "bytes": 92324
+    },
+    "assets/characters/linn/chapter/thinking.webp": {
+      "sha256": "820a207026d3f728cfb39fb663ce21e5fba0200d5470d0954e5092578f8aaa0d",
+      "bytes": 84410
+    },
+    "assets/characters/linn/chapter/victory.webp": {
+      "sha256": "9193ab7b187d77ef2585f8123fa9e771fbf52757636c033e2fc231966620f4d3",
+      "bytes": 113664
+    },
+    "assets/characters/linn/narrative-bust/angry.webp": {
+      "sha256": "85a8c8c8cba87c0a9523a1bd5873de2fb26acac9e16bb37938f7eb5861059fe2",
+      "bytes": 106108
+    },
+    "assets/characters/linn/narrative-bust/determined.webp": {
+      "sha256": "2505c39822499b3027902cfb47cb281676aaf6fe2624f26bcfde9bfb8d364152",
+      "bytes": 99888
+    },
+    "assets/characters/linn/narrative-bust/impressed.webp": {
+      "sha256": "a8dd5c8c8401407de2ba223a19575629be3d14cdb58c9d09b0a2c3098f1dcdbd",
+      "bytes": 93134
+    },
+    "assets/characters/linn/narrative-bust/neutral.webp": {
+      "sha256": "f0a8af7cff0bfa11cd5f8db0aa7325d56d1b47bb763ca16f385305edc949db52",
+      "bytes": 90580
+    },
+    "assets/characters/linn/narrative-bust/relieved.webp": {
+      "sha256": "d66ef8024375165a9d65619807630bb382ad28c456000b8da7b1ba1513269c44",
+      "bytes": 92384
+    },
+    "assets/characters/linn/narrative-bust/sad.webp": {
+      "sha256": "37389a1c817634a105edc81a2d596c82c25e81e15a7a85f447293276693044e3",
+      "bytes": 91306
+    },
+    "assets/characters/linn/narrative-bust/smile.webp": {
+      "sha256": "d109aacc8ff09218333b79b58b288095b89ec687746d6a76c4c64b8aaf48348b",
+      "bytes": 89814
+    },
+    "assets/characters/linn/narrative-bust/surprised.webp": {
+      "sha256": "4c4f62a60897da7c9b4195bf6df8eaa9bc2e5c13aaf07781cc4d8c6034a046e4",
+      "bytes": 92442
+    },
+    "assets/characters/linn/narrative-bust/thinking.webp": {
+      "sha256": "7f4349a46f989a1c023887c0d06b7299a9e69035637269d7941a5c7912b00c07",
+      "bytes": 83810
+    },
+    "assets/characters/linn/narrative-bust/victory.webp": {
+      "sha256": "f12fd61db14d41b96e943fd0f8c7ffd2ad229259ff975cba483a064e90c52cf1",
+      "bytes": 115116
+    },
+    "assets/characters/linn/poses/linn_block.webp": {
+      "sha256": "7d6210b24284e3e19824db7d6f34121fb3e7033a83fb3cbc21eb778df83966c5",
+      "bytes": 42946
+    },
+    "assets/characters/linn/poses/linn_forehand.webp": {
+      "sha256": "39b7290d99ecb05b5c024ebdca50b270fca21f2db168bbd68fea7e750159e207",
+      "bytes": 42608
+    },
+    "assets/characters/linn/poses/linn_ready.webp": {
+      "sha256": "a9195b09f91c127f47195e4d5306e1400789cd282c44a189de2a7d02195d3a58",
+      "bytes": 39474
+    },
+    "assets/characters/linn/poses/linn_recovery.webp": {
+      "sha256": "73fb1ec586ff0cdd2e1686eb0f0374e27bca6ec0727f2450826cc258dafce506",
+      "bytes": 40918
+    },
+    "assets/characters/linn/reactions/calm.webp": {
+      "sha256": "dc3305db640c874e8a73ca7922aa6cb9768469b84ac6e67db8048f91bb7f0b62",
+      "bytes": 19448
+    },
+    "assets/characters/linn/reactions/master.webp": {
+      "sha256": "85d85d6175a50e32dacfe99d51a1031034645f08cfcdaf2008d7419e2c881467",
+      "bytes": 18362
+    },
+    "assets/characters/linn/reactions/shout.webp": {
+      "sha256": "3e7a410dfb6ff88431cd1e5085262cf905783aa43326460ff945537418aa3ea8",
+      "bytes": 19658
+    },
+    "assets/characters/linn/reactions/strain.webp": {
+      "sha256": "48c929bbf466b4cf846b74f4ad284b0ce98d048d83c54d5cac3c66e24c3a9a90",
+      "bytes": 19190
+    },
+    "assets/characters/nagi/nagi.webp": {
+      "sha256": "b92fc85561548e29444b9b728ba26d05efa4e63fc07a8ba6ccddb2a606d5eec1",
+      "bytes": 17470
+    },
+    "assets/characters/nagi/nagiTransparent.webp": {
+      "sha256": "27e41c34e3c528151712f58c5da3fa8bc9855a39ce3c09f5b0ecdb32d6d1fa27",
+      "bytes": 19184
+    },
+    "assets/command-art/action-backhand-drive.webp": {
+      "sha256": "ab439c962f2a63d148bf6f0ebe719af3292ecbebe0be9d9b1c2cbcd3ed476334",
+      "bytes": 23514
+    },
+    "assets/command-art/action-block.webp": {
+      "sha256": "5380e731afa01f1174c43408a787bf4ba01cca64392ae4c40073f162ec5bf829",
+      "bytes": 16776
+    },
+    "assets/command-art/action-emergency-save.webp": {
+      "sha256": "73cc234555868ee8f99f2f032288d3e595a7b6bdd738ccf7e4d9418fc5f064f4",
+      "bytes": 23724
+    },
+    "assets/command-art/action-forehand-loop.webp": {
+      "sha256": "36249dd444f20d733e1c17ce9bcc49af64b4b7185c5a476bb642138bcb66fc41",
+      "bytes": 27742
+    },
+    "assets/command-art/action-lob.webp": {
+      "sha256": "9efba0cf72d52399d1ed7192420c8be7f8cb194bc3f9099289f710ed26b86f6e",
+      "bytes": 11930
+    },
+    "assets/command-art/action-push.webp": {
+      "sha256": "2ed179e74762d38ce93b066717a19d57e91c14e4b5b52b84f68a14669fbaee66",
+      "bytes": 19922
+    },
+    "assets/command-art/action-smash.webp": {
+      "sha256": "b315ee3cbed4916cf6420451923b881a0de4325c3b127560b8d5d47ea8c9edbb",
+      "bytes": 27568
+    },
+    "assets/command-art/foot-normal.webp": {
+      "sha256": "0aefd6b41c58681003e717ff72ce71e8e74eaa3e978770317e919baea69996c1",
+      "bytes": 3494
+    },
+    "assets/command-art/foot-reach.webp": {
+      "sha256": "a9e19019568eef3ec422371958c3e48c0719aba6a81c8fc2d85b0efe359cbcf3",
+      "bytes": 4554
+    },
+    "assets/command-art/foot-side.webp": {
+      "sha256": "9818f5d27b531a1a15fbaf65fbc82c05c0699ec2f512c7505b82f30a938c5fed",
+      "bytes": 4624
+    },
+    "assets/command-art/generic-technique.webp": {
+      "sha256": "2e2006826128adb418b549d8d28ca05b976d3eb6a4778aab5e23385be0aecd27",
+      "bytes": 3380
+    },
+    "assets/command-art/modifier-normal.webp": {
+      "sha256": "1fb5902ede99352e59becfb9aa7898ef8e9a4a6d49af79e3fc47cc323fa32fa9",
+      "bytes": 2922
+    },
+    "assets/command-art/modifier-power.webp": {
+      "sha256": "7647cd2aa56faed47268177f697391e7a7e709121644b7447ae61dcbda460ac1",
+      "bytes": 4562
+    },
+    "assets/command-art/modifier-spin.webp": {
+      "sha256": "74cc1e20c14134d4dec3efc6b36ee642b52ea56b5d80b491426e92ec81489a09",
+      "bytes": 4086
+    },
+    "assets/command-art/placement-backhand-short.webp": {
+      "sha256": "cda715463cf6b6fe4529c5b50eb4e13beb53a343402cde393712bb74cf13a80f",
+      "bytes": 2336
+    },
+    "assets/command-art/placement-backhand-wide.webp": {
+      "sha256": "828c51598d70e5ff5c0783bb4b5f4f2fd8e46e6bede874a8ccacf565a6f3b18b",
+      "bytes": 2354
+    },
+    "assets/command-art/placement-forehand-short.webp": {
+      "sha256": "d8f3d1959a83811a792f61f66737a050b8cafe48b0bf106ae70c726c44a93c69",
+      "bytes": 2390
+    },
+    "assets/command-art/placement-forehand-wide.webp": {
+      "sha256": "07c2955a901dbf580706bbbf574a0556de4b92a1d447d578d6ae7f250f1df6ba",
+      "bytes": 2358
+    },
+    "assets/command-art/placement-middle-long.webp": {
+      "sha256": "daafc185bf43f093f49558956426413b3f256a9bc27cfb16b945ddc6986c8524",
+      "bytes": 2368
+    },
+    "assets/command-art/placement-middle-short.webp": {
+      "sha256": "8d8c13e2d922722de9df3798ee35e111ea93e003aaa4b2e1582d9c41bedb1f54",
+      "bytes": 2374
+    },
+    "assets/command-art/preset-backhand-drive.webp": {
+      "sha256": "0a9790b2e02752fcf0279f4acf73545fe0cd7ab7fb28bdd183d400a71e4d5d40",
+      "bytes": 7426
+    },
+    "assets/command-art/preset-block.webp": {
+      "sha256": "0c63ee0596539de64f4c5fa268e34fe7652d425561905b7adc46308f72090fc2",
+      "bytes": 7170
+    },
+    "assets/command-art/preset-lob.webp": {
+      "sha256": "5f060b739515a256221d535b8b090302e64360d983801f80f3890b11bdaca3ae",
+      "bytes": 7066
+    },
+    "assets/command-art/preset-push.webp": {
+      "sha256": "4d85786299f2e7dfa3f47a5f2effd989c36b33e0c6719c0ad37b6a99314b88a7",
+      "bytes": 6886
+    },
+    "assets/command-art/preset-serve-backspin.webp": {
+      "sha256": "0d5cee3f4e97af7d76d999f2e94a1f35e9633272834b296880811703a3277c73",
+      "bytes": 7752
+    },
+    "assets/command-art/preset-serve-fast-long.webp": {
+      "sha256": "0c6b3854974a4cce7ef13cfe67d9f2953104714153618d633a93ed71b0453f49",
+      "bytes": 7272
+    },
+    "assets/command-art/preset-serve-reverse.webp": {
+      "sha256": "c1d746260424a048c1ee536d8e0db2cd80acd6984a296da2c329d0a56dad1eaf",
+      "bytes": 7124
+    },
+    "assets/command-art/preset-serve-short.webp": {
+      "sha256": "6dfecca95ed877e26b47a74e18d5fa70da8a722fffede5d35cf7f1fc578fa5e1",
+      "bytes": 7390
+    },
+    "assets/command-art/preset-smash.webp": {
+      "sha256": "f458123bd99629beef17bba7e365a362afa04a1410fb3628ca963c69970b3a02",
+      "bytes": 6916
+    },
+    "assets/command-art/serve-backhand.webp": {
+      "sha256": "706ff095bab2347e8b24f3751422cba7f613ae81dbca2485a56ea81c15c064c5",
+      "bytes": 18280
+    },
+    "assets/command-art/serve-forehand.webp": {
+      "sha256": "beabc77ee9217ff74f12bf275ebb1354e8bb60b1fc37e5e74544d1c660a9326f",
+      "bytes": 21276
+    },
+    "assets/command-art/serve-hook.webp": {
+      "sha256": "88fee4fe362ca65ebdeefc87b3ecb944d5601028ba8e6c29f04f35ccb6b1cf8a",
+      "bytes": 18966
+    },
+    "assets/command-art/serve-reverse.webp": {
+      "sha256": "40904273cc827812bf776e4ee99b9dbff487440df6290905b2e7d0a41b0f72d4",
+      "bytes": 17536
+    },
+    "assets/command-art/speed-normal.webp": {
+      "sha256": "84da857899d0119eb9c093ac3c0b0db693da3038802654937efa28dfc2c16ce4",
+      "bytes": 3738
+    },
+    "assets/command-art/spin-none.webp": {
+      "sha256": "d2dd5ce65daa7d79a7cdd62355b1f1d2c784435098367054252393c9d1f9f3d4",
+      "bytes": 3314
+    },
+    "assets/command-art/spin-side-top.webp": {
+      "sha256": "375dd90610ab14c98f441a79fdc86b183c82e099cc815ee85524b5731d4fcfa3",
+      "bytes": 6700
+    },
+    "assets/command-art/spin-side-under.webp": {
+      "sha256": "e51da69e7bc12ef970b72268d365d764f25c7906e20740ba9971e16e3eda339b",
+      "bytes": 6814
+    },
+    "assets/command-art/spin-side.webp": {
+      "sha256": "6b3cf449509ac261a63207a06b154f007596e45afc38e8f45855384b3d60e5c6",
+      "bytes": 6334
+    },
+    "assets/command-art/spin-top.webp": {
+      "sha256": "165bafc1a2febacc69010d215cd3af2def81a4700dcacfbc15c469711ba3c398",
+      "bytes": 6780
+    },
+    "assets/command-art/spin-under.webp": {
+      "sha256": "a2f9379d6a91a590c86eeb8d083830a84e61b2869b4c7754dda333098a2b8f11",
+      "bytes": 6958
+    },
+    "assets/command-art/strength-normal.webp": {
+      "sha256": "2f56f60ce19e075d26365c4cf94e8a950c38accfb1f6c571404a1faf7f3a9466",
+      "bytes": 8082
+    },
+    "assets/command-art/strength-strong.webp": {
+      "sha256": "ddca442c75b59c2a6160373bd33584a6646e9b7f262a1fd73d39bf19e69851e2",
+      "bytes": 12394
+    },
+    "assets/command-art/strength-weak.webp": {
+      "sha256": "cf94e5b76c631b792fd3b2241900b55a3e6dc4f27c4b7b4a72000f6faefe6181",
+      "bytes": 4944
+    },
+    "assets/icons/0c82937f86e8a3b3.svg": {
+      "sha256": "0c82937f86e8a3b360e9c4b5727193dbc8f8983acfc66da41d90e1c1671d1556",
+      "bytes": 379
+    },
+    "assets/icons/1716f833a09db191.svg": {
+      "sha256": "1716f833a09db191dd7d926081336d32a05b9b261ae7a085b69213f2d7b6b59a",
+      "bytes": 1001
+    },
+    "assets/icons/195619ba8e6d910b.svg": {
+      "sha256": "195619ba8e6d910bf2b93bf91c224776d3232ab2c3d62cc4d5c7cd1a16cf471a",
+      "bytes": 2894
+    },
+    "assets/icons/22e3145b48338ffd.svg": {
+      "sha256": "22e3145b48338ffd4ced045db4e2f70f5ae69aa7f92b6a9ca798d7838814debd",
+      "bytes": 727
+    },
+    "assets/icons/2c343daf24d36599.svg": {
+      "sha256": "2c343daf24d365991bb18e93d17622b3a0d9e7c41a6475b065b322b55bedebc3",
+      "bytes": 2894
+    },
+    "assets/icons/3297686a432d7ac2.svg": {
+      "sha256": "3297686a432d7ac2a6b2f77c96a1e33ec42220741304ded1349ad88b8bcc4cad",
+      "bytes": 425
+    },
+    "assets/icons/34402498b0def695.svg": {
+      "sha256": "34402498b0def69586698a24a2b34fdfa084849995e449b7219974ccfb375407",
+      "bytes": 413
+    },
+    "assets/icons/4b334aea3628e840.svg": {
+      "sha256": "4b334aea3628e8401ea9a8e3e68f7be6603251ce547b32f890b200bb0244c636",
+      "bytes": 3277
+    },
+    "assets/icons/5015609232beec8f.svg": {
+      "sha256": "5015609232beec8f48e2cfcf7b42686414e42c471ac67d6a5af55a8e53c455db",
+      "bytes": 335
+    },
+    "assets/icons/614edbadc2a5ab3b.svg": {
+      "sha256": "614edbadc2a5ab3b9635f868a51651f91b0111beb79371d9b2fc391d3b087571",
+      "bytes": 776
+    },
+    "assets/icons/63980a5297b297ca.svg": {
+      "sha256": "63980a5297b297ca915227d585db2333bd0f68f61de367b90752a8b7d3daaa2a",
+      "bytes": 277
+    },
+    "assets/icons/63ddd9f2f56b1114.svg": {
+      "sha256": "63ddd9f2f56b1114b68b67db83c23fb8943a465a694f19f724f014a76b1808dc",
+      "bytes": 334
+    },
+    "assets/icons/69f781225c33ccbb.svg": {
+      "sha256": "69f781225c33ccbb8e6bac44d92e87c548aee78c8fc5c96687f4594e9755f9c0",
+      "bytes": 727
+    },
+    "assets/icons/6a063665352c0f19.svg": {
+      "sha256": "6a063665352c0f19c460f2008474edde16c776701d9bcb4ea95ab5dc7311c5c5",
+      "bytes": 727
+    },
+    "assets/icons/6a86a9d64ad51caa.svg": {
+      "sha256": "6a86a9d64ad51caa30ef986a78dbeb95336c20ac80baf230c92ea5afd7463b4b",
+      "bytes": 3277
+    },
+    "assets/icons/6cfa7b28cedbdcc0.svg": {
+      "sha256": "6cfa7b28cedbdcc016e71a054ee7530b9bf7c3aa093a7ee66b9672fc035d3c7b",
+      "bytes": 850
+    },
+    "assets/icons/76ea40a89d2a0c7d.svg": {
+      "sha256": "76ea40a89d2a0c7dc30a7a0e324ab5a25f9d297b9b65e5d66b00544e86efb857",
+      "bytes": 426
+    },
+    "assets/icons/7b9637a60b861888.svg": {
+      "sha256": "7b9637a60b861888539643ce3874a7b73b5013a7d4fe969993fd4900b276bfed",
+      "bytes": 372
+    },
+    "assets/icons/85bb1c2b910a4963.svg": {
+      "sha256": "85bb1c2b910a496353c74c72cc9a881c18c19824e89ab8087b2f14da3d55dca6",
+      "bytes": 372
+    },
+    "assets/icons/87b3484e4f2b370f.svg": {
+      "sha256": "87b3484e4f2b370fed8b238b363869db61fe3b7621a20e418c46e2707c0eb7c8",
+      "bytes": 335
+    },
+    "assets/icons/89cfe0461b6af14b.svg": {
+      "sha256": "89cfe0461b6af14b1e9b97826be102d875dcdcc4e2a2995d5aac984bf39a22fb",
+      "bytes": 291
+    },
+    "assets/icons/949462de7afc3986.svg": {
+      "sha256": "949462de7afc398625c2dbf14683d197cea1e682c11cc72ddb3c1fc46896134f",
+      "bytes": 776
+    },
+    "assets/icons/9b317f8e5f67787c.svg": {
+      "sha256": "9b317f8e5f67787c3b75d65db5d2fad6aeb72eaa3b201f5ae4a9512d4a985735",
+      "bytes": 335
+    },
+    "assets/icons/a2f198138f870eb2.svg": {
+      "sha256": "a2f198138f870eb2e4ca528564119295641066753e53186387c6ca15671e2e2d",
+      "bytes": 334
+    },
+    "assets/icons/a5a54cab417743e3.svg": {
+      "sha256": "a5a54cab417743e3d32fc5adb194949a5766b513d2e4214ea3ec8138483bd35d",
+      "bytes": 321
+    },
+    "assets/icons/bd6e64e9552c50a3.svg": {
+      "sha256": "bd6e64e9552c50a32ff0780f51258a8235897952633c259d4778de2133712a51",
+      "bytes": 563
+    },
+    "assets/icons/d0a72e33fb35b3ae.svg": {
+      "sha256": "d0a72e33fb35b3ae49f0a01023289c245958d2cdcdfdd5ed0eca5fa96e6fd782",
+      "bytes": 340
+    },
+    "assets/icons/d3464887b8542756.svg": {
+      "sha256": "d3464887b85427565b82e859ad0f423fd51dde4a812622eb74a7033b88d97f42",
+      "bytes": 372
+    },
+    "assets/icons/f6cb6895e2f7313d.svg": {
+      "sha256": "f6cb6895e2f7313d31528d306a2f7d44b7ab79178998c7a648e335da805cc367",
+      "bytes": 425
+    },
+    "assets/icons/f6ccdd037490d943.svg": {
+      "sha256": "f6ccdd037490d943dde31d7cc42c18e7e36a0f604a37716e6e9d7888b15aba36",
+      "bytes": 312
+    },
+    "assets/icons/fd6cb0663f76a1c4.svg": {
+      "sha256": "fd6cb0663f76a1c4e31afea12c356a8dbbfa689024eb42ce9188ca5e3c6e1921",
+      "bytes": 341
+    },
+    "assets/icons/ff9f57e115bdc8d4.svg": {
+      "sha256": "ff9f57e115bdc8d4111afe6c27f0728a9fcbe926ff4b722683f7c1cd6366a995",
+      "bytes": 426
+    },
+    "assets/icons/foot-normal.svg": {
+      "sha256": "0b9cdb35974b6da19b0fa8d50073393872d042c19e62ed978f4541087c66236e",
+      "bytes": 1235
+    },
+    "assets/icons/foot-reach.svg": {
+      "sha256": "9bd9f5151198476d242aa5bd2d89771c0c5bc363ec45ccf78fdd7b22dc831d8a",
+      "bytes": 1342
+    },
+    "assets/icons/foot-side.svg": {
+      "sha256": "0639e3cd5264e7abedc02b8b2d761c5e6b6d14995f6fb2a9fe83c139780fc224",
+      "bytes": 1342
+    },
+    "assets/icons/generic-technique.svg": {
+      "sha256": "e7162e28c66c8815b4158fc784e3fa3e72e238d13858fcebc6cd09aa51245182",
+      "bytes": 1225
+    },
+    "assets/icons/modifier-normal.svg": {
+      "sha256": "ac8dcc2d7df0da7d90171faa43f072c4b0826478f543b4a36b4363056c1d77fe",
+      "bytes": 1007
+    },
+    "assets/icons/modifier-power.svg": {
+      "sha256": "cef745ac7abe29d01aafa9149ba63fd0ee937927af88eedadb0450c7292f4d2f",
+      "bytes": 1204
+    },
+    "assets/icons/modifier-spin.svg": {
+      "sha256": "8243added838403b792beef345e0834a9478f28db2f16083af9556dc6fbd0189",
+      "bytes": 1045
+    },
+    "assets/icons/placement-backhand-short.svg": {
+      "sha256": "91f319d1b5421ece8b5e43df05bdd2ee2e6d2a92522ebead15c20dec30f6ce6f",
+      "bytes": 1162
+    },
+    "assets/icons/placement-backhand-wide.svg": {
+      "sha256": "a03aed45ba8ad50fb8fb3d8c755e1f476da4761b70f0ff8b42cf692e3946489b",
+      "bytes": 1159
+    },
+    "assets/icons/placement-forehand-short.svg": {
+      "sha256": "7de6fe048ca1caa0378bdccbc849e262dadd816588fd008f35b1a9d6f32103a7",
+      "bytes": 1162
+    },
+    "assets/icons/placement-forehand-wide.svg": {
+      "sha256": "c2bc5c4a51c662e70c2163851779b5fcf548d9e33db75541ac3fd417ccffc2fd",
+      "bytes": 1159
+    },
+    "assets/icons/placement-middle-long.svg": {
+      "sha256": "66c597150a8465377e211d666a6e130142dcf1328431b415704d790e73c4f5ff",
+      "bytes": 1159
+    },
+    "assets/icons/placement-middle-short.svg": {
+      "sha256": "962e78b16c9869db4e5b2671253367231564e94d66197aca01942663a246ec86",
+      "bytes": 1162
+    },
+    "assets/icons/speed-normal.svg": {
+      "sha256": "d37a2fad9aefbce6f1e9cf227556d07e6f38057217951b0da3489203e057412a",
+      "bytes": 1105
+    },
+    "assets/icons/spin-none.svg": {
+      "sha256": "a32776c3dcde446f5cbd7753764bb8d6455d75611b931071ba3f24cd58e0666e",
+      "bytes": 970
+    },
+    "assets/icons/spin-side-top.svg": {
+      "sha256": "01f05c7ad56c1bbb94f228ec0d98dbe6689ed0409199d3e8c6686ee05a98efe5",
+      "bytes": 1180
+    },
+    "assets/icons/spin-side-under.svg": {
+      "sha256": "51bac7d9deefe1d3bb5d522265a7abef1eb42a627435d83eb09f81194c3e47f0",
+      "bytes": 1181
+    },
+    "assets/icons/spin-side.svg": {
+      "sha256": "8edc8f971c2e40cf22ffdb7ae1000d6d99e2250ca7487d7cabaeab40322f6e65",
+      "bytes": 1179
+    },
+    "assets/icons/spin-top.svg": {
+      "sha256": "219dcecba2bc866996b1e87671f574c2cf2680bb6151825e106d0891639d7226",
+      "bytes": 1180
+    },
+    "assets/icons/spin-under.svg": {
+      "sha256": "62062bba81e93a0954b4bfa6dd47cbe914adcf96db8d88b23ccfae437328eece",
+      "bytes": 1180
+    },
+    "assets/icons/strength-normal.svg": {
+      "sha256": "eeaa3e4ce7863493c6146acd3d2364cf9e2d6708cc17cdd861d0b75f05e38b40",
+      "bytes": 1233
+    },
+    "assets/icons/strength-strong.svg": {
+      "sha256": "97d27602c390aba4200d7a8539d8b0b404209bbbc33a24f96f971e14f3b8a7f1",
+      "bytes": 1411
+    },
+    "assets/icons/strength-weak.svg": {
+      "sha256": "d84caa0de752cf798e90cd6de469f48f64d7741c7bfc8abd30d05798801ca73d",
+      "bytes": 1055
+    },
+    "assets/images/cd8589f4e65fb45a.webp": {
+      "sha256": "134f084ee90c6b2da7bff933805727641b41c0aa0f552521f65c5233edbe2a03",
+      "bytes": 27826
+    },
+    "assets/venue/gym-main.webp": {
+      "sha256": "e00ee5c74341989080af5a22079a960859e8d424888826503f1cd0c976f3d19b",
+      "bytes": 194786
+    }
+  }
+}

@@ -1,0 +1,3 @@
+const courtObserver=new ResizeObserver(layoutCourt);courtObserver.observe(q('.matchscene'));courtObserver.observe(q('.hud'));document.fonts?.ready.then(layoutCourt);
+const opening=q('.bpe2-start');opening.innerHTML=MatchPresentation.opening();
+opening.querySelector('button').onclick=async()=>{void CinematicAssets.prefetch(OpponentMaterial.id);const btn=opening.querySelector('button');btn.disabled=true;const ready=BattleAudio.unlock();syncMusic();q('.audio-status').textContent='載入戰鬥音效…';await Promise.race([ready,new Promise(r=>setTimeout(r,5000))]);const diag=BattleAudio.diagnostics();if(sound&&diag.decoded!==diag.expected)console.warn('TTT audio incomplete',diag);opening.hidden=true;MatchPlay.reset();layoutCourt();CharacterMotion.start();};

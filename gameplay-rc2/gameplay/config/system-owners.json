@@ -1,0 +1,51 @@
+{
+  "combat": [
+    "js/contextual-combat.js",
+    "js/combat-forecast-rules.js",
+    "js/match-lifecycle.js"
+  ],
+  "progression": [
+    "js/progression.js"
+  ],
+  "match-presentation": [
+    "js/match-presentation.js",
+    "js/character-presentation-registry.js"
+  ],
+  "command-ui": [
+    "js/decision-ui-header.js",
+    "js/decision-render-interaction.js",
+    "js/command-lettering.js",
+    "js/presentation-state-adapters.js"
+  ],
+  "character-art": [
+    "js/asset-registry.js",
+    "js/character-material-registry.js",
+    "js/linn-registry.js",
+    "js/match-config-art.js"
+  ],
+  "cinematics": [
+    "js/cinematic-assets.js",
+    "js/cinematic-controller.js",
+    "js/battle-presentation.js",
+    "js/narrative-presentation.js",
+    "js/chapter-reaction-system.js"
+  ],
+  "court-and-hud": [
+    "js/court-pose-motion.js",
+    "js/character-hud-narrative.js",
+    "js/rally-presentation.js"
+  ],
+  "audio": [
+    "js/battle-audio.js"
+  ],
+  "navigation": [
+    "js/menu-input-routing.js"
+  ],
+  "startup": [
+    "js/bootstrap.js"
+  ],
+  "shared-rendering": [
+    "js/manga-type.js",
+    "js/presentation-controllers.js"
+  ]
+}
