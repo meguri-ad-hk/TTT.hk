@@ -1,0 +1,961 @@
+{
+  "checks": {
+    "lena-390x667": {
+      "geometry": {
+        "panel": {
+          "x": 0,
+          "y": 411,
+          "w": 390,
+          "h": 256,
+          "bottom": 667,
+          "radius": "0px",
+          "animation": "none",
+          "font": "16px"
+        },
+        "court": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 411,
+          "bottom": 411,
+          "radius": "0px",
+          "animation": "none",
+          "font": "16px"
+        },
+        "forecast": {
+          "x": 6,
+          "y": 490,
+          "w": 74,
+          "h": 15,
+          "bottom": 505,
+          "radius": "0px",
+          "animation": "none",
+          "font": "14px"
+        },
+        "card": {
+          "x": 6,
+          "y": 515,
+          "w": 90.75,
+          "h": 96,
+          "bottom": 611,
+          "radius": "3px",
+          "animation": "ttt-select-breathe",
+          "font": "16px"
+        },
+        "btn": {
+          "x": 197.5,
+          "y": 617,
+          "w": 186.5,
+          "h": 44,
+          "bottom": 661,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "name": {
+          "x": 10,
+          "y": 23.703125,
+          "w": 36.0625,
+          "h": 15.59375,
+          "bottom": 39.296875,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "g": {
+          "x": 89,
+          "y": 22,
+          "w": 22,
+          "h": 19,
+          "bottom": 41,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "pts": {
+          "x": 112,
+          "y": 22,
+          "w": 26,
+          "h": 19,
+          "bottom": 41,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "nagi": {
+          "x": 6,
+          "y": 66,
+          "w": 133.96875,
+          "h": 31.6875,
+          "bottom": 97.6875,
+          "radius": "2px",
+          "animation": "none",
+          "font": "16px"
+        },
+        "far": {
+          "x": 315,
+          "y": 115.6875,
+          "w": 66,
+          "h": 5,
+          "bottom": 120.6875,
+          "radius": "0px",
+          "animation": "none",
+          "font": "10px"
+        },
+        "near": {
+          "x": 315,
+          "y": 366,
+          "w": 66,
+          "h": 5,
+          "bottom": 371,
+          "radius": "0px",
+          "animation": "none",
+          "font": "10px"
+        },
+        "scroll": false,
+        "labels": [
+          "LENA STA",
+          "HARU STA"
+        ],
+        "decode": []
+      },
+      "usQuick": {
+        "armed": true,
+        "button": "true",
+        "animation": "ttt-idle-sweep"
+      },
+      "customStates": [
+        {
+          "page": 0,
+          "scroll": false,
+          "gap": 6,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 34,
+          "metrics": [
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": null
+        },
+        {
+          "page": 1,
+          "scroll": false,
+          "gap": 6,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 34,
+          "metrics": [
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": false,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": null
+        },
+        {
+          "page": 2,
+          "scroll": false,
+          "gap": 6,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 34,
+          "metrics": [
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": false,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": null
+        },
+        {
+          "page": 3,
+          "scroll": false,
+          "gap": 6,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 34,
+          "metrics": [
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": false,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": null
+        },
+        {
+          "page": 4,
+          "scroll": false,
+          "gap": 6,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 34,
+          "metrics": [
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": false,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": "true"
+        }
+      ],
+      "cancelReturnsQuick": true
+    },
+    "linn-375x560": {
+      "geometry": {
+        "panel": {
+          "x": 0,
+          "y": 328,
+          "w": 375,
+          "h": 232,
+          "bottom": 560,
+          "radius": "0px",
+          "animation": "none",
+          "font": "16px"
+        },
+        "court": {
+          "x": 0,
+          "y": 0,
+          "w": 375,
+          "h": 328,
+          "bottom": 328,
+          "radius": "0px",
+          "animation": "none",
+          "font": "16px"
+        },
+        "forecast": {
+          "x": 5,
+          "y": 404,
+          "w": 71.390625,
+          "h": 15,
+          "bottom": 419,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "card": {
+          "x": 5,
+          "y": 425,
+          "w": 87.5,
+          "h": 81,
+          "bottom": 506,
+          "radius": "3px",
+          "animation": "ttt-select-breathe",
+          "font": "16px"
+        },
+        "btn": {
+          "x": 190,
+          "y": 511,
+          "w": 180,
+          "h": 44,
+          "bottom": 555,
+          "radius": "0px",
+          "animation": "none",
+          "font": "12px"
+        },
+        "name": {
+          "x": 9,
+          "y": 23.203125,
+          "w": 36.0625,
+          "h": 15.59375,
+          "bottom": 38.796875,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "g": {
+          "x": 88,
+          "y": 22,
+          "w": 22,
+          "h": 18,
+          "bottom": 40,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "pts": {
+          "x": 111,
+          "y": 22,
+          "w": 26,
+          "h": 18,
+          "bottom": 40,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "nagi": {
+          "x": 5,
+          "y": 63,
+          "w": 133.96875,
+          "h": 31.6875,
+          "bottom": 94.6875,
+          "radius": "2px",
+          "animation": "none",
+          "font": "16px"
+        },
+        "far": {
+          "x": 300,
+          "y": 112.6875,
+          "w": 66,
+          "h": 5,
+          "bottom": 117.6875,
+          "radius": "0px",
+          "animation": "none",
+          "font": "10px"
+        },
+        "near": {
+          "x": 300,
+          "y": 283,
+          "w": 66,
+          "h": 5,
+          "bottom": 288,
+          "radius": "0px",
+          "animation": "none",
+          "font": "10px"
+        },
+        "scroll": false,
+        "labels": [
+          "LINN STA",
+          "HARU STA"
+        ],
+        "decode": []
+      },
+      "usQuick": {
+        "armed": true,
+        "button": "true",
+        "animation": "ttt-idle-sweep"
+      },
+      "customStates": [
+        {
+          "page": 0,
+          "scroll": false,
+          "gap": 5,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 32,
+          "metrics": [
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.0078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": null
+        },
+        {
+          "page": 1,
+          "scroll": false,
+          "gap": 5,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 32,
+          "metrics": [
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": false,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.0078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": null
+        },
+        {
+          "page": 2,
+          "scroll": false,
+          "gap": 5,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 32,
+          "metrics": [
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": false,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.0078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": null
+        },
+        {
+          "page": 3,
+          "scroll": false,
+          "gap": 5,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 32,
+          "metrics": [
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": false,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.0078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": null
+        },
+        {
+          "page": 4,
+          "scroll": false,
+          "gap": 5,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 32,
+          "metrics": [
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": false,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.0078125,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": "true"
+        }
+      ],
+      "cancelReturnsQuick": true
+    },
+    "lena-390x844": {
+      "geometry": {
+        "panel": {
+          "x": 0,
+          "y": 528,
+          "w": 390,
+          "h": 316,
+          "bottom": 844,
+          "radius": "0px",
+          "animation": "none",
+          "font": "16px"
+        },
+        "court": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 528,
+          "bottom": 528,
+          "radius": "0px",
+          "animation": "none",
+          "font": "16px"
+        },
+        "forecast": {
+          "x": 8,
+          "y": 612,
+          "w": 73.1875,
+          "h": 15,
+          "bottom": 627,
+          "radius": "0px",
+          "animation": "none",
+          "font": "14px"
+        },
+        "card": {
+          "x": 8,
+          "y": 639,
+          "w": 89.75,
+          "h": 145,
+          "bottom": 784,
+          "radius": "3px",
+          "animation": "ttt-select-breathe",
+          "font": "16px"
+        },
+        "btn": {
+          "x": 197.5,
+          "y": 792,
+          "w": 184.5,
+          "h": 44,
+          "bottom": 836,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "name": {
+          "x": 12,
+          "y": 23.703125,
+          "w": 36.0625,
+          "h": 15.59375,
+          "bottom": 39.296875,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "g": {
+          "x": 91,
+          "y": 22,
+          "w": 22,
+          "h": 19,
+          "bottom": 41,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "pts": {
+          "x": 114,
+          "y": 22,
+          "w": 26,
+          "h": 19,
+          "bottom": 41,
+          "radius": "0px",
+          "animation": "none",
+          "font": "13px"
+        },
+        "nagi": {
+          "x": 8,
+          "y": 66,
+          "w": 133.96875,
+          "h": 31.6875,
+          "bottom": 97.6875,
+          "radius": "2px",
+          "animation": "none",
+          "font": "16px"
+        },
+        "far": {
+          "x": 315,
+          "y": 115.6875,
+          "w": 66,
+          "h": 5,
+          "bottom": 120.6875,
+          "radius": "0px",
+          "animation": "none",
+          "font": "10px"
+        },
+        "near": {
+          "x": 315,
+          "y": 483,
+          "w": 66,
+          "h": 5,
+          "bottom": 488,
+          "radius": "0px",
+          "animation": "none",
+          "font": "10px"
+        },
+        "scroll": false,
+        "labels": [
+          "LENA STA",
+          "HARU STA"
+        ],
+        "decode": []
+      },
+      "usQuick": {
+        "armed": true,
+        "button": "true",
+        "animation": "ttt-idle-sweep"
+      },
+      "customStates": [
+        {
+          "page": 0,
+          "scroll": false,
+          "gap": 8,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 34,
+          "metrics": [
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": null
+        },
+        {
+          "page": 1,
+          "scroll": false,
+          "gap": 8,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 34,
+          "metrics": [
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": false,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": null
+        },
+        {
+          "page": 2,
+          "scroll": false,
+          "gap": 8,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 34,
+          "metrics": [
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": false,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": null
+        },
+        {
+          "page": 3,
+          "scroll": false,
+          "gap": 8,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 34,
+          "metrics": [
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": false,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": null
+        },
+        {
+          "page": 4,
+          "scroll": false,
+          "gap": 8,
+          "staGap": 7,
+          "cancel": true,
+          "arenaCancel": false,
+          "nav": 44,
+          "face": 34,
+          "metrics": [
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": false,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0.5,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            },
+            {
+              "center": 0,
+              "fits": true,
+              "hidden": true,
+              "layout": "inline"
+            }
+          ],
+          "animation": "ttt-idle-sweep",
+          "commit": "true"
+        }
+      ],
+      "cancelReturnsQuick": true
+    }
+  },
+  "pageErrors": [],
+  "missingRequests": [],
+  "scope": "Chromium offline inline test harness using exact local assets; deployed files remain external; no HTTP or Safari verification"
+}

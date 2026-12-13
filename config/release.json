@@ -1,5 +1,5 @@
 {
-  "version": "Master Combat 1.0 + CRS 1.0 + Gameplay UI 2.0",
+  "version": "Master Combat 1.0 + CRS 1.0 + Gameplay UI 2.1",
   "baseline": "Beta2R",
   "public": "index.html",
   "internal": "index.html?opponent=linn",

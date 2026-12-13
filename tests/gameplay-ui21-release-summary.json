@@ -1,0 +1,19 @@
+{
+  "baseline": "Master CRS1 + Gameplay UI 2.0",
+  "version": "Gameplay UI 2.1",
+  "customPagesChecked": 19,
+  "browserScenarios": 4,
+  "minForecastGapPx": 5,
+  "minOpponentStaLabelGapPx": 7,
+  "maxMetricCenterDeviationPx": 0.5078125,
+  "visualButtonHeightPx": [
+    32,
+    34
+  ],
+  "touchTargetHeightPx": 44,
+  "allCustomChecksPassed": true,
+  "errors": [],
+  "assetsUnchanged": 237,
+  "unchangedFiles": 283,
+  "scope": "Offline Chromium browser checks on three viewport sizes, real response state reached using skip profile; custom navigation, selection and armed confirm tested; no full match regression or Safari/live GitHub verification."
+}
