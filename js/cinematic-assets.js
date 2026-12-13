@@ -9,8 +9,8 @@ const CinematicAssets=(()=>{
  function action(id,i,m){if(id==='haru'){const tech=i>=5&&i<=8?(m?.serveChoice?.tech||servePreset(i).tech):null;return path(id,((tech&&serve[tech])||playerAction[i]||'forehand')+'.webp');}if(id==='lena')return [2,4,9,10].includes(i)?null:path(id,(i>=5&&i<=8?'serve':'attack')+'.webp');return null; /* Linn has court poses but no dedicated full-screen action artwork yet. */}
  // Explicitly qualified portrait roles; chapter busts have transparent background and visible faces.
  const narrativeRoles=Object.freeze({determined:['determined'],strain:['determined','angry'],save:['relieved','determined'],shock:['surprised'],loss:['sad']});
- function narrativeCandidates(id,role){if(!['haru','lena','linn'].includes(id))return [];return (narrativeRoles[role]||[]).map(f=>path(id,'chapter/'+f+'.webp'));}
- async function narrative(id,role){return resolve(narrativeCandidates(id,role),{minWidth:320,minHeight:280});}
+ function narrativeCandidates(id,role){if(!['haru','lena','linn'].includes(id))return [];return (narrativeRoles[role]||[]).map(f=>path(id,'narrative-bust/'+f+'.webp'));}
+ async function narrative(id,role){return resolve(narrativeCandidates(id,role),{minWidth:220,minHeight:240});}
  function reaction(id,win,level,index=0){if(id==='haru')return path(id,win?(level==='match'?'victory.webp':index%2?'celebrationAlt.webp':'celebration.webp'):'reactions/legacy-loss.webp');return face(id,win?'victory':'loss').src;}
  /* Role-safe candidate chains. A failed request is never treated as a successful render. */
  function reactionCandidates(id,win,level,index=0){const primary=reaction(id,win,level,index);let rest=[];if(id==='haru'){rest=win?(level==='match'?['reactions/legacy-victory.webp','celebration.webp','celebrationAlt.webp']:['celebration.webp','celebrationAlt.webp','reactions/legacy-victory.webp']):['defeat.webp'];}return [...new Set([primary,...rest.map(f=>path(id,f))].filter(Boolean))];}

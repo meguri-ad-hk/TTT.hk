@@ -24,6 +24,7 @@
     "court-pose-motion.js",
     "rally-presentation.js",
     "cinematic-controller.js",
+    "match-presentation.js",
     "match-lifecycle.js",
     "chapter-reaction-system.js",
     "bootstrap.js"
@@ -32,25 +33,28 @@
     "gameplay-base.css",
     "narrative-layout.css",
     "layout-system.css",
-    "cinematic-system.css"
+    "cinematic-system.css",
+    "match-presentation.css"
   ],
   "bgmDefault": false,
   "chapterReactionSystem": "1.0",
-  "version": "Master Combat + CRS1 + Gameplay UI 2.6.2 / Cinematic 2.3 RC",
-  "upgrade_from": "UI 2.6.1 / Cinematic 2.3",
+  "version": "TTT Gameplay UI 2.7 RC1 / Match Lifecycle 1.0",
+  "upgrade_from": "UI 2.6.x / CRS1",
   "combat_formula_changed": false,
   "qa": {
-    "current": "Targeted Chromium inline checks; live HTTP/Safari and full match pending",
-    "safari_live": "pending",
-    "runtime_report": "ENGINEERING/runtime-qa.json (local only)"
+    "status": "3 isolated layout runs and 1 engine-driven complete match with virtual clock; HTTP/Safari pending",
+    "safari_live": "pending"
   },
   "systems": {
     "layout": "fixed per viewport",
     "metric_reference": "quick neutral; custom entry preset index, same current match and US state",
     "narrative": "qualified portrait-only overlays; ordinary prompts Nagi; no compact text fallback",
-    "metric_layout": "PRF / COST dual background, no header arrows; actual change arrows unchanged",
+    "metric_layout": "Option D",
     "probability": "WIN deep teal; ADV light mint; fixed order and seams; muted outcome-specific label hue",
-    "scoreboard": "single raster ink-bound row renderer; full-width row separators; no per-cell offsets",
-    "stamina_feedback": "same label row, 1500ms"
+    "scoreboard": "single SVG vector scoreboard, normalized 0–9 ink bounds, fixed tabular advance; full-width row separators; native SVG text only for unsupported custom name characters",
+    "stamina_feedback": "same label row, 1500ms",
+    "selection": "Die-cut Action A",
+    "cta": "icon-only directional",
+    "match_presentation": "data-driven precombat, comparison, results"
   }
 }
