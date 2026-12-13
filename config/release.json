@@ -1,5 +1,5 @@
 {
-  "version": "Master Combat 1.0 + CRS 1.0 + Gameplay UI 2.1",
+  "version": "Master Combat + CRS1 + Gameplay UI 2.2 / Cinematic 2.0",
   "baseline": "Beta2R",
   "public": "index.html",
   "internal": "index.html?opponent=linn",
@@ -10,7 +10,6 @@
     "linn-registry.js",
     "character-material-registry.js",
     "manga-type.js",
-    "cinematic-materials.js",
     "presentation-controllers.js",
     "narrative-presentation.js",
     "cinematic-assets.js",
@@ -31,21 +30,43 @@
     "bootstrap.js"
   ],
   "styles": [
-    "00-style.css",
-    "01-style.css",
-    "02-style.css",
-    "03-style.css",
-    "04-style.css",
-    "05-style.css",
-    "06-style.css",
-    "07-style.css",
-    "08-style.css",
-    "09-style.css",
-    "10-style.css",
-    "cutin-comic-lettering.css",
+    "gameplay-base.css",
     "narrative-layout.css",
-    "layout-system.css"
+    "layout-system.css",
+    "cinematic-system.css"
   ],
   "bgmDefault": false,
-  "chapterReactionSystem": "1.0"
+  "chapterReactionSystem": "1.0",
+  "refactor": {
+    "removedRules": {
+      "02-style.css": 18,
+      "06-style.css": 1,
+      "01-style.css": 15,
+      "05-style.css": 18,
+      "03-style.css": 24,
+      "00-style.css": 43,
+      "07-style.css": 11,
+      "10-style.css": 26,
+      "04-style.css": 31,
+      "layout-system.css": 22,
+      "09-style.css": 5,
+      "08-style.css": 28,
+      "narrative-layout.css": 1
+    },
+    "deleted": [
+      "js/cinematic-materials.js",
+      "css/cutin-comic-lettering.css",
+      "css/00-style.css",
+      "css/01-style.css",
+      "css/02-style.css",
+      "css/03-style.css",
+      "css/04-style.css",
+      "css/05-style.css",
+      "css/06-style.css",
+      "css/07-style.css",
+      "css/08-style.css",
+      "css/09-style.css",
+      "css/10-style.css"
+    ]
+  }
 }

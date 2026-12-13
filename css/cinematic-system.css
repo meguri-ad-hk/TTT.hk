@@ -1,0 +1,18 @@
+/* Cinematic Presentation 2.0 — one event template, one band, no screen-overlay score. */
+.cps[data-composition]{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;padding:0;overflow:hidden;background:#132634;border:0;border-radius:0;clip-path:none;animation:none;isolation:isolate;display:block;z-index:100}
+.cps[data-composition][hidden]{display:none}.cps[data-composition]::before,.cps[data-composition] .cps-aura,.cps[data-composition]>.cps-banner{display:none}
+.cinematic-stage{position:absolute;inset:0;display:grid;grid-template-rows:minmax(0,1fr) clamp(52px,10%,80px) minmax(0,1fr);gap:0;overflow:hidden;isolation:isolate;background:#152b3b}
+.cinematic-stage[data-template=single]{grid-template-rows:minmax(0,1fr) clamp(52px,10%,80px)}
+.cinematic-panel{position:relative;min-width:0;min-height:0;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 50% 40%,#42617c,#152b3b 76%)}
+.cinematic-panel::before{content:'';position:absolute;inset:-12px;background-image:var(--panel-art);background-size:cover;background-position:center;filter:blur(14px) brightness(.56);z-index:-1}
+.cinematic-panel img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;position:relative;z-index:1}
+.cinematic-panel[data-role=face] img,.cinematic-panel[data-role=reaction] img{object-fit:cover;object-position:50% 40%}
+.cinematic-panel[data-role=action] img{object-fit:cover;object-position:50% 50%}.cinematic-panel[data-actor=linn] img{object-fit:contain;object-position:50% 50%}
+.cinematic-panel[data-missing=true]::before{display:none}.cinematic-fallback{display:none}.cinematic-panel[data-missing=true] .cinematic-fallback{display:grid;place-items:center;height:100%;font:700 22px/1 var(--text);color:#f3e2bd}
+.cinematic-band{position:relative;display:grid;place-items:center;min-height:0;overflow:hidden;background:linear-gradient(110deg,#142b3b,#243b52);border-block:1px solid #dcc38b;z-index:2;padding:3px 16px}
+.cinematic-heading{grid-area:1/1;display:grid;place-items:center;width:100%;height:100%;min-height:0;margin:0;color:#fff0d5;font:800 clamp(25px,8vw,48px)/1 var(--text);text-align:center;overflow:hidden;filter:drop-shadow(1px 2px 0 #101826)}
+.cinematic-heading svg{display:block;width:88%;height:82%;max-height:82%;max-width:88%;overflow:visible}.cinematic-heading svg path{fill:#fff8e7;stroke:#231e31;stroke-width:35;paint-order:stroke fill}
+.cinematic-score{grid-area:1/1;display:grid;grid-template-columns:1fr .32fr 1fr;place-items:center;width:min(80%,360px);font:600 clamp(30px,9vw,56px)/1 var(--num);font-variant-numeric:tabular-nums;color:white;visibility:hidden}
+.cinematic-score>span{font-size:.62em;color:#b9cbd2}.score-window{height:1em;min-width:1.3em;overflow:hidden;text-align:center}.score-roller{display:flex;flex-direction:column;transition:transform .52s cubic-bezier(.18,.8,.24,1)}.score-roller b{height:1em;display:grid;place-items:center;font:inherit;flex:none;margin:0;padding:0}.score-roller[data-roll=true]{transform:translateY(-50%)}.score-window[data-winner=true]{color:#ffe09b}.cinematic-band[data-phase=score] .cinematic-heading{visibility:hidden}.cinematic-band[data-phase=score] .cinematic-score{visibility:visible}
+.cinematic-anticipation{position:absolute;inset:0;z-index:5;pointer-events:none;background:#17263c}.cinematic-anticipation img{object-fit:contain}.cps[data-preloading=true]{visibility:hidden}.cps[data-preloading=true] *{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.score-roller{transition:none}.advice[data-tone=ready]{animation:none}}

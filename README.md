@@ -1,4 +1,4 @@
-# Table Tennis Tamashii — Master Combat 1.0 (migration candidate)
+# Table Tennis Tamashii — Master Combat — UI 2.2 / Cinematic 2.0 (refactor candidate)
 
 Static GitHub Pages site. `index.html` is the only game shell. No equipment UI. No build or npm needed. All JS/CSS/assets are external files, loaded via relative paths.
 
@@ -10,7 +10,7 @@ Static GitHub Pages site. `index.html` is the only game shell. No equipment UI. 
 
 ## Directory contract
 - `js/`: source and runtime are identical files; no bundled copy.
-- `css/`: styles in load order in index.html; historical cascade preserved to avoid regression; layout-system.css defines new layout tokens.
+- `css/`: four active stylesheets: gameplay-base, narrative-layout, layout-system and cinematic-system. Retired numbered sheets must not be loaded.
 - `assets/`: images, icons, audio, character materials; SHA-256 registry in `config/asset-registry.json`.
 - `config/`: release and asset inventory; registry JSON is a generated audit record, JS registry provides runtime paths.
 - `docs/`: migration, material use and known limitations.
@@ -20,3 +20,6 @@ Do not delete old repository content until it is backed up and you have verified
 
 ## CRS 1.0
 30 approved transparent chapter portraits in `assets/characters/{id}/chapter/`, explicit story-event routing via `js/chapter-reaction-system.js`. The match screen does not use this library; no new story UI or battle changes. See `docs/CHAPTER_REACTIONS.md`.
+
+## UI 2.2 deployment
+See `docs/UI22_DEPLOYMENT.md` and `config/ui22-delete-list.json`. Browser candidate, not physical Safari acceptance.

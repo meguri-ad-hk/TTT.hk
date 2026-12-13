@@ -1,0 +1,302 @@
+[
+  {
+    "viewport": [
+      390,
+      667
+    ],
+    "opponent": "lena",
+    "hud": {
+      "rows": [
+        [
+          13.5,
+          13.5,
+          13.5
+        ],
+        [
+          31.5,
+          31.5,
+          31.5
+        ],
+        [
+          51.5,
+          51.5,
+          51.5
+        ]
+      ],
+      "nagi": {
+        "x": 6,
+        "y": 66,
+        "w": 130.96875,
+        "h": 38.5,
+        "b": 104.5
+      },
+      "far": {
+        "x": 6,
+        "y": 109.5,
+        "w": 378,
+        "h": 30,
+        "b": 139.5
+      },
+      "near": {
+        "x": 6,
+        "y": 349,
+        "w": 378,
+        "h": 58,
+        "b": 407
+      },
+      "us": {
+        "x": 340,
+        "y": 349,
+        "w": 44,
+        "h": 58,
+        "b": 407
+      },
+      "panel": {
+        "x": 0,
+        "y": 411,
+        "w": 390,
+        "h": 256,
+        "b": 667
+      },
+      "scroll": 667,
+      "viewport": 667
+    },
+    "forecast": 1,
+    "back": "\u4e0a\u4e00\u6b65",
+    "backClosed": true,
+    "action": [
+      {
+        "src": "assets/characters/haru/reactions/legacy-determined.webp",
+        "ok": true
+      },
+      {
+        "src": "assets/characters/haru/backhand.webp",
+        "ok": true
+      }
+    ],
+    "score": {
+      "band": {
+        "x": 0,
+        "y": 300.15625,
+        "width": 390,
+        "height": 66.6875,
+        "top": 300.15625,
+        "right": 390,
+        "bottom": 366.84375,
+        "left": 0
+      },
+      "images": [
+        {
+          "src": "assets/characters/lena/loss.webp",
+          "ok": true
+        },
+        {
+          "src": "assets/characters/haru/celebration.webp",
+          "ok": true
+        }
+      ],
+      "count": 1
+    },
+    "errors": []
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "opponent": "lena",
+    "hud": {
+      "rows": [
+        [
+          13.5,
+          13.5,
+          13.5
+        ],
+        [
+          31.5,
+          31.5,
+          31.5
+        ],
+        [
+          51.5,
+          51.5,
+          51.5
+        ]
+      ],
+      "nagi": {
+        "x": 8,
+        "y": 66,
+        "w": 130.96875,
+        "h": 38.5,
+        "b": 104.5
+      },
+      "far": {
+        "x": 8,
+        "y": 109.5,
+        "w": 374,
+        "h": 30,
+        "b": 139.5
+      },
+      "near": {
+        "x": 8,
+        "y": 466,
+        "w": 374,
+        "h": 58,
+        "b": 524
+      },
+      "us": {
+        "x": 338,
+        "y": 466,
+        "w": 44,
+        "h": 58,
+        "b": 524
+      },
+      "panel": {
+        "x": 0,
+        "y": 528,
+        "w": 390,
+        "h": 316,
+        "b": 844
+      },
+      "scroll": 844,
+      "viewport": 844
+    },
+    "forecast": 1,
+    "back": "\u4e0a\u4e00\u6b65",
+    "backClosed": true,
+    "action": [
+      {
+        "src": "assets/characters/haru/reactions/legacy-determined.webp",
+        "ok": true
+      },
+      {
+        "src": "assets/characters/haru/backhand.webp",
+        "ok": true
+      }
+    ],
+    "score": {
+      "band": {
+        "x": 0,
+        "y": 382,
+        "width": 390,
+        "height": 80,
+        "top": 382,
+        "right": 390,
+        "bottom": 462,
+        "left": 0
+      },
+      "images": [
+        {
+          "src": "assets/characters/lena/loss.webp",
+          "ok": true
+        },
+        {
+          "src": "assets/characters/haru/celebration.webp",
+          "ok": true
+        }
+      ],
+      "count": 1
+    },
+    "errors": []
+  },
+  {
+    "viewport": [
+      375,
+      560
+    ],
+    "opponent": "linn",
+    "hud": {
+      "rows": [
+        [
+          13.5,
+          13.5,
+          13.5
+        ],
+        [
+          31,
+          31,
+          31
+        ],
+        [
+          50,
+          50,
+          50
+        ]
+      ],
+      "nagi": {
+        "x": 5,
+        "y": 63,
+        "w": 130.96875,
+        "h": 38.5,
+        "b": 101.5
+      },
+      "far": {
+        "x": 5,
+        "y": 105.5,
+        "w": 365,
+        "h": 36,
+        "b": 141.5
+      },
+      "near": {
+        "x": 5,
+        "y": 279,
+        "w": 365,
+        "h": 48,
+        "b": 327
+      },
+      "us": {
+        "x": 326,
+        "y": 279,
+        "w": 44,
+        "h": 48,
+        "b": 327
+      },
+      "panel": {
+        "x": 0,
+        "y": 328,
+        "w": 375,
+        "h": 232,
+        "b": 560
+      },
+      "scroll": 560,
+      "viewport": 560
+    },
+    "forecast": 1,
+    "back": "\u4e0a\u4e00\u6b65",
+    "backClosed": true,
+    "action": [
+      {
+        "src": "assets/characters/haru/reactions/legacy-determined.webp",
+        "ok": true
+      },
+      {
+        "src": "assets/characters/haru/backhand.webp",
+        "ok": true
+      }
+    ],
+    "score": {
+      "band": {
+        "x": 0,
+        "y": 252,
+        "width": 375,
+        "height": 56,
+        "top": 252,
+        "right": 375,
+        "bottom": 308,
+        "left": 0
+      },
+      "images": [
+        {
+          "src": "assets/characters/linn/reactions/calm.webp",
+          "ok": true
+        },
+        {
+          "src": "assets/characters/haru/celebration.webp",
+          "ok": true
+        }
+      ],
+      "count": 1
+    },
+    "errors": []
+  }
+]

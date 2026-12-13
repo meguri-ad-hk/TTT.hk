@@ -1,17 +1,17 @@
 /* Beta 2R — court-relative geometry. Same frame for scenario and reaction; tier D follows Breakthrough benchmark. */
 .cps.narrative31[data-kind=scenario],.bpe2-reaction.narrative31{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-height:none!important;max-width:none!important;background:none!important;border:0!important;box-shadow:none!important;clip-path:none!important;overflow:hidden!important;isolation:isolate;pointer-events:none!important;animation:none!important;}
 .cps.narrative31[data-kind=scenario][hidden]{display:none!important}
-.cps.narrative31[data-kind=scenario] .cps-banner,.cps.narrative31[data-kind=scenario] .cps-art,.cps.narrative31[data-kind=scenario] .cps-aura,.cps.narrative31[data-kind=scenario] .cps-sub,.cps.narrative31[data-kind=scenario]::before,.bpe2-reaction.narrative31::before,.bpe2-reaction.narrative31::after{display:none!important;}
+
 .narrative-frame{position:absolute;left:0;right:0;top:27%;height:46%;overflow:hidden;isolation:isolate;clip-path:polygon(0 5%,100% 0,100% 94%,0 100%);background:linear-gradient(108deg,#151c30 0%,#282639e8 38%,#20273dd9 69%,#151c3066 100%);animation:narrativeArrival 240ms ease-out both;}
 .narrative-frame[data-tier="3"]{top:22%;height:56%;}
 
-.narrative-frame:before{content:'';position:absolute;inset:0;background:linear-gradient(153deg,transparent 66%,var(--narrative-accent) 66.5% 67%,transparent 67.5% 89%,var(--narrative-accent) 89.5% 90%,transparent 90.5%);opacity:.48;z-index:1;pointer-events:none}
+.narrative-frame:before{content:"";position:absolute;inset:0;background:linear-gradient(153deg,transparent 66%,var(--narrative-accent) 66.5% 67%,transparent 67.5% 89%,var(--narrative-accent) 89.5% 90%,transparent 90.5%);opacity:.48;z-index:1;pointer-events:none}
 
 .narrative-frame .narrative-portrait{position:absolute!important;left:0!important;top:0!important;bottom:auto!important;right:auto!important;width:52%!important;height:100%!important;object-fit:cover!important;object-position:50% 42%!important;clip-path:polygon(0 0,100% 0,81% 100%,0 100%)!important;mask-image:linear-gradient(90deg,#000 80%,transparent)!important;border:0!important;transform:none!important;z-index:0!important;}
 .narrative-frame[data-tier="3"] .narrative-portrait{width:62%!important}
 .narrative-frame .narrative-title{position:absolute!important;display:flex!important;align-items:center;justify-content:center;left:53%!important;right:3%!important;top:50%!important;bottom:auto!important;width:44%!important;height:36%!important;max-width:none!important;max-height:none!important;overflow:visible!important;transform:translateY(-50%) rotate(-3deg)!important;z-index:2!important;margin:0!important;padding:0!important;background:none!important;}
 
-.narrative-frame .narrative-title:after{content:'';position:absolute;left:8%;right:8%;bottom:-7%;height:3px;background:var(--narrative-accent);clip-path:polygon(0 70%,100% 0,91% 90%,4% 100%);opacity:.9;}
+.narrative-frame .narrative-title:after{content:"";position:absolute;left:8%;right:8%;bottom:-7%;height:3px;background:var(--narrative-accent);clip-path:polygon(0 70%,100% 0,91% 90%,4% 100%);opacity:.9;}
 .narrative-frame .narrative-title .manga-glyph-title{display:block!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;overflow:visible!important;transform:none!important;filter:drop-shadow(1px 2px 0 #101826)!important;}
 .narrative-frame .narrative-title .manga-glyph-title path{fill:#fff9ed!important;stroke:#231e31!important;stroke-width:45!important;paint-order:stroke fill!important;}
 .narrative-frame .narrative-title .manga-glyph-title g{animation:comicInkArrival 380ms ease-out 1;}
