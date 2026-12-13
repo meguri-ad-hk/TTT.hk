@@ -1,5 +1,4 @@
 {
-  "version": "Master Combat + CRS1 + Gameplay UI 2.4 / Cinematic 2.2 RC",
   "baseline": "Beta2R",
   "public": "index.html",
   "internal": "index.html?opponent=linn",
@@ -37,83 +36,45 @@
   ],
   "bgmDefault": false,
   "chapterReactionSystem": "1.0",
-  "refactor": {
-    "removedRules": {
-      "02-style.css": 18,
-      "06-style.css": 1,
-      "01-style.css": 15,
-      "05-style.css": 18,
-      "03-style.css": 24,
-      "00-style.css": 43,
-      "07-style.css": 11,
-      "10-style.css": 26,
-      "04-style.css": 31,
-      "layout-system.css": 22,
-      "09-style.css": 5,
-      "08-style.css": 28,
-      "narrative-layout.css": 1
-    },
-    "deleted": [
-      "js/cinematic-materials.js",
-      "css/cutin-comic-lettering.css",
-      "css/00-style.css",
-      "css/01-style.css",
-      "css/02-style.css",
-      "css/03-style.css",
-      "css/04-style.css",
-      "css/05-style.css",
-      "css/06-style.css",
-      "css/07-style.css",
-      "css/08-style.css",
-      "css/09-style.css",
-      "css/10-style.css"
-    ]
-  },
-  "refactor23": {
-    "legacy_css_rules_removed": 278,
-    "legacy_css_rules_migrated": 12,
-    "metric_reference": "same shot index preset; same actor, incoming ball and US state",
-    "combat_formula_changed": false,
-    "new_runtime_files": [],
-    "additional_server_deletes": [],
-    "linn_cinematic_action": "single cinematic face template until dedicated action art is approved",
-    "qa": {
-      "viewports": [
-        [
-          390,
-          667
-        ],
-        [
-          390,
-          844
-        ],
-        [
-          375,
-          560
-        ]
+  "version": "Master Combat + CRS1 + Gameplay UI 2.5 / Cinematic 2.3 RC",
+  "upgrade_from": "UI 2.4 / Cinematic 2.2",
+  "combat_formula_changed": false,
+  "qa": {
+    "viewports": [
+      [
+        390,
+        667
       ],
-      "all_custom_serve_card_min_px": 44,
-      "match_finished": true,
-      "match_steps": 18,
-      "safari_live": "pending"
-    }
-  },
-  "refactor24": {
-    "baseline": "UI 2.3 / Cinematic 2.1",
-    "metric_display": "final value only with semantic color; detail on demand; same fixed reference",
-    "probability_labels": [
-      "WIN",
-      "ADV",
-      "EQL",
-      "DIS",
-      "LOSE"
+      [
+        390,
+        844
+      ],
+      [
+        375,
+        560
+      ],
+      [
+        320,
+        568
+      ]
     ],
-    "sta": "compact inline label; mirrored placement",
-    "cards": "explicit normal/selected/summary/disabled state; artwork unaffected",
-    "cinematic": "actual image validation, role-safe alternatives, atomic stage commit, single/typography fallback, shared outline",
-    "asset_hashes_unchanged": 237,
-    "combat_formula_changed": false,
-    "additional_server_deletes": [],
-    "qa": "see tests/ui24-*.json; live Safari pending"
+    "match": {
+      "points": [
+        6,
+        2
+      ],
+      "games": [
+        1,
+        0
+      ],
+      "us": 33,
+      "finished": true
+    },
+    "safari_live": "pending"
+  },
+  "systems": {
+    "layout": "fixed per viewport",
+    "metric_reference": "quick neutral; custom entry preset index, same current match and US state",
+    "narrative": "qualified portrait-only overlays; ordinary prompts Nagi; no compact text fallback"
   }
 }

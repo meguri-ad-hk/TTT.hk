@@ -1,0 +1,94 @@
+{
+  "release": "Master Combat + CRS1 + Gameplay UI 2.5 / Cinematic 2.3 RC",
+  "upgrade_from": "UI 2.4 / Cinematic 2.2",
+  "overwrite_or_add": [
+    {
+      "path": "config/release.json",
+      "sha256": "2990749212592597185213a391f075008f26d72ae729c392b7cd84fce7dd3a33",
+      "bytes": 1806
+    },
+    {
+      "path": "config/ui25-delete-list.json",
+      "sha256": "9110bffe18198c50ad1fe572fb412f6bcbd3ba62d19726eb5d867a674cd30024",
+      "bytes": 748
+    },
+    {
+      "path": "css/gameplay-base.css",
+      "sha256": "be56a250e91c3a9747f5dc1afd360a4616ecd9acfa3a567cb8008ccd02f63845",
+      "bytes": 14163
+    },
+    {
+      "path": "css/layout-system.css",
+      "sha256": "ea9625acfde2b2fbd2a14addd6a98185e9a70e9f7a405eebce83d2c258ea3617",
+      "bytes": 15783
+    },
+    {
+      "path": "css/narrative-layout.css",
+      "sha256": "14ea6d755c98e7b0af993fc5c887c68d8d9e1f70e54bad97243fa790788f9632",
+      "bytes": 2519
+    },
+    {
+      "path": "index.html",
+      "sha256": "dcbc6f3f4b2d792e97472816be042f1ff5324a4f690393d5fffdc4c571caeae2",
+      "bytes": 4763
+    },
+    {
+      "path": "js/battle-presentation.js",
+      "sha256": "a7258790a10573f2f4f8aa76fd672b4d70fbd119a194fbf4e20402a64525405b",
+      "bytes": 10942
+    },
+    {
+      "path": "js/cinematic-assets.js",
+      "sha256": "39ed0f2cdd6934aa39b0e9458cbd65599dc994ed75d61497e50f4854dab23e7f",
+      "bytes": 5473
+    },
+    {
+      "path": "js/cinematic-controller.js",
+      "sha256": "dd9e680d96a45e4f5327a7761b447648f8b1da26508d5b598ef3ac982db3088e",
+      "bytes": 4759
+    },
+    {
+      "path": "js/decision-render-interaction.js",
+      "sha256": "e3e7237881740434cdab61a131af4fe6eba8e703473dfc7ffed27c245617a772",
+      "bytes": 3901
+    },
+    {
+      "path": "js/decision-ui-header.js",
+      "sha256": "e0c47afb67ef7efea7e994166a929f26ba499e0cd3bce25ab86e556e267af235",
+      "bytes": 16782
+    },
+    {
+      "path": "js/match-lifecycle.js",
+      "sha256": "cdbb3a4934216bd71d6e54d8aa50371ef753ccdb307c1d24a05a037c0e8c90bb",
+      "bytes": 7234
+    },
+    {
+      "path": "js/menu-input-routing.js",
+      "sha256": "da65f7a0319348b9f9cae5c860ec276741cb4f4b569445489b5ea2dde51aaa88",
+      "bytes": 9430
+    },
+    {
+      "path": "js/narrative-presentation.js",
+      "sha256": "bc0b8fb959ce973b5be49efafa890bdd30db9a0b094b78f17766de0e9be5756f",
+      "bytes": 1590
+    },
+    {
+      "path": "tests/ui25-match-regression.json",
+      "sha256": "04650f7942c5588c5594ec92d7dd255d0cd370865aa8081d66aef74f3b61e25e",
+      "bytes": 1851
+    },
+    {
+      "path": "tests/ui25-qa.json",
+      "sha256": "34a823b6c9105620b4fab22bfefc6a259f12b88c61ff19de61f60a6f26b0d753",
+      "bytes": 159867
+    },
+    {
+      "path": "README_UI25.md",
+      "sha256": "b2a9cb27dbfe49059c16bbf2729c8b0de81e740b01f3015f9926009ab8f86073",
+      "bytes": 4113
+    }
+  ],
+  "retained_assets": 237,
+  "required_delete": [],
+  "note": "Manifest excludes its own hash."
+}

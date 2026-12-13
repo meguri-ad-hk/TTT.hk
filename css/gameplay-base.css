@@ -41,11 +41,10 @@ button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px;}
 @keyframes racket-charge{from{transform:translateY(var(--charge-from))}to{transform:translateY(var(--charge-to))}}
 @keyframes racket-sweep{0%,20%{transform:translateY(0);opacity:0}35%{opacity:.3}75%,100%{transform:translateY(-152px);opacity:0}}
 @keyframes racket-rim{to{stroke-dashoffset:-100}}
-.notice{position:absolute;bottom:8px;left:50px;right:50px;z-index:3;padding:6px;background:#0b1824ed;text-align:center;font-size:11px;color:var(--gold);border-radius:3px;}
 @keyframes priority-sweep{from{background-position:100% 0}to{background-position:0 0}}
 @keyframes rainbow{to{background-position:200% 200%}}
 button:active:not(:disabled){filter:brightness(1.12);}
-@keyframes panel-fade{from{opacity:.78;transform:translateX(3px)}to{opacity:1;transform:none}}
+@keyframes panel-fade{from{opacity:.78}to{opacity:1}}
 .modal{position:absolute;inset:0;background:#070f17d9;z-index:9;display:flex;align-items:center;justify-content:center;padding:16px;}
 .modalbox{width:100%;max-height:90%;overflow:auto;background:#172834;padding:16px;border:1px solid #586c79;clip-path:polygon(0 8px,8px 0,100% 0,100% calc(100% - 8px),calc(100% - 8px) 100%,0 100%);}
 .modalhead{display:flex;justify-content:space-between;align-items:center;font-size:16px;font-weight:600;}
